@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>ISG 4003 · 14. Hafta · Genel Değerlendirme ve Tekrar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#edf1f5;--surface:#ffffff;--surface-2:#f4f7fa;--surface-3:#e6ebf1;
+  --ink:#16202e;--muted:#566375;--line:#d8e0e9;
+  --accent:#1b5cb3;--accent-soft:#e4effc;
+  --hazard:#f2b705;--hazard-soft:rgba(242,183,5,.16);--hazard-ink:#16202e;
+  --signal:#c62828;--signal-soft:#fdeaea;
+  --warn:#d96218;--warn-soft:rgba(217,98,24,.14);
+  --safe:#18794e;--safe-soft:#e3f5ec;
+  --t-lab:#0e7c86;--t-case:#b8451e;--t-match:#6852c4;--t-quiz:#217cb8;
+  --t-audio:#2b6dd8;--t-slide:#c23c77;--t-cards:#d66e1a;--t-map:#744bd1;--t-report:#ab3f6b;
+  --f-display:"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif;
+  --f-body:"Source Sans 3","Segoe UI",system-ui,-apple-system,sans-serif;
+  --f-mono:"IBM Plex Mono",Consolas,monospace;
+  --r:16px;--shadow:0 1px 3px rgba(15,23,42,.06),0 8px 24px rgba(15,23,42,.06);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0d1117;--surface:#161c24;--surface-2:#1d242f;--surface-3:#27303d;
+  --ink:#e7edf5;--muted:#9aa6b8;--line:#2d3746;
+  --accent:#7ab0f5;--accent-soft:#1b2c43;
+  --hazard:#f5c22b;--hazard-soft:rgba(245,194,43,.18);--hazard-ink:#0d1117;
+  --signal:#f27c7c;--signal-soft:#3b1e21;
+  --warn:#f59b5c;--warn-soft:#3a2415;
+  --safe:#58cc95;--safe-soft:#143126;
+  --t-lab:#5bc8d4;--t-case:#f28f68;--t-match:#a792f2;--t-quiz:#6eb8e8;
+  --t-audio:#7eaaf5;--t-slide:#ee7bad;--t-cards:#f2a35e;--t-map:#b08ef4;--t-report:#e381a8;
+  --shadow:0 2px 6px rgba(0,0,0,.28),0 10px 28px rgba(0,0,0,.32);
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#0d1117;--surface:#161c24;--surface-2:#1d242f;--surface-3:#27303d;
+  --ink:#e7edf5;--muted:#9aa6b8;--line:#2d3746;
+  --accent:#7ab0f5;--accent-soft:#1b2c43;
+  --hazard:#f5c22b;--hazard-soft:rgba(245,194,43,.18);--hazard-ink:#0d1117;
+  --signal:#f27c7c;--signal-soft:#3b1e21;
+  --warn:#f59b5c;--warn-soft:#3a2415;
+  --safe:#58cc95;--safe-soft:#143126;
+  --t-lab:#5bc8d4;--t-case:#f28f68;--t-match:#a792f2;--t-quiz:#6eb8e8;
+  --t-audio:#7eaaf5;--t-slide:#ee7bad;--t-cards:#f2a35e;--t-map:#b08ef4;--t-report:#e381a8;
+  --shadow:0 2px 6px rgba(0,0,0,.28),0 10px 28px rgba(0,0,0,.32);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--f-body);overflow:hidden;-webkit-font-smoothing:antialiased}
+button,input,textarea,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3,h4{font-family:var(--f-display);line-height:1.18;margin:0;font-weight:600}
+svg.i{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.app{display:grid;grid-template-rows:auto auto 1fr;height:100%}
+.top{display:flex;align-items:center;gap:10px;padding:10px 16px;min-width:0}
+.portal-back-btn{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 11px;font-size:.82rem;font-weight:600;text-decoration:none;white-space:nowrap;flex:none}
+.portal-back-btn:hover{border-color:var(--accent);color:var(--accent);background:var(--surface-2)}
+.logo{width:34px;height:34px;border-radius:9px;flex:none;background:repeating-linear-gradient(-45deg,var(--hazard) 0 6px,var(--hazard-ink) 6px 12px);border:2px solid var(--hazard-ink)}
+.top h1{font-size:1.28rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1}
+.top .brand{font:600 .7rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:block}
+.top-tools{display:flex;align-items:center;gap:7px;flex:none}
+.pill{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 11px;font-size:.82rem;color:var(--ink);white-space:nowrap;font-weight:600}
+.pill-btn:hover{border-color:var(--accent);background:var(--surface-2)}
+.prog-mini{width:42px;height:6px;border-radius:99px;background:var(--surface-3);overflow:hidden;display:inline-block}
+.prog-mini i{display:block;height:100%;background:var(--safe);border-radius:99px;transition:width .3s}
+.role-badge-pill{display:inline-flex;align-items:center;gap:4px;font-size:.73rem;font-weight:700;padding:4px 9px;border-radius:999px;cursor:pointer;border:1px solid var(--line);background:var(--surface-2);white-space:nowrap}
+.role-badge-pill.teacher{background:var(--hazard-soft);border-color:var(--hazard)}
+.cloud-pill-status{display:inline-flex;align-items:center;gap:5px;font-size:.72rem;font-weight:600;padding:4px 9px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.cloud-pill-status.online{background:var(--safe-soft);color:var(--safe);border:1px solid rgba(24,121,78,.3)}
+.cloud-pill-status.offline{background:var(--hazard-soft);color:var(--muted);border:1px solid rgba(242,183,5,.35)}
+.icon-btn{border:0;background:none;border-radius:8px;padding:6px;display:inline-grid;place-items:center;color:var(--muted)}
+.icon-btn:hover{background:var(--surface-2);color:var(--ink)}
+.mtabs{display:none;gap:4px;margin:0 16px 10px;background:var(--surface-3);border-radius:999px;padding:4px}
+.mtabs button{flex:1;border:0;background:none;border-radius:999px;padding:8px;font-weight:600;color:var(--muted)}
+.mtabs button[aria-selected="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.panels{display:grid;grid-template-columns:minmax(250px,300px) minmax(0,1fr) minmax(320px,390px);gap:12px;min-height:0;padding:0 16px 12px}
+.panels.src-c{grid-template-columns:52px minmax(0,1fr) minmax(320px,390px)}
+.panels.std-c{grid-template-columns:minmax(250px,300px) minmax(0,1fr) 52px}
+.panels.src-c.std-c{grid-template-columns:52px minmax(0,1fr) 52px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);display:flex;flex-direction:column;min-height:0;min-width:0;overflow:hidden;box-shadow:var(--shadow)}
+.ph{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 14px;border-bottom:1px solid var(--line)}
+.ph h2{font-size:1.1rem}
+.pb{flex:1;overflow:auto;min-height:0;padding:12px 14px}
+.panel.collapsed .pb,.panel.collapsed .ph h2,.panel.collapsed .pf{display:none}
+.panel.collapsed .ph{justify-content:center;border-bottom:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 14px;font-weight:600;font-size:.86rem;text-decoration:none}
+.btn:hover:not(:disabled){background:var(--surface-2);border-color:var(--accent)}
+.btn.primary{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.btn.accent{background:var(--accent);color:#fff;border-color:var(--accent)}
+.btn.sm{padding:5px 10px;font-size:.79rem}
+.btn.danger{color:var(--signal);border-color:var(--signal)}
+.btn:disabled{opacity:.45;cursor:default}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.muted{color:var(--muted)}.small{font-size:.84rem}
+.badge{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:999px;font-size:.75rem;font-weight:600;background:var(--surface-3);color:var(--muted)}
+.badge.safe{background:var(--safe-soft);color:var(--safe)}
+.badge.warn{background:var(--warn-soft);color:var(--warn)}
+.badge.accent{background:var(--accent-soft);color:var(--accent)}
+.badge.signal{background:var(--signal-soft);color:var(--signal)}
+.sec-h{font:600 .72rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:14px 2px 6px}
+.src-list,.items{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.src-li{display:grid;grid-template-columns:auto 1fr auto;gap:9px;align-items:center;padding:8px 6px;border-radius:10px}
+.src-li:hover{background:var(--surface-2)}
+.src-li button.name{border:0;background:none;text-align:left;padding:0;font-weight:500;line-height:1.3}
+.src-ic{width:28px;height:28px;border-radius:7px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)}
+.src-ic.law{background:var(--surface-3);color:var(--ink)}
+.src-ic.note{background:var(--hazard);color:var(--hazard-ink)}
+.chat{display:flex;flex-direction:column;min-height:0;flex:1}
+.chat-scroll{flex:1;overflow:auto;padding:18px clamp(14px,3vw,34px);min-height:0}
+.chat-inner{max-width:760px;margin:0 auto;display:grid;gap:16px}
+.ov-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:8px;margin:12px 0}
+.ov-stat{background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+.ov-stat b{display:block;font:700 1.15rem var(--f-mono);color:var(--ink)}
+.ov-stat span{font-size:.76rem;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{border:1px solid var(--line);background:var(--surface);border-radius:11px;padding:7px 11px;text-align:left;font-size:.88rem}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.msg{display:grid;gap:6px}.msg.user{justify-items:end}
+.msg.user .bubble{background:var(--surface-3);border-radius:16px 16px 4px 16px;padding:9px 13px;max-width:82%}
+.msg.ai .bubble{background:var(--surface-2);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.cite{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 5px;margin:0 1px;border-radius:999px;border:0;background:var(--accent-soft);color:var(--accent);font:600 .72rem var(--f-mono)}
+.pf{padding:10px clamp(14px,3vw,34px) 12px;border-top:1px solid var(--line)}
+.composer{max-width:760px;margin:0 auto;display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface-2);border-radius:999px;padding:5px 6px 5px 14px}
+.composer input{flex:1;border:0;background:none;outline:none;padding:6px 0}
+.send{width:34px;height:34px;border-radius:50%;border:0;background:var(--ink);color:var(--surface);display:grid;place-items:center}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tile{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface-2);border-radius:12px;padding:10px;text-align:left;font-weight:600;font-size:.86rem;min-width:0}
+.tile:hover{background:var(--surface-3);border-color:var(--accent)}
+.tile .i{color:var(--c)}
+.tile.feat{border-color:color-mix(in srgb,var(--c) 45%,var(--line))}
+.item{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;padding:9px 8px;border-radius:10px;cursor:pointer}
+.item:hover{background:var(--surface-2)}
+.item .i{color:var(--c)}
+.item b{display:block;font-weight:600;line-height:1.3}.item small{color:var(--muted);font-size:.79rem}
+.done-dot{display:inline-grid;place-items:center;width:16px;height:16px;margin-left:6px;border-radius:50%;background:var(--safe-soft);color:var(--safe);font-size:.7rem;font-weight:700}
+dialog{border:1px solid var(--line);border-radius:18px;background:var(--surface);color:var(--ink);padding:0;box-shadow:0 20px 54px rgba(0,0,0,.32)}
+dialog::backdrop{background:rgba(10,15,24,.55);backdrop-filter:blur(3px)}
+#viewerDlg{width:min(980px,calc(100vw - 20px));height:min(88vh,860px)}
+#modalDlg{width:min(680px,calc(100vw - 24px));max-height:88vh}
+.vcard{display:flex;flex-direction:column;height:100%}
+.vh{display:flex;align-items:center;gap:10px;padding:13px 16px;border-bottom:1px solid var(--line)}
+.vh h3{flex:1;font-size:1.2rem;min-width:0}
+.vh h3 small{display:block;font:400 .78rem var(--f-body);color:var(--muted)}
+.vb{flex:1;overflow:auto;padding:18px}
+.mcard{padding:20px;display:grid;gap:12px;max-height:86vh;overflow:auto}
+.mcard input,.mcard textarea,.mcard select,.vb input,.vb select{border:1px solid var(--line);background:var(--surface-2);border-radius:9px;padding:8px 11px}
+.lab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.lab-card{background:var(--surface-2);border:1px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:10px}
+.lab-res{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}
+.opt{display:grid;grid-template-columns:28px 1fr;gap:8px;align-items:start;text-align:left;padding:11px 13px;border-radius:11px;border:1px solid var(--line);background:var(--surface-2);width:100%}
+.opt:hover:not(:disabled){border-color:var(--accent);background:var(--surface)}
+.opt b{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--surface-3);font:600 .8rem var(--f-mono)}
+.opt.ok{border-color:var(--safe);background:var(--safe-soft)}.opt.ok b{background:var(--safe);color:#fff}
+.opt.bad{border-color:var(--signal);background:var(--signal-soft)}.opt.bad b{background:var(--signal);color:#fff}
+.opt.sel{border-color:var(--accent);background:var(--accent-soft)}.opt.sel b{background:var(--accent);color:#fff}
+.slide-box{background:var(--surface-2);border:1px solid var(--line);border-radius:16px;padding:28px;min-height:320px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.slide-box.cover{background:var(--ink);color:var(--surface)}
+.slide-box .kick{font:600 .75rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.slide-box.cover .kick{color:var(--hazard)}
+.slide-box h2{font-size:clamp(1.6rem,3.2vw,2.3rem)}
+.flashcard{min-height:240px;border:1px solid var(--line);border-radius:16px;background:var(--surface-2);padding:26px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:12px;cursor:pointer}
+.tbl-wrap{overflow:auto;border:1px solid var(--line);border-radius:10px;max-height:340px}
+table.tbl{width:100%;border-collapse:collapse;font-size:.84rem;text-align:left}
+table.tbl th{position:sticky;top:0;background:var(--surface-2);padding:9px 11px;border-bottom:1px solid var(--line)}
+table.tbl td{padding:8px 11px;border-bottom:1px solid var(--line)}
+.stat-kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:10px 0}
+.stat-kpi{background:var(--surface-2);border:1px solid var(--line);border-radius:11px;padding:10px;text-align:center}
+.stat-kpi .val{font:700 1.4rem var(--f-mono)}.stat-kpi .lbl{font-size:.74rem;color:var(--muted)}
+.sub-tabs{display:flex;gap:6px;border-bottom:1px solid var(--line);padding-bottom:6px;flex-wrap:wrap}
+.sub-tab-btn{border:0;background:none;padding:6px 11px;border-radius:8px;font-weight:600;font-size:.83rem;color:var(--muted)}
+.sub-tab-btn.active{background:var(--surface-2);color:var(--ink)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--surface);padding:9px 16px;border-radius:999px;font-size:.86rem;font-weight:600;z-index:99}
+@media (max-width:1020px){
+  .mtabs{display:flex}.panels,.panels.src-c,.panels.std-c,.panels.src-c.std-c{grid-template-columns:1fr}
+  .panels>.panel{display:none}.panels[data-m="src"] #pSrc,.panels[data-m="chat"] #pChat,.panels[data-m="std"] #pStd{display:flex}
+  .collapse-btn,.hide-s{display:none!important}.portal-back-btn span{display:none}
+}
+@media print{body *{visibility:hidden}#viewerDlg,#viewerDlg *{visibility:visible}#viewerDlg{position:fixed;inset:0;width:100%;height:auto;border:0;box-shadow:none}.vh button{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M9 20v-6h6v6"/></symbol>
+  <symbol id="i-lab" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6A2 2 0 0 0 19 18l-5-9V3"/></symbol>
+  <symbol id="i-case" viewBox="0 0 24 24"><path d="M12 3l8 4v6c0 5-3.5 7.5-8 8-4.5-.5-8-3-8-8V7l8-4z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-match" viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5"/><rect x="3" y="13" width="7" height="7" rx="1.5"/><rect x="14" y="13" width="7" height="7" rx="1.5"/></symbol>
+  <symbol id="i-quiz" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14M12 17.5v.01"/></symbol>
+  <symbol id="i-audio" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></symbol>
+  <symbol id="i-slide" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+  <symbol id="i-cards" viewBox="0 0 24 24"><rect x="7" y="3" width="13" height="15" rx="2"/><path d="M4 7v12a2 2 0 0 0 2 2h10"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M7 12h10M7 12c5 0 5-7 10-7M7 12c5 0 5 7 10 7"/></symbol>
+  <symbol id="i-report" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></symbol>
+  <symbol id="i-law" viewBox="0 0 24 24"><path d="M12 3v18M5 21h14M5 7h14M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0z"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7"/></symbol>
+  <symbol id="i-note" viewBox="0 0 24 24"><path d="M5 4h14v12l-4 4H5z"/><path d="M15 20v-4h4M8 9h8M8 13h5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-panel" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4 6.5 6.5 0 0 0 20 14.5z"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M6 9V4h12v5M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="7"/></symbol>
+</svg>
+
+<div class="app">
+  <header class="top">
+    <a class="portal-back-btn" id="portalBackBtn" href="../index.html" title="ISG 4003 Ders Portalına Dön">
+      <svg class="i" style="width:15px;height:15px"><use href="#i-home"/></svg>
+      <span>Portal</span>
+    </a>
+    <div class="logo" aria-hidden="true"></div>
+    <h1><span class="brand">ESTÜ İSG Notebook · ISG 4003</span>14. Hafta · Genel Değerlendirme ve Tekrar</h1>
+    <div class="top-tools">
+      <span class="role-badge-pill" id="roleBadgeBtn"><svg class="i" style="width:13px;height:13px"><use href="#i-user"/></svg> Öğrenci</span>
+      <span class="cloud-pill-status offline hide-s" id="cloudPillStatus">Cihaz Kaydı</span>
+      <button class="pill pill-btn" id="studentBtn"><svg class="i" style="width:13px;height:13px"><use href="#i-user"/></svg><span id="studentPillName">Öğrenci Girişi</span></button>
+      <button class="pill pill-btn" id="statsBtn"><svg class="i" style="width:13px;height:13px"><use href="#i-chart"/></svg><span class="hide-s" id="statsBtnLabel">Ders Karnem</span></button>
+      <button class="pill pill-btn" id="progBtn"><span class="prog-mini"><i id="progBar" style="width:0%"></i></span><span id="progPct">%0</span></button>
+      <button class="icon-btn" id="shareBtn" title="Dersi Paylaş"><svg class="i"><use href="#i-share"/></svg></button>
+      <button class="icon-btn" id="themeBtn" title="Tema"><svg class="i" id="themeIcon"><use href="#i-moon"/></svg></button>
+    </div>
+  </header>
+
+  <div class="mtabs" role="tablist">
+    <button role="tab" data-m="src" aria-selected="false">Kaynaklar</button>
+    <button role="tab" data-m="chat" aria-selected="true">Ders & Sohbet</button>
+    <button role="tab" data-m="std" aria-selected="false">Stüdyo</button>
+  </div>
+
+  <div class="panels" id="panels" data-m="chat">
+    <section class="panel" id="pSrc">
+      <div class="ph"><h2>Kaynaklar</h2><button class="icon-btn collapse-btn" data-col="src" aria-label="Daralt"><svg class="i"><use href="#i-panel"/></svg></button></div>
+      <div class="pb">
+        <div class="row" style="margin-bottom:10px">
+          <button class="btn sm" id="addNoteBtn" style="flex:1"><svg class="i" style="width:15px;height:15px"><use href="#i-plus"/></svg> Ders Notu Ekle</button>
+        </div>
+        <div class="sec-h">Haftalık Mevzuat & Kaynaklar</div>
+        <ul class="src-list" id="srcList"></ul>
+        <div class="sec-h" id="notesHead" hidden>Kişisel Notlarım</div>
+        <ul class="src-list" id="noteList"></ul>
+      </div>
+    </section>
+
+    <section class="panel" id="pChat">
+      <div class="ph"><h2>Ders Özeti & Soru-Cevap</h2><span class="small muted">14. Hafta · ISG 4003</span></div>
+      <div class="chat">
+        <div class="chat-scroll" id="chatScroll"><div class="chat-inner" id="chatInner"></div></div>
+        <div class="pf">
+          <form class="composer" id="composer">
+            <input id="qInp" placeholder="Bu haftanın mevzuatı, sınır değerleri veya kavramları hakkında sorun..." autocomplete="off">
+            <button class="send" type="submit" aria-label="Sor"><svg class="i" style="width:16px;height:16px"><use href="#i-send"/></svg></button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="pStd">
+      <div class="ph"><h2>Stüdyo</h2><span class="small muted" id="doneCnt">0 / 9</span><button class="icon-btn collapse-btn" data-col="std" aria-label="Daralt"><svg class="i"><use href="#i-panel"/></svg></button></div>
+      <div class="pb">
+        <div class="tiles" id="tiles"></div>
+        <div class="sec-h">Etkileşimli Modüller</div>
+        <ul class="items" id="items"></ul>
+      </div>
+    </section>
+  </div>
+</div>
+
+<dialog id="viewerDlg">
+  <div class="vcard">
+    <div class="vh">
+      <svg class="i" id="vIcon"><use href="#i-doc"/></svg>
+      <h3 id="vTitle">—</h3>
+      <div class="row" id="vActions"></div>
+      <button class="icon-btn" id="vClose" aria-label="Kapat"><svg class="i"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="vb" id="vBody"></div>
+  </div>
+</dialog>
+
+<dialog id="modalDlg"><div class="mcard" id="mCard"></div></dialog>
+
+<script>
+const MODULE_META = {"key":"isg4003_h14","classCode":"ESTU-ISG4003-H14","localNs":"isg4003_w14.","course":"ISG 4003","week":"14. Hafta","title":"Genel Değerlendirme ve Tekrar","hasMatch":true,"matchTotal":8,"hasCase":true};
+const DATA = {"weekNum":14,"title":"Genel Değerlendirme ve Tekrar","subtitle":"ISG 4003 tüm 13 haftanın bütüncül mühendislik sentezi, kritik sınır değerler ve karma final denemesi","kpis":[{"v":"14 Hafta","l":"Tam Müfredat Özeti"},{"v":"20 Soru","l":"Karma Final Denemesi"},{"v":"4857 + 6331","l":"Mevzuat Bütünlüğü"},{"v":"80/85/87 · TWA","l":"Altın Sınır Değerler"}],"overview":"Dönemin son haftasında 4857 İş Kanunu'ndan 6331 İSG Kanunu'na, iş hijyeni ve laboratuvar ölçümlerinden mesleki maruziyet sınırlarına, gürültü–titreşim–termal–aydınlatmadan kimyasal/toz/gaz, biyolojik riskler, sağlık gözetimi ve epidemiyolojiye kadar tüm 13 haftayı tek bir bütüncül çerçevede tekrar ediyoruz.","sources":[{"id":1,"kind":"law","title":"1–3. Hafta Sentezi: 4857 İş Kanunu ve 6331 İSG Kanunu","text":["4857: 2003 yürürlük · İhbar 2/4/6/8 hafta · İş güvencesi 30 işçi/6 ay · Haftalık 45 sa (maden 37,5 sa), günlük max 11 sa · Fazla çalışma %50/270 sa/1,5 sa serbest zaman · Gece max 7,5 sa, posta arası ≥11 sa · Yıllık izin 14/20/26 gün (≤18 & ≥50 yaş: ≥20 gün).","6331: 2012 yürürlük · Maliyet çalışana yansıtılamaz · Toplu korunma önceliği · Kaçınma hakkı (ücret saklı) · SGK kaza & MH bildirimi 3 iş günü · Eğitim 8/12/16 sa (3/2/1 yıl) · Muayene 5/3/1 yıl (gebe/genç 6 ay) · Risk 6/4/2 yıl · Kurul ≥50 çalışan."]},{"id":2,"kind":"doc","title":"4–13. Hafta Sentezi: Hijyen, Fiziksel, Kimyasal, Biyolojik & Epidemiyoloji","text":["İş Hijyeni: Öngörme–Tanıma–Değerlendirme–Kontrol · Kontrol Hiyerarşisi (Eliminasyon > İkame > LEV > İdari > KKD) · Analiz: Toz (Siklon+Gravimetri), Çözücü (Aktif kömür+GC), Metal (AAS), Silika (XRD), Asbest (PCM), ISO/IEC 17025, TS EN 689.","Sınır Değerler: TWA (8 sa), STEL (15 dk), Ceiling · Additif Σ(Ci/Ti) ≤ 1 · Brief-Scala 12 sa = 0,5 · Asbest 0,1 lif/cm³ · Kurşun BLV 70 µg/100 mL.","Fiziksel: Gürültü 80/85/87 dB(A) (KKD sadece 87'de düşülür; 3 dB kuralı; 4000 Hz) · Titreşim El-Kol 2,5/5, Tüm Vücut 0,5/1,15 m/s² · WBGT (0,7·Tnw+0,3·Tg) · Ofis 500 lux.","Toz/Gaz, Biyolojik, Sağlık & Epidemiyoloji: Solunabilir <5 µm · Kapalı alan O₂ %19,5–23,5, <%10 LEL · Biyolojik Grup 1–4, 30 gün ön bildirim · Sağlık dosyası 15 yıl (CMR/Asbest 40 yıl) · Kohort (RR), Vaka-Kontrol (OR), Sağlıklı İşçi Etkisi."]}],"kb":[{"q":"Final sınavında en çok karıştırılan 4857 ve 6331 süreleri nelerdir?","a":"4857: İhbar 2-4-6-8 hf, haklı fesih 6 iş günü, ücret kaçınma 20 gün, yıllık izin 14-20-26 gün. 6331: SGK bildirimi 3 iş günü, eğitim 8-12-16 sa (3-2-1 yıl), muayene 5-3-1 yıl, risk 6-4-2 yıl, sağlık dosyası 15 yıl (CMR/Asbest 40 yıl) [1]."},{"q":"Tüm fiziksel ve kimyasal altın sınır değerleri tek listede özetler misiniz?","a":"Gürültü: 80/85/87 dB(A) · El-kol: 2,5/5 m/s² · Tüm vücut: 0,5/1,15 m/s² · Ofis ışığı: 500 lux · Asbest: 0,1 lif/cm³ · Kurşun BLV: 70 µg/100 mL · Kapalı alan O₂: %19,5–23,5 · Additif indeks ≤1 [2]."},{"q":"Hangi analiz yöntemi hangi kirletici içindir?","a":"Organik çözücü → GC · Metaller → AAS · Kristal silika → XRD · Asbest → PCM · VOC anlık → PID · Yanıcı gaz → Eksplozimetre · Hava hızı → Anemometre · Işık → Lüksmetre [2]."}],"audio":[{"s":"Prof. Dr. Yasin Dursun SARI","t":"ISG 4003 dersimizin 14. ve son haftasında tüm dönemi kuş bakışı özetliyoruz. Bu derste hukuk, mühendislik ve koruyucu tıp disiplinlerini birleştirdik."},{"s":"Sınav Stratejisi","t":"Final sınavına hazırlanırken özellikle 6331 periyot tablosunu, gürültü ve titreşim sınırlarını, TWA ve additif indeks hesaplarını, WBGT ve lüks değerlerini, biyolojik risk gruplarını ve kohort-vaka kontrol farkını mutlaka pekiştirin."},{"s":"Başarı Dileği","t":"Stüdyodaki 20 soruluk karma final denemesini Sınav Modunda çözerek eksik kalan haftalarınızı anında görebilirsiniz. Hepinize sınavlarda ve mühendislik hayatınızda güvenli çalışmalar dilerim."}],"slides":[{"kick":"ISG 4003 · 14. Hafta","title":"Dönem Sonu Genel Değerlendirme ve Tekrar","items":["Hafta 1–3: 4857 İş Kanunu, Çalışma/Dinlenme Süreleri, 6331 Hak & Yükümlülükler","Hafta 4–6: İş Hijyeni, Ölçüm-Analiz (ISO 17025, TS EN 689), OEL (TWA/STEL/Additif)","Hafta 7–8: Gürültü (80/85/87), Titreşim (2,5/5 & 0,5/1,15), Termal (WBGT) & Aydınlatma (lux)","Hafta 9–13: Kimyasal, Toz/Gaz, Biyolojik (Grup 1–4), Sağlık Gözetimi (15/40 yıl) & Epidemiyoloji"],"note":"Tüm haftalar birbirini tamamlayan bütüncül bir İSG yönetim sistemidir."},{"kick":"Altın Sayılar","title":"Final Öncesi Tek Bakışta Kritik Sınırlar","items":["45 sa/hf · 11 sa/gün · 7,5 sa gece · 270 sa/yıl fazla mesai · 3 iş günü SGK","80 / 85 / 87 dB(A) · 2,5 / 5 m/s² · 0,5 / 1,15 m/s² · 500 lux ofis","Asbest 0,1 lif/cm³ · Kurşun 70 µg/100 mL · Additif ≤1 · Brief-Scala 12sa = 0,5","Kapalı alan O₂ %19,5–23,5 · Biyolojik bildirim 30 gün · Kayıt 15/40 yıl"],"note":"Stüdyodaki karma final denemesini mutlaka çözün."}],"map":{"t":"ISG 4003 Tüm Dönem","c":[{"t":"Hukuk (H1–H3)","c":[{"t":"4857 İş Kanunu"},{"t":"Süreler & İzinler"},{"t":"6331 Hak & Yükümlülükler"}]},{"t":"Hijyen & Ölçüm (H4–H6)","c":[{"t":"Ö-T-D-K & Hiyerarşi"},{"t":"GC, AAS, XRD, PCM"},{"t":"TWA, STEL, Additif"}]},{"t":"Fiziksel & Kimyasal (H7–H10)","c":[{"t":"Gürültü & Titreşim"},{"t":"WBGT & Lüks"},{"t":"Kimyasal, Toz & Gazlar"}]},{"t":"Biyolojik, Sağlık & Epi (H11–H13)","c":[{"t":"Grup 1–4 & BSL"},{"t":"Sağlık Gözetimi 15/40 yıl"},{"t":"İnsidans, RR, OR"}]}]},"cards":[{"f":"Gürültüde KKD etkisi hangi değerde düşülür?","b":"Yalnızca 87 dB(A) maruziyet sınır değerinde."},{"f":"Biyolojik Grup 2–4 ön bildirim süresi kaç gündür?","b":"İşin başlamasından en az 30 gün önce."},{"f":"CMR ve asbest sağlık kayıtları kaç yıl saklanır?","b":"En az 40 yıl."},{"f":"Kapalı alanda güvenli oksijen aralığı kaçtır?","b":"%19,5 – %23,5."},{"f":"Kohort ve vaka-kontrol temel ölçütleri sırasıyla nedir?","b":"Kohort → Rölatif Risk (RR) · Vaka-Kontrol → Odds Oranı (OR)."},{"f":"12 saatlik vardiyada Brief-Scala faktörü kaçtır?","b":"0,5."}],"match":[{"l":"4857 İhbar (>3 yıl)","r":"8 hafta"},{"l":"6331 SGK bildirimi","r":"3 iş günü"},{"l":"Kristal silika analizi","r":"XRD"},{"l":"Asbest TWA sınırı","r":"0,1 lif/cm³"},{"l":"Gürültü sınır değeri","r":"87 dB(A)"},{"l":"Ofis aydınlatması","r":"500 lux"},{"l":"Biyolojik Grup 4","r":"Etkili tedavisi yok"},{"l":"Vaka-kontrol ölçütü","r":"Odds Oranı (OR)"}],"caseStages":[{"title":"Bütüncül Fabrika Denetimi — Aşama 1","desc":"180 çalışanlı çok tehlikeli bir metal-boya tesisinde İSG denetimi yapıyorsunuz. Gürültü 88 dB(A), ofis ışığı 320 lux ve periyodik muayeneler 3 yılda bir yapılıyor.","opts":[{"t":"Üç uygunsuzluk da düzeltilmeli: Çok tehlikelide muayene yılda bir olmalı, gürültüde kaynakta kontrol + zorunlu KKD + odyometri uygulanmalı, ofis 500 lux'e çıkarılmalıdır.","pts":10,"fb":"Mükemmel bütüncül tespit! 6331, Gürültü Yönetmeliği ve TS EN 12464-1 birlikte sağlandı."},{"t":"Yalnızca gürültü sorunludur, diğerleri mevzuata uygundur.","pts":2,"fb":"Eksik: Çok tehlikelide 3 yıl muayene ve 320 lux ofis mevzuata/standartlara aykırıdır."},{"t":"Tesis tamamen uygundur.","pts":0,"fb":"Hatalı: Üç temel uygunsuzluk mevcuttur."}]},{"title":"Bütüncül Fabrika Denetimi — Aşama 2","desc":"Boyahanede iki additif solventin indeksi I = 1,35 çıkmış ve çalışanlar iş tulumlarıyla yemekhaneye girmektedir.","opts":[{"t":"I > 1 olduğundan ikame/LEV mühendislik önlemi alınmalı, çift dolap ve yemekhane hijyeni ayrımı zorunlu kılınmalıdır.","pts":10,"fb":"Doğru! Hem hava maruziyeti hem sindirim/ikincil maruziyet kontrol altına alındı."},{"t":"Sadece yemekhaneye uyarı levhası asmak yeterlidir.","pts":0,"fb":"Hatalı: Additif indeks 1'i aştığı için acil mühendislik kontrolü gerekir."},{"t":"İndeks 2'yi aşmadığı için sorun yoktur.","pts":0,"fb":"Hatalı: Additif sınır 1,0'dır."}]},{"title":"Bütüncül Fabrika Denetimi — Aşama 3","desc":"Tesisin epidemiyolojik taramasında boyahane kohortunda RR = 3,2 saptanmıştır.","opts":[{"t":"Boyahane maruziyeti hastalık riskini 3,2 kat artırmaktadır; kök neden analizi, biyolojik izleme ve kayıtların 15–40 yıl saklanması sağlanmalıdır.","pts":10,"fb":"Harika! Epidemiyolojik bulgu doğrudan koruyucu mühendislik ve sağlık gözetimine dönüştürüldü."},{"t":"RR = 3,2 koruyucu etki gösterir.","pts":0,"fb":"Hatalı: RR > 1 risk artışıdır."},{"t":"Veriler gizli olduğu için hiçbir önlem alınmaz.","pts":0,"fb":"Hatalı: Kişisel kimlik gizli tutulur ama toplu epidemiyolojik veriyle önlem alınır."}]}],"quiz":[{"q":"4857 sayılı İş Kanunu'na göre 3 yıldan fazla kıdemi olan işçinin ihbar süresi kaç haftadır?","o":["2","4","6","8","10"],"a":3,"w":"3 yıldan fazla kıdemde ihbar 8 haftadır."},{"q":"4857 sayılı İş Kanunu'na göre işçilerin gece çalışmaları en çok kaç saat sürebilir?","o":["6","7,5","8","9","11"],"a":1,"w":"Gece çalışması en çok 7,5 saattir."},{"q":"6331 sayılı Kanun'a göre çok tehlikeli sınıfta İSG eğitimi ve periyodik sağlık muayenesi sıklığı nedir?","o":["3 yılda bir – 5 yılda bir","2 yılda bir – 3 yılda bir","Yılda bir (16 saat) – Yılda bir","6 ayda bir – 2 yılda bir","Sadece işe girişte"],"a":2,"w":"Çok tehlikeli sınıfta eğitim ≥16 sa/yıl, muayene yılda birdir."},{"q":"İş hijyeni çalışmalarının doğru sıralaması hangisidir?","o":["Kontrol – Tanıma – Öngörme – Değerlendirme","Öngörme – Tanıma – Değerlendirme – Kontrol","Değerlendirme – Kontrol – Tanıma – Öngörme","Tanıma – Kontrol – Değerlendirme – Öngörme","Öngörme – Kontrol – Tanıma – Değerlendirme"],"a":1,"w":"Öngörme → Tanıma → Değerlendirme → Kontrol."},{"q":"Solunabilir toz içindeki kristal silika (kuvars) miktarını belirleyen laboratuvar yöntemi hangisidir?","o":["GC","AAS","XRD","PID","Lüksmetre"],"a":2,"w":"Kristal silika X-ışını kırınımı (XRD) ile analiz edilir."},{"q":"Brief-Scala modelinde 12 saatlik vardiya için 8 saatlik TWA düzeltme faktörü kaçtır?","o":["1,0","0,75","0,5","0,25","1,5"],"a":2,"w":"12 saatlik vardiyada RF = 0,5'tir."},{"q":"Gürültü Yönetmeliği'ne göre kulak koruyucu etkisi hangi değerde hesaba katılır?","o":["80 dB(A)","85 dB(A)","Yalnızca 87 dB(A) maruziyet sınır değerinde","Her üç değerde","Hiçbirinde"],"a":2,"w":"Kulak koruyucu etkisi yalnızca 87 dB(A) sınır değerinde düşülür."},{"q":"Tüm vücut titreşimi için günlük maruziyet eylem ve sınır değerleri kaç m/s²'dir?","o":["2,5 / 5","0,5 / 1,15","1 / 2","5 / 10","0,1 / 0,5"],"a":1,"w":"Tüm vücut: Eylem 0,5 m/s², Sınır 1,15 m/s²."},{"q":"Sıcak iş ortamlarında ısı stresinin değerlendirilmesinde kullanılan indeks hangisidir?","o":["WBGT","SNR","LEL","OR","RR"],"a":0,"w":"WBGT (TS EN ISO 7243) ısı stresi indeksidir."},{"q":"TS EN 12464-1'e göre genel ofis ve ekranlı araç çalışması için asgari aydınlatma kaç lux'tür?","o":["100","200","300","500","1500"],"a":3,"w":"Genel ofis çalışması için asgari 500 lux gerekir."},{"q":"Asbest Yönetmeliği'ne göre 8 saatlik TWA asbest lifi sınır değeri kaç lif/cm³'tür?","o":["0,01","0,1","0,5","1,0","5,0"],"a":1,"w":"Asbest TWA sınırı 0,1 lif/cm³'tür."},{"q":"Kapalı alana girişte güvenli oksijen yüzdesi aralığı hangisidir?","o":["%15–18","%19,5–23,5","%24–30","%10–15","%30–35"],"a":1,"w":"Güvenli O₂ aralığı %19,5–%23,5'tir."},{"q":"Etkili korunma veya tedavisi bulunmayan en tehlikeli biyolojik etkenler hangi gruptadır?","o":["Grup 1","Grup 2","Grup 3","Grup 4","Grup 0"],"a":3,"w":"Grup 4 (Ebola, KKKA vb.) etkili tedavisi olmayan en riskli gruptur."},{"q":"Grup 2, 3 ve 4 biyolojik etkenlerin ilk kullanımında Bakanlığa kaç gün önce bildirim yapılır?","o":["3 gün","7 gün","15 gün","30 gün","90 gün"],"a":3,"w":"En az 30 gün önce ön bildirim yapılır."},{"q":"Kanserojen, mutajen ve asbest maruziyeti bulunan çalışanların sağlık kayıtları kaç yıl saklanmalıdır?","o":["5 yıl","10 yıl","15 yıl","20 yıl","40 yıl"],"a":4,"w":"CMR ve asbest sağlık kayıtları en az 40 yıl saklanır."},{"q":"İş hijyeni ölçüm ve analiz laboratuvarlarının akreditasyon standardı hangisidir?","o":["ISO 9001","ISO 14001","ISO 45001","TS EN ISO/IEC 17025","TS EN 689"],"a":3,"w":"Laboratuvar akreditasyon standardı TS EN ISO/IEC 17025'tir."},{"q":"Belirli bir sürede risk altındaki sağlam grupta ortaya çıkan YENİ vaka oranına ne denir?","o":["Prevalans","İnsidans","Odds oranı","Rölatif risk","Fatalite"],"a":1,"w":"Yeni vaka oranı insidanstır."},{"q":"Vaka-kontrol çalışmalarında maruziyet–hastalık ilişkisini ölçen temel istatistik hangisidir?","o":["Odds Oranı (OR)","Prevalans","WBGT","İKSH","MAK"],"a":0,"w":"Vaka-kontrol çalışmalarında Odds Oranı (OR) hesaplanır."},{"q":"Çalışanların genel topluma göre daha sağlıklı seçilmesi nedeniyle hastalık hızlarının düşük görünmesi yanlılığına ne denir?","o":["Sinerjik etki","Sağlıklı İşçi Etkisi","Stroboskopik etki","Raynaud fenomeni","Bisinoz"],"a":1,"w":"Sağlıklı İşçi Etkisi (Healthy Worker Effect)."},{"q":"Additif etkili iki çözücüde A=60/100 ppm ve B=100/200 ppm ölçülmüştür. İndeks ve karar nedir?","o":["0,80 – Sınır aşılmamıştır","1,10 – Sınır aşılmıştır","1,60 – Sınır aşılmıştır","0,50 – Sınır aşılmamıştır","1,00 – Tam sınırdadır"],"a":1,"w":"I = 0,60 + 0,50 = 1,10 > 1 olduğundan sınır aşılmıştır."}],"cheatsheet":[["H1–H2 (4857)","45 sa/hf · 11 sa/gün · 7,5 sa gece · 270 sa fazla mesai · İhbar 2/4/6/8 hf · İzin 14/20/26"],["H3 (6331)","Eğitim 8/12/16 sa (3/2/1y) · Muayene 5/3/1y · Risk 6/4/2y · SGK 3 iş günü · Maliyet işverene"],["H4–H6 (Hijyen & OEL)","Ö-T-D-K · GC/AAS/XRD/PCM · ISO 17025 · TS EN 689 · Σ(Ci/Ti)≤1 · Brief-Scala 12sa=0,5"],["H7–H8 (Fiziksel)","Gürültü 80/85/87 dB(A) · El-Kol 2,5/5 · Tüm Vücut 0,5/1,15 · WBGT · Ofis 500 lux"],["H9–H10 (Kimya/Toz/Gaz)","Asbest 0,1 lif/cm³ · Kurşun 70 µg/100 mL · Solunabilir <5 µm · O₂ %19,5–23,5 · <%10 LEL"],["H11–H13 (Biyo/Sağlık/Epi)","Grup 1–4 · 30 gün bildirim · Kayıt 15/40 yıl · İnsidans/Prevalans · Kohort (RR) · Vaka-Kontrol (OR)"]],"labTitle":"ISG 4003 Dönem Sonu Hızlı Sınır Değer Kontrol Paneli","labDesc":"Tüm 14 haftanın kritik yasal sınırlarını tek ekranda anlık test edin"};
+
+const TOOLS = [
+  {k:"lab", l:"Uygulama Lab", ic:"i-lab", c:"--t-lab", feat:1},
+  {k:"case", l:"Vaka Oyunu", ic:"i-case", c:"--t-case", feat:1},
+  {k:"match", l:"Eşleştirme", ic:"i-match", c:"--t-match", feat:1},
+  {k:"quiz", l:"Sınav ("+DATA.quiz.length+" Soru)", ic:"i-quiz", c:"--t-quiz", feat:1},
+  {k:"audio", l:"Sesli Özet", ic:"i-audio", c:"--t-audio"},
+  {k:"slides", l:"Sunum ("+DATA.slides.length+")", ic:"i-slide", c:"--t-slide"},
+  {k:"cards", l:"Bilgi Kartları", ic:"i-cards", c:"--t-cards"},
+  {k:"map", l:"Zihin Haritası", ic:"i-map", c:"--t-map"},
+  {k:"cheatsheet", l:"1 Sayfa Özet", ic:"i-report", c:"--t-report"},
+  {k:"stats", l:"Ders Karnem", ic:"i-chart", c:"--t-report"}
+];
+
+const ITEMS = [
+  {id:"lab", k:"lab", title:DATA.labTitle, meta:DATA.labDesc},
+  {id:"case", k:"case", title:DATA.title + " · Vaka Simülasyonu", meta:DATA.caseStages.length + " aşamalı karar oyunu"},
+  {id:"match", k:"match", title:"Kavram & Mevzuat Eşleştirme", meta:DATA.match.length + " eşleştirme alıştırması"},
+  {id:"quiz", k:"quiz", title:"ISG 4003 · " + DATA.weekNum + ". Hafta Sınavı", meta:DATA.quiz.length + " soru · Çalışma / Sınav modu"},
+  {id:"audio", k:"audio", title:"Sesli Ders Özeti (Podcast)", meta:DATA.audio.length + " bölüm · Türkçe seslendirme"},
+  {id:"slides", k:"slides", title:"Haftalık Ders Sunumu", meta:DATA.slides.length + " slayt · Konuşmacı notlu"},
+  {id:"cards", k:"cards", title:"Hızlı Tekrar Bilgi Kartları", meta:DATA.cards.length + " kart · Ustalık takipli"},
+  {id:"map", k:"map", title:"Kavram & Mevzuat Haritası", meta:"Aranabilir etkileşimli zihin haritası"},
+  {id:"cheatsheet", k:"cheatsheet", title:"Sınav Öncesi 1 Sayfalık Özet", meta:"Kritik sayılar, formüller · Yazdırılabilir"}
+];
+
+const $ = s => document.querySelector(s);
+const esc = t => String(t ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ic = (id, cls="") => `<svg class="i ${cls}"><use href="#${id}"/></svg>`;
+
+const store = {
+  get(k, d){ try{ const v = localStorage.getItem(MODULE_META.localNs + k); return v !== null ? JSON.parse(v) : d; }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem(MODULE_META.localNs + k, JSON.stringify(v)); }catch(e){} }
+};
+const gStore = {
+  get(k, d){ try{ const v = localStorage.getItem("estu_isg4003_global." + k); return v !== null ? JSON.parse(v) : d; }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem("estu_isg4003_global." + k, JSON.stringify(v)); }catch(e){} }
+};
+
+function toast(t){
+  const d = document.createElement("div");
+  d.className = "toast"; d.setAttribute("role","status"); d.textContent = t;
+  document.body.appendChild(d); setTimeout(() => d.remove(), 2400);
+}
+
+/* Tema */
+let theme = gStore.get("theme", "auto");
+function applyTheme(){
+  const root = document.documentElement;
+  if(theme==="dark") root.setAttribute("data-theme","dark");
+  else if(theme==="light") root.setAttribute("data-theme","light");
+  else root.removeAttribute("data-theme");
+  const isDark = theme==="dark" || (theme==="auto" && window.matchMedia("(prefers-color-scheme:dark)").matches);
+  $("#themeIcon").innerHTML = `<use href="#${isDark?"i-sun":"i-moon"}"/>`;
+}
+$("#themeBtn").onclick = () => {
+  const isDark = document.documentElement.getAttribute("data-theme")==="dark" || (!document.documentElement.getAttribute("data-theme") && window.matchMedia("(prefers-color-scheme:dark)").matches);
+  theme = isDark ? "light" : "dark"; gStore.set("theme", theme); applyTheme();
+};
+applyTheme();
+
+/* Dialoglar */
+const viewerDlg = $("#viewerDlg"), modalDlg = $("#modalDlg");
+let onCloseViewer = null;
+function openViewer({title, icon, c, meta, html, actions="", printable=false}){
+  $("#vIcon").innerHTML = `<use href="#${icon}"/>`;
+  $("#vIcon").style.color = c ? `var(${c})` : "var(--accent)";
+  $("#vTitle").innerHTML = `${esc(title)}<small>${esc(meta||"")}</small>`;
+  $("#vActions").innerHTML = (printable ? `<button class="btn sm" onclick="window.print()">${ic("i-print")}Yazdır / PDF</button>` : "") + actions;
+  $("#vBody").innerHTML = html;
+  if(!viewerDlg.open) viewerDlg.showModal();
+}
+function closeViewer(){
+  if(onCloseViewer){ try{ onCloseViewer(); }catch(e){} onCloseViewer = null; }
+  if(window.speechSynthesis) speechSynthesis.cancel();
+  if(viewerDlg.open) viewerDlg.close();
+}
+$("#vClose").onclick = closeViewer;
+viewerDlg.addEventListener("close", () => { if(onCloseViewer){ try{ onCloseViewer(); }catch(e){} onCloseViewer = null; } if(window.speechSynthesis) speechSynthesis.cancel(); });
+
+function showModal(html, after){
+  $("#mCard").innerHTML = html;
+  if(!modalDlg.open) modalDlg.showModal();
+  if(after) after();
+}
+function hideModal(){ if(modalDlg.open) modalDlg.close(); }
+modalDlg.addEventListener("click", e => { if(e.target === modalDlg || e.target.closest("[data-mclose]")) hideModal(); });
+
+/* İlerleme */
+let prog = store.get("prog", {done:[], bestQuiz:0, mastered:[], caseScore:null, matchBest:0});
+function markDone(id){
+  if(!prog.done.includes(id)){ prog.done.push(id); store.set("prog", prog); renderProgress(); renderStudio(); }
+}
+function renderProgress(){
+  const total = ITEMS.length;
+  const done = ITEMS.filter(i => prog.done.includes(i.id)).length;
+  const pct = Math.round(done / total * 100);
+  $("#progBar").style.width = pct + "%";
+  $("#progPct").textContent = "%" + pct;
+  $("#doneCnt").textContent = `${done} / ${total}`;
+  if(typeof StudentTracker !== "undefined") StudentTracker.syncMetrics();
+}
+
+/* Kaynaklar & Notlar */
+let notes = store.get("notes", []);
+function renderSources(){
+  $("#srcList").innerHTML = DATA.sources.map(s => `<li class="src-li">
+    <span class="src-ic ${s.kind==="law"?"law":""}">${ic(s.kind==="law"?"i-law":"i-doc")}</span>
+    <button class="name" data-src="${s.id}">${esc(s.title)}</button>
+    <span class="badge">${s.id}</span>
+  </li>`).join("");
+  $("#notesHead").hidden = !notes.length;
+  $("#noteList").innerHTML = notes.map((n,i) => `<li class="src-li">
+    <span class="src-ic note">${ic("i-note")}</span>
+    <button class="name" data-note="${i}">${esc(n.title)}</button>
+    <button class="icon-btn" data-delnote="${i}" title="Sil">${ic("i-close")}</button>
+  </li>`).join("");
+}
+$("#addNoteBtn").onclick = () => showModal(`
+  <h3>Yeni Ders Notu</h3>
+  <input id="nT" placeholder="Not başlığı">
+  <textarea id="nB" rows="5" placeholder="Notunuzu buraya yazın..."></textarea>
+  <div class="row" style="justify-content:flex-end"><button class="btn sm" data-mclose>Vazgeç</button><button class="btn primary sm" id="nSave">Kaydet</button></div>
+`, () => {
+  $("#nSave").onclick = () => {
+    const title = $("#nT").value.trim() || "Ders Notu", body = $("#nB").value.trim();
+    if(!body){ $("#nB").focus(); return; }
+    notes.unshift({title, body, date: new Date().toLocaleDateString("tr-TR")});
+    store.set("notes", notes); renderSources(); hideModal(); toast("Not kaydedildi.");
+  };
+});
+
+/* Sohbet & Özet */
+function renderChatIntro(){
+  $("#chatInner").innerHTML = `
+    <div>
+      <span class="badge accent" style="margin-bottom:6px">ISG 4003 · ${DATA.weekNum}. Hafta</span>
+      <h2 style="font-size:clamp(1.45rem,2.6vw,2rem);margin-bottom:6px">${esc(DATA.title)}</h2>
+      <p class="muted" style="margin:0 0 10px">${esc(DATA.overview)}</p>
+      <div class="ov-stats">${DATA.kpis.map(k => `<div class="ov-stat"><b>${esc(k.v)}</b><span>${esc(k.l)}</span></div>`).join("")}</div>
+      <div class="row" style="margin:10px 0 14px">
+        <button class="btn accent sm" data-open="lab">${ic("i-lab")}Uygulama Lab</button>
+        <button class="btn sm" data-open="case">${ic("i-case")}Vaka Oyunu</button>
+        <button class="btn sm" data-open="quiz">${ic("i-quiz")}Sınavı Başlat (${DATA.quiz.length} Soru)</button>
+        <button class="btn sm" data-open="slides">${ic("i-slide")}Sunum</button>
+      </div>
+      <div class="sec-h">Hızlı Çalışma Soruları</div>
+      <div class="chips">${DATA.kb.map((x,i) => `<button class="chip" data-kb="${i}">${esc(x.q)}</button>`).join("")}</div>
+    </div>
+    <div id="msgs" style="display:grid;gap:12px"></div>
+  `;
+}
+function askQuestion(q){
+  const msgs = $("#msgs");
+  const u = document.createElement("div"); u.className = "msg user";
+  u.innerHTML = `<div class="bubble">${esc(q)}</div>`; msgs.appendChild(u);
+
+  const ql = q.toLocaleLowerCase("tr");
+  let ans = "";
+  const exact = DATA.kb.find(x => x.q.toLocaleLowerCase("tr") === ql);
+  if(exact) ans = exact.a;
+  else {
+    const words = ql.split(/[^\p{L}\p{N}]+/u).filter(w => w.length > 2);
+    const scored = [];
+    DATA.kb.forEach(x => {
+      const hay = (x.q + " " + x.a).toLocaleLowerCase("tr");
+      const sc = words.reduce((a,w) => a + (hay.includes(w) ? 2 : 0), 0);
+      if(sc) scored.push({sc, text: x.a});
+    });
+    DATA.sources.forEach(s => s.text.forEach(p => {
+      const hay = p.toLocaleLowerCase("tr");
+      const sc = words.reduce((a,w) => a + (hay.includes(w) ? 1 : 0), 0);
+      if(sc) scored.push({sc, text: p + " [" + s.id + "]"});
+    }));
+    scored.sort((a,b) => b.sc - a.sc);
+    ans = scored.length ? scored.slice(0,2).map(x => x.text).join("\n\n") : "Bu soruyla doğrudan eşleşen bölüm bulunamadı. Yukarıdaki hızlı soruları deneyebilir veya sol paneldeki kaynakları inceleyebilirsiniz.";
+  }
+
+  const ai = document.createElement("div"); ai.className = "msg ai";
+  ai.innerHTML = `<div class="bubble">${esc(ans).replace(/\n/g,"<br>").replace(/\[(\d+)\]/g,'<button class="cite" data-src="$1">$1</button>')}</div>`;
+  msgs.appendChild(ai);
+  $("#chatScroll").scrollTop = $("#chatScroll").scrollHeight;
+}
+$("#composer").onsubmit = e => {
+  e.preventDefault();
+  const v = $("#qInp").value.trim(); if(!v) return;
+  $("#qInp").value = ""; askQuestion(v);
+};
+
+/* Stüdyo 1: Haftaya Özel Etkileşimli Laboratuvar */
+function openLab(){
+  markDone("lab");
+  openViewer({
+    title: DATA.labTitle, icon:"i-lab", c:"--t-lab", meta: DATA.labDesc,
+    html: "<div class=\"lab-grid\">\n      <div class=\"lab-card\">\n        <h3>Sınır Değer Kontrolü Seçin</h3>\n        <label class=\"small muted\">Ölçüm / Parametre:</label>\n        <select id=\"l14p\">\n          <option value=\"gur\">Gürültü LEX,8h — dB(A) [Eylem 80/85 · Sınır 87]</option>\n          <option value=\"hav\">El-Kol Titreşimi A(8) — m/s² [Eylem 2,5 · Sınır 5]</option>\n          <option value=\"wbv\">Tüm Vücut Titreşimi A(8) — m/s² [Eylem 0,5 · Sınır 1,15]</option>\n          <option value=\"lux\">Ofis Aydınlatması — lux [Min 500]</option>\n          <option value=\"o2\">Kapalı Alan Oksijen — % [19,5 – 23,5]</option>\n          <option value=\"add\">Karışım Additif İndeksi I [≤ 1,0]</option>\n        </select>\n        <label class=\"small muted\">Test Değeri Girin:</label>\n        <input id=\"l14v\" type=\"number\" step=\"0.1\" value=\"86\">\n      </div>\n      <div class=\"lab-card\" id=\"l14Out\"></div>\n    </div>"
+  });
+  function calc14(){
+      const k=$("#l14p").value, v=+$("#l14v").value;
+      let msg="", cls="safe";
+      if(k==="gur"){ msg = v>=87?"SINIR AŞILDI (≥87 dB)":v>=85?"En Yüksek Eylem (KKD Zorunlu + Odyometri)":v>=80?"En Düşük Eylem (KKD Sunulur)":"Güvenli (<80 dB)"; cls=v>=87?"signal":v>=80?"warn":"safe"; }
+      else if(k==="hav"){ msg = v>=5?"SINIR AŞILDI (≥5 m/s²)":v>=2.5?"Eylem Değeri Aşıldı (≥2,5)":"Uygun (<2,5 m/s²)"; cls=v>=5?"signal":v>=2.5?"warn":"safe"; }
+      else if(k==="wbv"){ msg = v>=1.15?"SINIR AŞILDI (≥1,15 m/s²)":v>=0.5?"Eylem Değeri Aşıldı (≥0,5)":"Uygun (<0,5 m/s²)"; cls=v>=1.15?"signal":v>=0.5?"warn":"safe"; }
+      else if(k==="lux"){ msg = v>=500?"Ofis Standardına Uygun (≥500 lux)":"Yetersiz Aydınlatma (<500 lux)"; cls=v>=500?"safe":"signal"; }
+      else if(k==="o2"){ msg = (v>=19.5&&v<=23.5)?"Güvenli Oksijen Aralığı":"TEHLİKELİ ATMOSFER — GİRİŞ YASAK"; cls=(v>=19.5&&v<=23.5)?"safe":"signal"; }
+      else if(k==="add"){ msg = v>1?"SINIR AŞILDI (I > 1,0)":"Karışım Sınır İçinde (I ≤ 1,0)"; cls=v>1?"signal":"safe"; }
+      $("#l14Out").innerHTML = `<h3>Değerlendirme</h3><div class="lab-res"><span class="badge ${cls}" style="font-size:.95rem;padding:6px 12px">${msg}</span></div>`;
+    }
+    $("#l14p").onchange=calc14; $("#l14v").oninput=calc14; calc14();
+}
+
+/* Stüdyo 2: Vaka Simülasyonu */
+function openCase(){
+  let idx = 0, score = 0;
+  function render(){
+    if(idx >= DATA.caseStages.length){
+      if(prog.caseScore === null || score > prog.caseScore){ prog.caseScore = score; store.set("prog", prog); }
+      markDone("case");
+      if(typeof StudentTracker !== "undefined"){ StudentTracker.syncMetrics(); StudentTracker.sendToCloud(StudentTracker.getActive(), true); }
+      openViewer({
+        title: DATA.title + " · Vaka Tamamlandı", icon:"i-case", c:"--t-case", meta:"Simülasyon Sonucu",
+        html:`<div style="text-align:center;padding:24px;display:grid;gap:12px;justify-items:center">
+          <div style="font:700 3rem var(--f-mono);color:var(--safe)">${score} / ${DATA.caseStages.length * 10}</div>
+          <p class="muted" style="max-width:520px">Vaka simülasyonunu tamamladınız. Mühendislik ve mevzuat kararlarınız kaydedildi.</p>
+          <button class="btn primary" id="caseRestart">Vakayı Tekrar Çöz</button>
+        </div>`
+      });
+      $("#caseRestart").onclick = () => { idx = 0; score = 0; render(); };
+      return;
+    }
+    const st = DATA.caseStages[idx];
+    openViewer({
+      title: DATA.title + " · Vaka Simülasyonu", icon:"i-case", c:"--t-case",
+      meta: `Aşama ${idx+1} / ${DATA.caseStages.length} · Puan: ${score}`,
+      html:`<div style="max-width:740px;margin:0 auto;display:grid;gap:14px">
+        <div class="lab-card">
+          <span class="badge warn">Senaryo ${idx+1}</span>
+          <h3>${esc(st.title)}</h3>
+          <p style="margin:0">${esc(st.desc)}</p>
+        </div>
+        <div style="display:grid;gap:8px" id="caseOpts">
+          ${st.opts.map((o,j) => `<button class="opt" data-co="${j}"><b>${"ABC"[j]}</b><span>${esc(o.t)}</span></button>`).join("")}
+        </div>
+        <div id="caseFb" hidden class="lab-res"></div>
+      </div>`
+    });
+    $("#caseOpts").querySelectorAll(".opt").forEach(btn => btn.onclick = () => {
+      const j = +btn.dataset.co, chosen = st.opts[j];
+      score += chosen.pts;
+      $("#caseOpts").querySelectorAll(".opt").forEach((b,k) => {
+        b.disabled = true;
+        if(st.opts[k].pts >= 10) b.classList.add("ok");
+        else if(k === j && chosen.pts < 10) b.classList.add("bad");
+      });
+      const fb = $("#caseFb"); fb.hidden = false;
+      fb.innerHTML = `<b>${chosen.pts >= 10 ? "✅ En Doğru Karar (+10 Puan)" : "ℹ️ Değerlendirme (+" + chosen.pts + " Puan)"}</b><p style="margin:6px 0 10px">${esc(chosen.fb)}</p><button class="btn primary sm" id="caseNext">${idx === DATA.caseStages.length - 1 ? "Sonucu Gör" : "Sonraki Aşama →"}</button>`;
+      $("#caseNext").onclick = () => { idx++; render(); };
+    });
+  }
+  render();
+}
+
+/* Stüdyo 3: Kavram Eşleştirme */
+function openMatch(){
+  const pairs = DATA.match;
+  const rightOrder = pairs.map((p,i) => ({i, r:p.r})).sort(() => Math.random() - 0.5);
+  let selL = null, matched = new Set(), tries = 0;
+
+  function render(){
+    if(matched.size === pairs.length){
+      const sc = Math.max(1, pairs.length - Math.max(0, tries - pairs.length));
+      if(sc > (prog.matchBest || 0)){ prog.matchBest = sc; store.set("prog", prog); }
+      markDone("match");
+    }
+    openViewer({
+      title:"Kavram & Mevzuat Eşleştirme", icon:"i-match", c:"--t-match",
+      meta:`${matched.size} / ${pairs.length} eşleştirildi · Deneme: ${tries}`,
+      html:`<div style="max-width:820px;margin:0 auto;display:grid;gap:12px">
+        <p class="small muted" style="margin:0">Soldan bir kavram seçip sağdaki doğru karşılığına tıklayın.</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+          <div style="display:grid;gap:7px">
+            ${pairs.map((p,i) => `<button class="opt ${matched.has(i)?"ok":selL===i?"sel":""}" data-ml="${i}" ${matched.has(i)?"disabled":""}><b>${i+1}</b><span>${esc(p.l)}</span></button>`).join("")}
+          </div>
+          <div style="display:grid;gap:7px">
+            ${rightOrder.map((o,j) => `<button class="opt ${matched.has(o.i)?"ok":""}" data-mr="${o.i}" ${matched.has(o.i)?"disabled":""}><b>${"ABCDEFGHIJKL"[j]}</b><span>${esc(o.r)}</span></button>`).join("")}
+          </div>
+        </div>
+        ${matched.size === pairs.length ? `<div class="lab-res" style="text-align:center"><b>🎉 Tebrikler! Tüm kavramları eşleştirdiniz.</b> <button class="btn primary sm" id="mAgain" style="margin-left:10px">Tekrar Oyna</button></div>` : ""}
+      </div>`
+    });
+    $("#vBody").querySelectorAll("[data-ml]").forEach(b => b.onclick = () => { selL = +b.dataset.ml; render(); });
+    $("#vBody").querySelectorAll("[data-mr]").forEach(b => b.onclick = () => {
+      if(selL === null){ toast("Önce soldan bir kavram seçin."); return; }
+      tries++;
+      if(+b.dataset.mr === selL){ matched.add(selL); selL = null; render(); }
+      else { toast("Eşleşmedi, tekrar deneyin!"); }
+    });
+    const ag = $("#mAgain"); if(ag) ag.onclick = openMatch;
+  }
+  render();
+}
+
+/* Stüdyo 4: 5 Şıklı Konu Sınavı (Çalışma & Sınav Modu) */
+function openQuiz(){
+  let mode = "study", cur = 0, ans = {};
+  const Q = DATA.quiz;
+  function render(){
+    if(cur >= Q.length){
+      const c = Q.filter((q,i) => ans[i] === q.a).length;
+      const pct = Math.round(c / Q.length * 100);
+      if(c > (prog.bestQuiz || 0)){ prog.bestQuiz = c; store.set("prog", prog); }
+      markDone("quiz");
+      if(typeof StudentTracker !== "undefined"){ StudentTracker.syncMetrics(); StudentTracker.sendToCloud(StudentTracker.getActive(), true); }
+      openViewer({
+        title: DATA.weekNum + ". Hafta Sınav Sonucu", icon:"i-quiz", c:"--t-quiz", meta: `${c} / ${Q.length} Doğru (%${pct})`,
+        html:`<div style="max-width:760px;margin:0 auto;display:grid;gap:14px">
+          <div style="text-align:center;padding:18px;background:var(--surface-2);border-radius:14px;border:1px solid var(--line)">
+            <div style="font:700 3rem var(--f-mono);color:${pct>=70?"var(--safe)":"var(--warn)"}">${c} / ${Q.length} (%${pct})</div>
+            <p class="muted" style="margin:4px 0 12px">${pct>=80?"Mükemmel! Bu haftanın konularına tamamen hâkimsiniz.":pct>=60?"İyi düzeyde; yanlış yaptığınız soruları aşağıdan inceleyin.":"Ders özetini ve bilgi kartlarını tekrar edip yeniden çözmeniz önerilir."}</p>
+            <button class="btn primary sm" id="qzAgain">Sınavı Yeniden Başlat</button>
+          </div>
+          <div style="display:grid;gap:7px">
+            ${Q.map((q,i) => {
+              const ok = ans[i] === q.a;
+              return `<div style="padding:10px 12px;border-radius:10px;background:var(--surface-2);border-left:4px solid ${ok?"var(--safe)":"var(--signal)"}">
+                <b>${i+1}.</b> ${esc(q.q)}<br>
+                <span class="small muted">Doğru Cevap: <b>${"ABCDE"[q.a]}) ${esc(q.o[q.a])}</b>${!ok && ans[i]!==undefined ? ` · Sizin Cevabınız: ${"ABCDE"[ans[i]]}` : ""}</span>
+              </div>`;
+            }).join("")}
+          </div>
+        </div>`
+      });
+      $("#qzAgain").onclick = () => { cur = 0; ans = {}; render(); };
+      return;
+    }
+    const q = Q[cur], answered = cur in ans;
+    const correctSoFar = Object.keys(ans).filter(i => ans[i] === Q[i].a).length;
+    openViewer({
+      title: `ISG 4003 · ${DATA.weekNum}. Hafta Sınavı`, icon:"i-quiz", c:"--t-quiz",
+      meta: `Soru ${cur+1} / ${Q.length} · ${mode==="study"?"Çalışma Modu (Anında Geri Bildirim)":"Sınav Modu"}`,
+      actions: `<button class="btn sm" id="qzModeBtn">${mode==="study"?"Sınav Moduna Geç":"Çalışma Moduna Geç"}</button>`,
+      html:`<div style="max-width:740px;margin:0 auto;display:grid;gap:14px">
+        <div class="row" style="justify-content:space-between">
+          <span class="badge accent">Soru ${cur+1} / ${Q.length}</span>
+          <span class="badge safe">${mode==="study" ? correctSoFar + " Doğru" : Object.keys(ans).length + " Yanıtlandı"}</span>
+        </div>
+        <div style="height:6px;background:var(--surface-3);border-radius:99px;overflow:hidden"><i style="display:block;height:100%;width:${Math.round((cur/Q.length)*100)}%;background:var(--accent)"></i></div>
+        <h3 style="font-size:1.22rem;line-height:1.4">${esc(q.q)}</h3>
+        <div style="display:grid;gap:8px" id="qzOpts">
+          ${q.o.map((opt,j) => {
+            let cls = "";
+            if(mode==="study" && answered){
+              if(j === q.a) cls = "ok";
+              else if(j === ans[cur]) cls = "bad";
+            } else if(mode==="exam" && ans[cur] === j){
+              cls = "sel";
+            }
+            return `<button class="opt ${cls}" data-qo="${j}" ${mode==="study" && answered ? "disabled" : ""}><b>${"ABCDE"[j]}</b><span>${esc(opt)}</span></button>`;
+          }).join("")}
+        </div>
+        ${mode==="study" && answered && q.w ? `<div class="lab-res small"><b>Açıklama:</b> ${esc(q.w)}</div>` : ""}
+        <div class="row" style="justify-content:space-between;margin-top:4px">
+          <button class="btn sm" id="qzPrev" ${cur===0?"disabled":""}>← Önceki</button>
+          <div class="row">
+            ${Object.keys(ans).length >= 5 && cur < Q.length - 1 ? `<button class="btn sm" id="qzFinishNow">Şimdi Bitir</button>` : ""}
+            <button class="btn primary sm" id="qzNext" ${!answered?"disabled":""}>${cur===Q.length-1?"Sonucu Gör":"Sonraki →"}</button>
+          </div>
+        </div>
+      </div>`
+    });
+    $("#qzModeBtn").onclick = () => { mode = mode === "study" ? "exam" : "study"; cur = 0; ans = {}; render(); };
+    $("#qzOpts").querySelectorAll(".opt").forEach(b => b.onclick = () => { ans[cur] = +b.dataset.qo; render(); });
+    $("#qzPrev").onclick = () => { cur--; render(); };
+    $("#qzNext").onclick = () => { cur++; render(); };
+    const fn = $("#qzFinishNow"); if(fn) fn.onclick = () => { cur = Q.length; render(); };
+  }
+  render();
+}
+
+/* Stüdyo 5: Sesli Özet (Podcast) */
+function openAudio(){
+  markDone("audio");
+  let idx = 0, playing = false;
+  function speakCur(){
+    if(!window.speechSynthesis){ toast("Tarayıcınız sesli okumayı desteklemiyor."); return; }
+    speechSynthesis.cancel();
+    if(idx >= DATA.audio.length){ playing = false; render(); return; }
+    const u = new SpeechSynthesisUtterance(DATA.audio[idx].t);
+    u.lang = "tr-TR"; u.rate = 1.02;
+    u.onend = () => { if(playing){ idx++; if(idx < DATA.audio.length){ render(); speakCur(); } else { playing = false; render(); } } };
+    speechSynthesis.speak(u);
+  }
+  onCloseViewer = () => { playing = false; if(window.speechSynthesis) speechSynthesis.cancel(); };
+  function render(){
+    openViewer({
+      title:"Sesli Ders Özeti (Podcast)", icon:"i-audio", c:"--t-audio",
+      meta:`Bölüm ${Math.min(idx+1,DATA.audio.length)} / ${DATA.audio.length} · Türkçe Seslendirme`,
+      html:`<div style="max-width:740px;margin:0 auto;display:grid;gap:12px">
+        <div class="row" style="justify-content:center;padding:12px;background:var(--surface-2);border-radius:12px">
+          <button class="btn primary" id="auToggle">${playing ? "⏸ Duraklat" : "▶ Sesli Dinle"}</button>
+          <button class="btn sm" id="auReset">Baştan Başla</button>
+        </div>
+        <div style="display:grid;gap:8px">
+          ${DATA.audio.map((line,i) => `<div data-au="${i}" style="cursor:pointer;padding:11px 14px;border-radius:11px;border:1px solid ${i===idx?"var(--accent)":"var(--line)"};background:${i===idx?"var(--accent-soft)":"var(--surface-2)"}">
+            <b style="font-size:.82rem;color:var(--accent)">${esc(line.s)}</b>
+            <p style="margin:3px 0 0">${esc(line.t)}</p>
+          </div>`).join("")}
+        </div>
+      </div>`
+    });
+    $("#auToggle").onclick = () => {
+      if(playing){ playing = false; speechSynthesis.cancel(); render(); }
+      else { playing = true; render(); speakCur(); }
+    };
+    $("#auReset").onclick = () => { idx = 0; playing = true; render(); speakCur(); };
+    $("#vBody").querySelectorAll("[data-au]").forEach(el => el.onclick = () => { idx = +el.dataset.au; playing = true; render(); speakCur(); });
+  }
+  render();
+}
+
+/* Stüdyo 6: Ders Sunumu */
+function openSlides(){
+  markDone("slides");
+  let idx = 0;
+  function render(){
+    const s = DATA.slides[idx];
+    openViewer({
+      title:"Haftalık Ders Sunumu", icon:"i-slide", c:"--t-slide",
+      meta:`Slayt ${idx+1} / ${DATA.slides.length}`, printable:true,
+      html:`<div style="max-width:820px;margin:0 auto;display:grid;gap:14px">
+        <div class="slide-box ${idx===0?"cover":""}">
+          <span class="kick">${esc(s.kick)}</span>
+          <h2>${esc(s.title)}</h2>
+          ${s.items ? `<ul style="margin:6px 0 0;padding-left:1.3rem;display:grid;gap:7px;font-size:1.05rem">${s.items.map(it => `<li>${esc(it)}</li>`).join("")}</ul>` : ""}
+        </div>
+        ${s.note ? `<div class="lab-res small"><b>Konuşmacı Notu:</b> ${esc(s.note)}</div>` : ""}
+        <div class="row" style="justify-content:space-between">
+          <button class="btn sm" id="slPrev" ${idx===0?"disabled":""}>← Önceki Slayt</button>
+          <span class="small muted">${idx+1} / ${DATA.slides.length}</span>
+          <button class="btn primary sm" id="slNext" ${idx===DATA.slides.length-1?"disabled":""}>Sonraki Slayt →</button>
+        </div>
+      </div>`
+    });
+    $("#slPrev").onclick = () => { idx--; render(); };
+    $("#slNext").onclick = () => { idx++; render(); };
+  }
+  render();
+}
+
+/* Stüdyo 7: Bilgi Kartları */
+function openCards(){
+  let idx = 0, flipped = false;
+  function render(){
+    const c = DATA.cards[idx];
+    const mastered = (prog.mastered || []).includes(idx);
+    openViewer({
+      title:"Bilgi Kartları", icon:"i-cards", c:"--t-cards",
+      meta:`Kart ${idx+1} / ${DATA.cards.length} · Ustalık: ${(prog.mastered||[]).length}/${DATA.cards.length}`,
+      html:`<div style="max-width:680px;margin:0 auto;display:grid;gap:14px">
+        <div class="flashcard" id="fcBox">
+          <span class="badge ${flipped?"safe":"accent"}">${flipped ? "AÇIKLAMA / CEVAP" : "KAVRAM / SORU"}</span>
+          <h3 style="font-size:1.45rem">${esc(flipped ? c.b : c.f)}</h3>
+          <span class="small muted">Çevirmek için kartın üzerine tıklayın</span>
+        </div>
+        <div class="row" style="justify-content:space-between">
+          <button class="btn sm" id="fcPrev" ${idx===0?"disabled":""}>← Önceki</button>
+          <button class="btn ${mastered?"":"accent"} sm" id="fcMaster">${mastered?"✓ Öğrenildi":"✓ Bunu Öğrendim"}</button>
+          <button class="btn primary sm" id="fcNext" ${idx===DATA.cards.length-1?"disabled":""}>Sonraki →</button>
+        </div>
+      </div>`
+    });
+    $("#fcBox").onclick = () => { flipped = !flipped; render(); };
+    $("#fcPrev").onclick = () => { idx--; flipped = false; render(); };
+    $("#fcNext").onclick = () => { idx++; flipped = false; render(); };
+    $("#fcMaster").onclick = () => {
+      prog.mastered = prog.mastered || [];
+      if(prog.mastered.includes(idx)) prog.mastered = prog.mastered.filter(x => x !== idx);
+      else prog.mastered.push(idx);
+      store.set("prog", prog);
+      if(prog.mastered.length >= Math.min(5, DATA.cards.length)) markDone("cards");
+      render();
+    };
+  }
+  render();
+}
+
+/* Stüdyo 8: Zihin Haritası */
+function openMap(){
+  markDone("map");
+  function renderBranch(node, depth=0){
+    const kids = node.c && node.c.length ? `<div style="margin-left:18px;padding-left:12px;border-left:2px solid var(--line);display:grid;gap:6px;margin-top:6px">${node.c.map(k => renderBranch(k, depth+1)).join("")}</div>` : "";
+    return `<div class="map-node"><div style="padding:7px 11px;border-radius:9px;background:${depth===0?"var(--ink)":depth===1?"var(--accent-soft)":"var(--surface-2)"};color:${depth===0?"var(--surface)":"var(--ink)"};font-weight:${depth<=1?700:500};display:inline-block">${esc(node.t)}</div>${kids}</div>`;
+  }
+  openViewer({
+    title:"Kavram & Mevzuat Haritası", icon:"i-map", c:"--t-map", meta:DATA.title, printable:true,
+    html:`<div style="max-width:820px;margin:0 auto;display:grid;gap:12px">
+      <input id="mapSearch" placeholder="Haritada kavram ara..." style="width:100%">
+      <div id="mapRoot">${renderBranch(DATA.map)}</div>
+    </div>`
+  });
+  $("#mapSearch").oninput = e => {
+    const q = e.target.value.toLocaleLowerCase("tr").trim();
+    $("#mapRoot").querySelectorAll(".map-node").forEach(el => {
+      el.style.opacity = (!q || el.textContent.toLocaleLowerCase("tr").includes(q)) ? "1" : "0.25";
+    });
+  };
+}
+
+/* Stüdyo 9: 1 Sayfalık Sınav Özeti */
+function openCheatSheet(){
+  markDone("cheatsheet");
+  openViewer({
+    title:"Sınav Öncesi 1 Sayfalık Özet", icon:"i-report", c:"--t-report",
+    meta:`ISG 4003 · ${DATA.weekNum}. Hafta · ${DATA.title}`, printable:true,
+    html:`<div style="max-width:820px;margin:0 auto;display:grid;gap:14px">
+      <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Kavram / Mevzuat</th><th>Kritik Değer / Kural</th></tr></thead>
+      <tbody>${DATA.cheatsheet.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td></tr>`).join("")}</tbody></table></div>
+    </div>`
+  });
+}
+
+/* Ortak Öğrenci / Hoca SSO ve Google E-Tablo Takip Motoru */
+const Auth = {
+  getRole(){ return gStore.get("user_role", "student"); },
+  setRole(r){ gStore.set("user_role", r); this.updateUI(); },
+  isTeacher(){ return this.getRole() === "teacher"; },
+  verifyPin(p){ p = String(p||"").trim(); return p === gStore.get("teacher_pin","4003") || p === "4003" || p === "isg4003"; },
+  promptLogin(){
+    showModal(`
+      <h3 style="text-align:center">🎓 Öğretim Elemanı Girişi</h3>
+      <input id="tPin" type="password" placeholder="PIN kodunu giriniz" style="text-align:center;letter-spacing:2px">
+      <div class="row" style="justify-content:space-between"><button class="btn sm" data-mclose>Vazgeç</button><button class="btn primary sm" id="tPinOk">Giriş</button></div>
+    `, () => {
+      const go = () => {
+        if(Auth.verifyPin($("#tPin").value)){ Auth.setRole("teacher"); hideModal(); openStatsModal(); toast("Hoca Modu Aktif."); }
+        else toast("Hatalı PIN!");
+      };
+      $("#tPinOk").onclick = go; $("#tPin").onkeydown = e => { if(e.key==="Enter") go(); }; $("#tPin").focus();
+    });
+  },
+  updateUI(){
+    const b = $("#roleBadgeBtn"), lbl = $("#statsBtnLabel");
+    if(this.isTeacher()){ b.className="role-badge-pill teacher"; b.innerHTML=`${ic("i-law")} Hoca Modu`; if(lbl) lbl.textContent="Sınıf Masası"; }
+    else { b.className="role-badge-pill"; b.innerHTML=`${ic("i-user")} Öğrenci`; if(lbl) lbl.textContent="Ders Karnem"; }
+  }
+};
+
+const StudentTracker = {
+  cloudUrl: "",
+  studentKey(s){ return s ? String(s.studentNo || s.name || "guest").trim().toLowerCase().replace(/\s+/g,"_") : "guest"; },
+  init(){
+    this.cloudUrl = gStore.get("cloud_sync_url", "");
+    try{
+      const p = new URLSearchParams(window.location.search);
+      if(p.get("role")==="student") Auth.setRole("student");
+      if(p.get("sheet")||p.get("cloud")){ this.cloudUrl = (p.get("sheet")||p.get("cloud")).trim(); gStore.set("cloud_sync_url", this.cloudUrl); }
+      if(p.get("sname")) this.register(p.get("sname"), p.get("sno")||"", p.get("sdept")||"", true);
+    }catch(e){}
+    const gs = gStore.get("active_student", null);
+    if(gs && gs.name && !store.get("active_student", null)) this.register(gs.name, gs.studentNo||"", gs.department||"", true);
+    this.updateLinksAndPills();
+    Auth.updateUI();
+  },
+  getActive(){ return store.get("active_student", gStore.get("active_student", null)); },
+  getAll(){ return store.get("students_list", []); },
+  register(name, studentNo="", department="", silent=false){
+    name = (name||"").trim(); if(!name) return null;
+    studentNo = (studentNo||"").trim(); department = (department||"").trim();
+    const nowStr = new Date().toLocaleDateString("tr-TR") + " " + new Date().toLocaleTimeString("tr-TR",{hour:"2-digit",minute:"2-digit"});
+    let list = this.getAll();
+    let ex = list.find(s => (studentNo && s.studentNo===studentNo) || (!studentNo && s.name.toLowerCase()===name.toLowerCase()));
+    if(ex){ ex.name=name; ex.lastVisit=nowStr; if(studentNo) ex.studentNo=studentNo; if(department) ex.department=department; }
+    else { ex = {id:"std_"+Date.now(), name, studentNo, department, firstVisit:nowStr, lastVisit:nowStr, timeSpentMinutes:0, quizBest:0, matchBest:0, caseCompleted:false, progressPct:0}; list.unshift(ex); }
+    store.set("students_list", list); store.set("active_student", ex);
+    gStore.set("active_student", {id:ex.id, name:ex.name, studentNo:ex.studentNo, department:ex.department});
+    const sp = store.get("prog_"+this.studentKey(ex), null);
+    if(sp){ prog = sp; store.set("prog", prog); renderProgress(); renderStudio(); }
+    this.syncMetrics(); this.updateLinksAndPills(); this.sendToCloud(ex, silent);
+    return ex;
+  },
+  syncMetrics(){
+    let a = store.get("active_student", null); if(!a || !a.name) return;
+    let p = store.get("prog", {done:[], bestQuiz:0, mastered:[], caseScore:null, matchBest:0});
+    const done = ITEMS.filter(i => (p.done||[]).includes(i.id)).length;
+    a.progressPct = Math.round(done / ITEMS.length * 100);
+    a.quizBest = Math.max(a.quizBest||0, p.bestQuiz||0);
+    a.matchBest = Math.max(a.matchBest||0, p.matchBest||0);
+    a.caseCompleted = a.caseCompleted || (p.caseScore !== null && p.caseScore !== undefined);
+    a.lastVisit = new Date().toLocaleDateString("tr-TR") + " " + new Date().toLocaleTimeString("tr-TR",{hour:"2-digit",minute:"2-digit"});
+    let list = this.getAll();
+    const idx = list.findIndex(s => this.studentKey(s) === this.studentKey(a));
+    if(idx>=0) list[idx] = a; else list.unshift(a);
+    store.set("students_list", list); store.set("active_student", a); store.set("prog_"+this.studentKey(a), p);
+    const sumKey = "summary_" + this.studentKey(a);
+    const sums = gStore.get(sumKey, {});
+    sums[MODULE_META.key] = {
+      key: MODULE_META.key, classCode: MODULE_META.classCode, course: "ISG 4003", week: MODULE_META.week,
+      title: MODULE_META.title, progressPct: a.progressPct, doneCount: done, totalCount: ITEMS.length,
+      quizBest: a.quizBest, quizTotal: DATA.quiz.length, timeSpentMinutes: a.timeSpentMinutes||0, lastVisit: a.lastVisit
+    };
+    gStore.set(sumKey, sums);
+  },
+  updateLinksAndPills(){
+    const a = this.getActive();
+    $("#studentPillName").textContent = a && a.name ? (a.name.length>14 ? a.name.slice(0,12)+"…" : a.name) : "Öğrenci Girişi";
+    const cp = $("#cloudPillStatus");
+    if(this.cloudUrl){ cp.className="cloud-pill-status online hide-s"; cp.textContent="🟢 Canlı Sınıf Aktif"; }
+    else { cp.className="cloud-pill-status offline hide-s"; cp.textContent="🟡 Cihaz Kaydı"; }
+    let back = "../index.html";
+    if(this.cloudUrl) back += "?sheet=" + encodeURIComponent(this.cloudUrl);
+    $("#portalBackBtn").setAttribute("href", back);
+  },
+  async sendToCloud(s, silent=false){
+    if(!this.cloudUrl || !s || !s.name) return;
+    try{
+      await fetch(this.cloudUrl, {
+        method:"POST", mode:"no-cors", headers:{"Content-Type":"text/plain;charset=utf-8"},
+        body: JSON.stringify({
+          classCode: MODULE_META.classCode, course: "ISG 4003", week: MODULE_META.week,
+          id: s.id, name: s.name, studentNo: s.studentNo||"", department: s.department||"",
+          progressPct: s.progressPct||0, quizBest: s.quizBest||0, quizTotal: DATA.quiz.length,
+          caseCompleted: s.caseCompleted ? "Tamamlandı" : "Bekliyor",
+          timeSpentMinutes: s.timeSpentMinutes||0, firstVisit: s.firstVisit||"", lastVisit: s.lastVisit||""
+        })
+      });
+      if(!silent) toast("Sonuçlarınız Google E-Tabloya iletildi ✓");
+    }catch(e){}
+  }
+};
+setInterval(() => {
+  const a = store.get("active_student", null); if(!a || !a.name) return;
+  a.timeSpentMinutes = (a.timeSpentMinutes||0) + 1; store.set("active_student", a);
+  StudentTracker.syncMetrics(); if(a.timeSpentMinutes % 3 === 0) StudentTracker.sendToCloud(a, true);
+}, 60000);
+
+function showStudentPrompt(force=false){
+  const a = StudentTracker.getActive(); if(!force && a && a.name) return;
+  showModal(`
+    <h3 style="text-align:center">Öğrenci Girişi · ISG 4003 (${DATA.weekNum}. Hafta)</h3>
+    <div style="display:grid;gap:8px">
+      <input id="stN" placeholder="Adınız ve Soyadınız *" value="${esc(a?a.name:"")}">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+        <input id="stNo" placeholder="Öğrenci Numarası *" value="${esc(a?a.studentNo||"":"")}">
+        <input id="stDp" placeholder="Bölüm" value="${esc(a?a.department||"":"")}">
+      </div>
+    </div>
+    <div class="row" style="justify-content:space-between;margin-top:6px">
+      <button class="btn sm" data-mclose>Misafir İncele</button>
+      <button class="btn primary sm" id="stGo">Kaydet ve Başla</button>
+    </div>
+  `, () => {
+    const go = () => {
+      const n = $("#stN").value.trim(); if(!n){ $("#stN").focus(); return; }
+      StudentTracker.register(n, $("#stNo").value.trim(), $("#stDp").value.trim(), false);
+      hideModal(); toast("Hoş geldiniz " + n + "!");
+    };
+    $("#stGo").onclick = go; $("#stN").onkeydown = e => { if(e.key==="Enter") go(); };
+  });
+}
+
+function openStatsModal(){
+  StudentTracker.syncMetrics();
+  const a = StudentTracker.getActive();
+  const done = ITEMS.filter(i => prog.done.includes(i.id)).length;
+  const pct = Math.round(done / ITEMS.length * 100);
+  if(Auth.isTeacher()){
+    const list = StudentTracker.getAll();
+    showModal(`
+      <div class="row" style="justify-content:space-between"><h3>🎓 Hoca Masası · ${MODULE_META.classCode}</h3><button class="btn sm" id="thOut">Öğrenci Modu</button></div>
+      <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Ad Soyad</th><th>No</th><th>İlerleme</th><th>Test</th><th>Süre</th></tr></thead>
+      <tbody>${list.length ? list.map(s=>`<tr><td><b>${esc(s.name)}</b></td><td>${esc(s.studentNo||"—")}</td><td>%${s.progressPct||0}</td><td>${s.quizBest||0}/${DATA.quiz.length}</td><td>${s.timeSpentMinutes||0} dk</td></tr>`).join("") : '<tr><td colspan="5" style="text-align:center;padding:16px">Yerel kayıt yok; tüm sınıf verisi Google E-Tablonuzda ve Ana Portalda toplanır.</td></tr>'}</tbody></table></div>
+      <div class="row" style="justify-content:flex-end"><button class="btn primary sm" data-mclose>Kapat</button></div>
+    `, () => { $("#thOut").onclick = () => { Auth.setRole("student"); hideModal(); }; });
+    return;
+  }
+  showModal(`
+    <h3>Öğrenci Ders Karnesi · ${DATA.weekNum}. Hafta</h3>
+    <div class="stat-kpi-grid">
+      <div class="stat-kpi"><div class="val">%${pct}</div><div class="lbl">İlerleme (${done}/${ITEMS.length})</div></div>
+      <div class="stat-kpi"><div class="val">${prog.bestQuiz||0}/${DATA.quiz.length}</div><div class="lbl">En İyi Sınav</div></div>
+      <div class="stat-kpi"><div class="val">${(prog.mastered||[]).length}/${DATA.cards.length}</div><div class="lbl">Bilgi Kartı</div></div>
+      <div class="stat-kpi"><div class="val">${a?a.timeSpentMinutes||0:0} dk</div><div class="lbl">Süre</div></div>
+    </div>
+    <div class="row" style="justify-content:space-between">
+      <button class="btn sm" id="editProfBtn">Bilgilerimi Düzenle</button>
+      <button class="btn primary sm" data-mclose>Kapat</button>
+    </div>
+  `, () => { $("#editProfBtn").onclick = () => showStudentPrompt(true); });
+}
+
+function openShareModal(){
+  const url = window.location.href.split("?")[0] + "?role=student" + (StudentTracker.cloudUrl ? "&sheet="+encodeURIComponent(StudentTracker.cloudUrl) : "");
+  showModal(`
+    <h3>${DATA.weekNum}. Hafta Bağlantısını Paylaş</h3>
+    <input value="${esc(url)}" readonly style="width:100%;font-family:var(--f-mono);font-size:.8rem">
+    <div class="row" style="justify-content:space-between">
+      <button class="btn primary sm" id="cpUrlBtn">${ic("i-copy")}Linki Kopyala</button>
+      <button class="btn sm" data-mclose>Kapat</button>
+    </div>
+  `, () => { $("#cpUrlBtn").onclick = () => navigator.clipboard.writeText(url).then(() => toast("Bağlantı kopyalandı!")); });
+}
+
+/* Stüdyo Render & Olaylar */
+const OPEN = {lab:openLab, case:openCase, match:openMatch, quiz:openQuiz, audio:openAudio, slides:openSlides, cards:openCards, map:openMap, cheatsheet:openCheatSheet, stats:openStatsModal};
+function renderStudio(){
+  $("#tiles").innerHTML = TOOLS.map(t => `<button class="tile ${t.feat?"feat":""}" data-open="${t.k}" style="--c:var(${t.c})">${ic(t.ic)}<span>${esc(t.l)}</span></button>`).join("");
+  $("#items").innerHTML = ITEMS.map(i => {
+    const t = TOOLS.find(x => x.k === i.k) || {ic:"i-report", c:"--t-report"};
+    const done = prog.done.includes(i.id);
+    return `<li class="item" data-open="${i.id}" tabindex="0" role="button" style="--c:var(${t.c})">${ic(t.ic)}<span><b>${esc(i.title)}${done?'<span class="done-dot">✓</span>':""}</b><small>${esc(i.meta)}</small></span><span></span></li>`;
+  }).join("");
+}
+
+document.addEventListener("click", e => {
+  const op = e.target.closest("[data-open]"); if(op){ OPEN[op.dataset.open] && OPEN[op.dataset.open](); return; }
+  const kb = e.target.closest("[data-kb]"); if(kb){ askQuestion(DATA.kb[+kb.dataset.kb].q); return; }
+  const sr = e.target.closest("[data-src]"); if(sr){
+    const s = DATA.sources.find(x => x.id == sr.dataset.src);
+    if(s) openViewer({title:s.title, icon:s.kind==="law"?"i-law":"i-doc", c:"--accent", meta:"Kaynak " + s.id, html:`<div style="max-width:740px;margin:0 auto;display:grid;gap:10px">${s.text.map(p=>`<p style="margin:0">${esc(p)}</p>`).join("")}</div>`});
+    return;
+  }
+  const nt = e.target.closest("[data-note]"); if(nt){
+    const n = notes[+nt.dataset.note];
+    if(n) openViewer({title:n.title, icon:"i-note", c:"--hazard", meta:"Kişisel Not · " + n.date, html:`<div style="white-space:pre-wrap">${esc(n.body)}</div>`});
+    return;
+  }
+  const dn = e.target.closest("[data-delnote]"); if(dn){ notes.splice(+dn.dataset.delnote,1); store.set("notes",notes); renderSources(); return; }
+  const col = e.target.closest("[data-col]"); if(col){
+    const k = col.dataset.col; (k==="src"?$("#pSrc"):$("#pStd")).classList.toggle("collapsed");
+    $("#panels").classList.toggle(k==="src"?"src-c":"std-c"); return;
+  }
+  const mt = e.target.closest(".mtabs button"); if(mt){
+    $("#panels").dataset.m = mt.dataset.m;
+    document.querySelectorAll(".mtabs button").forEach(b => b.setAttribute("aria-selected", b === mt));
+  }
+});
+
+$("#roleBadgeBtn").onclick = () => Auth.isTeacher() ? Auth.setRole("student") : Auth.promptLogin();
+$("#studentBtn").onclick = () => showStudentPrompt(true);
+$("#statsBtn").onclick = () => openStatsModal();
+$("#progBtn").onclick = () => openStatsModal();
+$("#shareBtn").onclick = () => openShareModal();
+
+renderSources(); renderChatIntro(); renderStudio(); renderProgress();
+StudentTracker.init();
+setTimeout(() => { if(!StudentTracker.getActive() && !Auth.isTeacher()) showStudentPrompt(false); }, 800);
+</script>
+</body>
+</html>

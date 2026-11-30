@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<title>ESTÜ ISG 4003 · İş Sağlığı ve Güvenliği · Dijital Ders Portalı</title>
+<title>ESTÜ ISG 4003 · İş Sağlığı ve Güvenliği III · 14 Haftalık Ders Portalı</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
@@ -585,7 +585,7 @@ table.tbl tr:last-child td { border-bottom: none; }
     <div class="logo" aria-hidden="true"></div>
     <div class="brand-wrap">
       <span class="eyebrow">Eskişehir Teknik Üniversitesi · Prof. Dr. Yasin Dursun SARI</span>
-      <h1>ESTÜ ISG 4003 · İş Sağlığı ve Güvenliği</h1>
+      <h1>ESTÜ ISG 4003 · İş Sağlığı ve Güvenliği III (14 Hafta)</h1>
     </div>
     <div class="top-tools">
       <button class="role-badge" id="roleBtn" title="Öğretim elemanı girişi / rol değiştir">
@@ -633,9 +633,10 @@ table.tbl tr:last-child td { border-bottom: none; }
 
   <!-- DERS SEKMELERİ VE ARAMA -->
   <section class="filter-bar">
-    <div class="tabs" role="tablist" aria-label="Hafta Filtresi">
-      <button class="tab-btn active" data-filter="all">Tüm Haftalar (1)</button>
-      <button class="tab-btn" data-filter="9. Hafta">9. Hafta</button>
+    <div class="tabs" role="tablist" aria-label="Dönem Filtresi">
+      <button class="tab-btn active" data-filter="all">Tüm Haftalar (14)</button>
+      <button class="tab-btn" data-filter="ara">Ara Sınav (Hafta 1–7)</button>
+      <button class="tab-btn" data-filter="final">Final (Hafta 8–14)</button>
     </div>
     <div class="search-box">
       <svg class="i"><use href="#i-search"/></svg>
@@ -658,21 +659,268 @@ table.tbl tr:last-child td { border-bottom: none; }
 <script>
 const MODULES = [
   {
+    "key": "isg4003_h1",
+    "classCode": "ESTU-ISG4003-H1",
+    "localNs": "isg4003_w1.",
+    "course": "ISG 4003",
+    "phase": "ara",
+    "week": "1. Hafta",
+    "title": "4857 Sayılı İş Kanunu (Genel Çerçeve)",
+    "path": "hafta-1/index.html",
+    "quizTotal": 29,
+    "totalItems": 9,
+    "desc": "İş sözleşmesi türleri, alt işveren, deneme ve ihbar süreleri (2/4/6/8 hf), iş güvencesi (30 işçi / 6 ay), haklı fesih ve toplu işçi çıkarma.",
+    "tags": [
+      "4857 (2003)",
+      "İhbar & Kıdem Lab",
+      "İş Güvencesi",
+      "29 Resmi Soru"
+    ]
+  },
+  {
+    "key": "isg4003_h2",
+    "classCode": "ESTU-ISG4003-H2",
+    "localNs": "isg4003_w2.",
+    "course": "ISG 4003",
+    "phase": "ara",
+    "week": "2. Hafta",
+    "title": "Çalışma Süreleri ve Dinlenme Süreleri",
+    "path": "hafta-2/index.html",
+    "quizTotal": 29,
+    "totalItems": 9,
+    "desc": "Haftalık 45 saat, günlük 11 saat, yer altı madeni 37,5 saat, fazla çalışma (%50 / 270 sa), gece 7,5 saat, ara dinlenmesi ve yıllık izin (14/20/26 gün).",
+    "tags": [
+      "45 sa / 11 sa",
+      "Fazla Mesai Lab",
+      "Gece & İzin",
+      "29 Resmi Soru"
+    ]
+  },
+  {
+    "key": "isg4003_h3",
+    "classCode": "ESTU-ISG4003-H3",
+    "localNs": "isg4003_w3.",
+    "course": "ISG 4003",
+    "phase": "ara",
+    "week": "3. Hafta",
+    "title": "Çalışan Hakları ve İşveren Yükümlülükleri",
+    "path": "hafta-3/index.html",
+    "quizTotal": 29,
+    "totalItems": 9,
+    "desc": "6331 sayılı İSG Kanunu, maliyet yansıtmama, toplu korunma, çalışmaktan kaçınma (md. 13), kurul, temsilci, eğitim/muayene periyotları ve TBK md. 417.",
+    "tags": [
+      "6331 (2012)",
+      "Yükümlülük Lab",
+      "Kaçınma Hakkı",
+      "29 Resmi Soru"
+    ]
+  },
+  {
+    "key": "isg4003_h4",
+    "classCode": "ESTU-ISG4003-H4",
+    "localNs": "isg4003_w4.",
+    "course": "ISG 4003",
+    "phase": "ara",
+    "week": "4. Hafta",
+    "title": "İş Hijyeni Kavramı",
+    "path": "hafta-4/index.html",
+    "quizTotal": 28,
+    "totalItems": 9,
+    "desc": "Öngörme–Tanıma–Değerlendirme–Kontrol, Ramazzini–Paracelsus–Pott, fume/sis, silikozis/bisinoz/saturnizm, boğucu gazlar ve kontrol hiyerarşisi.",
+    "tags": [
+      "Ö–T–D–K",
+      "Kontrol Hiyerarşisi Lab",
+      "Pnömokonyoz",
+      "28 Resmi Soru"
+    ]
+  },
+  {
+    "key": "isg4003_h5",
+    "classCode": "ESTU-ISG4003-H5",
+    "localNs": "isg4003_w5.",
+    "course": "ISG 4003",
+    "phase": "ara",
+    "week": "5. Hafta",
+    "title": "İş Hijyeni Ölçüm ve Analizleri",
+    "path": "hafta-5/index.html",
+    "quizTotal": 28,
+    "totalItems": 9,
+    "desc": "Kişisel/alan örnekleme, siklon, gravimetri, GC, AAS, XRD, PCM, PID, eksplozimetre, pompa kalibrasyonu, TS EN 689 ve TS EN ISO/IEC 17025.",
+    "tags": [
+      "ISO/IEC 17025",
+      "Toz & ppm Lab",
+      "GC / AAS / XRD",
+      "28 Resmi Soru"
+    ]
+  },
+  {
+    "key": "isg4003_h6",
+    "classCode": "ESTU-ISG4003-H6",
+    "localNs": "isg4003_w6.",
+    "course": "ISG 4003",
+    "phase": "ara",
+    "week": "6. Hafta",
+    "title": "Mesleki Maruziyet Sınır Değerleri (TWA, STEL, Ceiling)",
+    "path": "hafta-6/index.html",
+    "quizTotal": 29,
+    "totalItems": 9,
+    "desc": "TWA, STEL, tavan değer, TLV/PEL/REL/MAK/BOELV, karışım additif indeksi Σ(Ci/Ti), Brief-Scala 12 saat faktörü (0,5), Deri notasyonu ve asbest (0,1 lif/cm³).",
+    "tags": [
+      "TWA / STEL / Ceiling",
+      "Additif & Brief-Scala Lab",
+      "BOELV / TLV",
+      "29 Resmi Soru"
+    ]
+  },
+  {
+    "key": "isg4003_h7",
+    "classCode": "ESTU-ISG4003-H7",
+    "localNs": "isg4003_w7.",
+    "course": "ISG 4003",
+    "phase": "ara",
+    "week": "7. Hafta",
+    "title": "Gürültü ve Titreşim Maruziyetleri",
+    "path": "hafta-7/index.html",
+    "quizTotal": 28,
+    "totalItems": 9,
+    "desc": "80/85/87 dB(A) gürültü değerleri, 3 dB eşit enerji, 4000 Hz çentik; el-kol (2,5/5 m/s² Raynaud) ve tüm vücut (0,5/1,15 m/s² 4–8 Hz) titreşimi ve A(8) hesabı.",
+    "tags": [
+      "80/85/87 dB(A)",
+      "Gürültü & A(8) Lab",
+      "Raynaud & 4–8 Hz",
+      "28 Resmi Soru"
+    ]
+  },
+  {
+    "key": "isg4003_h8",
+    "classCode": "ESTU-ISG4003-H8",
+    "localNs": "isg4003_w8.",
+    "course": "ISG 4003",
+    "phase": "final",
+    "week": "8. Hafta",
+    "title": "Termal Konfor ve Aydınlatma",
+    "path": "hafta-8/index.html",
+    "quizTotal": 15,
+    "totalItems": 9,
+    "desc": "Sıcaklık, nem (%30–65), hava akım hızı, radyan ısı, WBGT ısı stresi (ISO 7243), PMV/PPD (ISO 7730), lüksmetre ve TS EN 12464-1 aydınlatma sınırları.",
+    "tags": [
+      "WBGT & PMV/PPD",
+      "WBGT & Lüks Lab",
+      "500 lux / Stroboskopik",
+      "15 Soru Sınav"
+    ]
+  },
+  {
     "key": "isg4003_h9",
     "classCode": "ESTU-ISG4003-H9",
     "localNs": "isg4003_w9.",
     "course": "ISG 4003",
+    "phase": "final",
     "week": "9. Hafta",
     "title": "Kimyasal Riskler ve Maruziyet Yönetimi",
     "path": "hafta-9/index.html",
     "quizTotal": 20,
     "totalItems": 13,
-    "desc": "TWA/STEL ve karışım additif maruziyet indeksi (I ≤ 1,0), kurşun biyolojik sınır değerleri (70/40 µg/100 mL), benzen ve asbest BOELV, TS EN 689 ölçüm stratejisi, LEV davlumbaz tasarımı ve kimyasal depolama matrisi.",
+    "desc": "TWA/STEL ve karışım additif indeksi, kurşun biyolojik sınırları (70/40 µg/100 mL), benzen ve asbest BOELV, TS EN 689, LEV davlumbaz tasarımı ve kimyasal depolama matrisi.",
     "tags": [
       "Additif İndeks Lab",
       "Kurşun BLV & CMR",
-      "TS EN 689 & LEV",
-      "Boyahane Vakası",
+      "GHS & GBF",
+      "20 Soru Sınav"
+    ]
+  },
+  {
+    "key": "isg4003_h10",
+    "classCode": "ESTU-ISG4003-H10",
+    "localNs": "isg4003_w10.",
+    "course": "ISG 4003",
+    "phase": "final",
+    "week": "10. Hafta",
+    "title": "Toz ve Zararlı Gazlar",
+    "path": "hafta-10/index.html",
+    "quizTotal": 10,
+    "totalItems": 9,
+    "desc": "Solunabilir (<5 µm), torasik ve inhalabl toz fraksiyonları, silikozis/antrakozis/bisinoz, boğucu/tahriş edici gazlar, LEL–UEL ve kapalı alan O₂ (%19,5–23,5).",
+    "tags": [
+      "Solunabilir <5 µm",
+      "Kapalı Alan O₂/LEL Lab",
+      "ILO Okuyucu",
+      "10 Soru Sınav"
+    ]
+  },
+  {
+    "key": "isg4003_h11",
+    "classCode": "ESTU-ISG4003-H11",
+    "localNs": "isg4003_w11.",
+    "course": "ISG 4003",
+    "phase": "final",
+    "week": "11. Hafta",
+    "title": "Biyolojik Riskler",
+    "path": "hafta-11/index.html",
+    "quizTotal": 10,
+    "totalItems": 9,
+    "desc": "Biyolojik Etkenler Yönetmeliği Grup 1–4 sınıflandırması, BSL 1–4, HEPA & negatif basınç, 30 gün önce Bakanlık bildirimi, aşılama ve 15–40 yıl kayıt.",
+    "tags": [
+      "Grup 1–4 & BSL",
+      "Biyogüvenlik Lab",
+      "30 Gün Bildirim",
+      "10 Soru Sınav"
+    ]
+  },
+  {
+    "key": "isg4003_h12",
+    "classCode": "ESTU-ISG4003-H12",
+    "localNs": "isg4003_w12.",
+    "course": "ISG 4003",
+    "phase": "final",
+    "week": "12. Hafta",
+    "title": "Hijyen Uygulamaları ve Sağlık Gözetimi",
+    "path": "hafta-12/index.html",
+    "quizTotal": 10,
+    "totalItems": 9,
+    "desc": "İşe giriş/dönüş ve periyodik (1/3/5 yıl; gebe/genç 6 ay) muayeneler, çift dolap sistemi, hedef taramalar (odyometri, SFT, hemogram) ve 15/40 yıl sağlık dosyası.",
+    "tags": [
+      "1/3/5 Yıl Muayene",
+      "Sağlık Gözetimi Lab",
+      "15 / 40 Yıl Kayıt",
+      "10 Soru Sınav"
+    ]
+  },
+  {
+    "key": "isg4003_h13",
+    "classCode": "ESTU-ISG4003-H13",
+    "localNs": "isg4003_w13.",
+    "course": "ISG 4003",
+    "phase": "final",
+    "week": "13. Hafta",
+    "title": "Epidemiyoloji ve İş Sağlığı",
+    "path": "hafta-13/index.html",
+    "quizTotal": 10,
+    "totalItems": 9,
+    "desc": "İnsidans, prevalans, kohort (RR), vaka-kontrol (OR), kesitsel çalışmalar, Bradford Hill nedensellik kriterleri, karıştırıcılar ve Sağlıklı İşçi Etkisi.",
+    "tags": [
+      "İnsidans / Prevalans",
+      "2×2 RR & OR Lab",
+      "Sağlıklı İşçi Etkisi",
+      "10 Soru Sınav"
+    ]
+  },
+  {
+    "key": "isg4003_h14",
+    "classCode": "ESTU-ISG4003-H14",
+    "localNs": "isg4003_w14.",
+    "course": "ISG 4003",
+    "phase": "final",
+    "week": "14. Hafta",
+    "title": "Genel Değerlendirme ve Tekrar",
+    "path": "hafta-14/index.html",
+    "quizTotal": 20,
+    "totalItems": 9,
+    "desc": "ISG 4003 tüm 13 haftanın bütüncül mühendislik sentezi, kritik mevzuat/sınır değer kontrol paneli ve 20 soruluk karma final deneme sınavı.",
+    "tags": [
+      "14 Hafta Sentez",
+      "Sınır Değer Paneli",
+      "Karma Final Denemesi",
       "20 Soru Sınav"
     ]
   }
@@ -1057,7 +1305,7 @@ function renderCourses() {
   const q = searchQuery.toLocaleLowerCase("tr").trim();
 
   const filtered = MODULES.filter(m => {
-    if (activeFilter !== "all" && m.week !== activeFilter) return false;
+    if (activeFilter !== "all" && m.phase !== activeFilter) return false;
     if (!q) return true;
     const hay = (m.course + " " + m.week + " " + m.title + " " + m.desc + " " + m.tags.join(" ")).toLocaleLowerCase("tr");
     return hay.includes(q);
