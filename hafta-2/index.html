@@ -193,6 +193,7 @@ table.tbl td{padding:8px 11px;border-bottom:1px solid var(--line)}
   <symbol id="i-match" viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5"/><rect x="3" y="13" width="7" height="7" rx="1.5"/><rect x="14" y="13" width="7" height="7" rx="1.5"/></symbol>
   <symbol id="i-quiz" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14M12 17.5v.01"/></symbol>
   <symbol id="i-audio" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></symbol>
   <symbol id="i-slide" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
   <symbol id="i-cards" viewBox="0 0 24 24"><rect x="7" y="3" width="13" height="15" rx="2"/><path d="M4 7v12a2 2 0 0 0 2 2h10"/></symbol>
   <symbol id="i-map" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M7 12h10M7 12c5 0 5-7 10-7M7 12c5 0 5 7 10 7"/></symbol>
@@ -292,14 +293,15 @@ table.tbl td{padding:8px 11px;border-bottom:1px solid var(--line)}
 
 <script>
 const MODULE_META = {"key":"isg4003_h2","classCode":"ESTU-ISG4003-H2","localNs":"isg4003_w2.","course":"ISG 4003","week":"2. Hafta","title":"Çalışma Süreleri ve Dinlenme Süreleri","hasMatch":true,"matchTotal":8,"hasCase":true};
-const DATA = {"weekNum":2,"title":"Çalışma Süreleri ve Dinlenme Süreleri","subtitle":"Haftalık 45 saat, fazla çalışma, gece postası, ara dinlenmesi, hafta tatili ve yıllık izin","kpis":[{"v":"45 sa / 11 sa","l":"Haftalık / Günlük Tavan"},{"v":"270 sa · %50","l":"Yıllık Fazla Çalışma"},{"v":"7,5 sa · 11 sa","l":"Gece / Posta Dinlenme"},{"v":"14 / 20 / 26","l":"Yıllık İzin Günleri"}],"overview":"Çalışma ve dinlenme süreleri hem iş hukukunun hem de yorgunluk kaynaklı iş kazalarını önlemenin temelidir. Bu haftada haftalık 45 saat sınırı, günlük 11 saat tavanı, yer altı madenlerinde 37,5 saat, fazla çalışma (%50 zam / 270 saat / 1,5 saat serbest zaman), gece çalışması (en çok 7,5 saat), ara dinlenmesi ve yıllık ücretli izin kurallarını ele alıyoruz.","sources":[{"id":1,"kind":"law","title":"4857 Çalışma Süreleri ve Fazla Çalışma (md. 41, 63–66)","text":["Genel bakımdan haftalık çalışma süresi en çok 45 saattir (md. 63). Farklı dağıtımlarda günlük çalışma süresi 11 saati aşamaz. Denkleştirme süresi toplu iş sözleşmesi hariç en çok 2 aydır. Yer altı maden işlerinde haftalık çalışma süresi en çok 37,5 saattir.","Haftalık 45 saati aşan çalışmalar fazla çalışmadır; her 1 saat için ücret %50 zamlı ödenir veya işçi isterse 1 saat 30 dakika serbest zamanı 6 ay içinde kullanır. Yıllık fazla çalışma toplamı 270 saati geçemez (md. 41).","Haftalık çalışma süresinin sözleşmeyle 45 saatin altında belirlendiği durumlarda 45 saate kadar yapılan çalışmalar 'fazla sürelerle çalışma'dır (%25 zam / 1 sa 15 dk serbest zaman).","Madenlerde kuyuya iniş-çıkış süreleri ile emziren annelerin süt izni süreleri çalışma süresinden sayılır (md. 66); ancak ara dinlenmeleri çalışma süresinden sayılmaz (md. 68)."]},{"id":2,"kind":"law","title":"Ara Dinlenmesi, Gece Çalışması ve Postalar (md. 68–69)","text":["Ara dinlenmesi (md. 68): 4 saat veya daha kısa işlerde 15 dakika; 4 saatten fazla ve 7,5 saate kadar (dâhil) işlerde yarım saat; 7,5 saatten fazla işlerde 1 saat ara dinlenmesi verilir.","Gece dönemi (md. 69): En geç 20.00'de başlayarak en erken 06.00'ya kadar süren ve her hâlde en fazla 11 saat süren dönemdir. İşçilerin gece çalışmaları en çok 7,5 saat sürebilir.","Gece postalarında çalışanlar işe başlamadan ve çalışırken en geç 2 yılda bir periyodik sağlık kontrolünden geçirilir. Postası değiştirilen işçiler kesintisiz en az 11 saat dinlendirilmeden diğer postada çalıştırılamaz; nöbetleşe gece postası en çok 2 iş haftası sürebilir."]},{"id":3,"kind":"law","title":"Hafta Tatili, UBGT, Yıllık İzin ve Telafi Çalışması","text":["Hafta tatili (md. 46): 6 iş günü çalışan işçiye 7 günlük dilimde en az kesintisiz 24 saat dinlenme verilir. Ulusal bayram ve genel tatillerde çalışan işçiye ayrıca 1 günlük ücret ödenir (md. 47).","Yıllık ücretli izin (md. 53–56): Deneme dâhil en az 1 yıl çalışan işçi hak kazanır. Kıdem 1–5 yıl (dâhil): 14 gün; 5–15 yıl arası: 20 gün; 15 yıl (dâhil) ve üzeri: 26 gün. 18 yaş altı ve 50 yaş üstü işçilere 20 günden az izin verilemez. Bölünerek kullanılırsa bir bölümü 10 günden az olamaz. Yol izni belgeyle 4 güne kadar ücretsiz verilir.","Telafi çalışması (md. 64): Çalışılmayan süreyi izleyen 4 ay içinde yaptırılır, günde 3 saati aşamaz ve tatil günlerinde yaptırılamaz."]}],"kb":[{"q":"Ara dinlenmesi süreleri nelerdir ve çalışma süresinden sayılır mı?","a":"4 saate kadar 15 dk, 4–7,5 saat arası 30 dk, 7,5 saatten fazla işlerde 1 saat ara dinlenmesi zorunludur. Ara dinlenmeleri çalışma süresinden sayılmaz [2]."},{"q":"Yıllık ücretli izin süreleri kıdeme ve yaşa göre kaç gündür?","a":"1–5 yıl: 14 gün, 5–15 yıl: 20 gün, 15+ yıl: 26 gündür. 18 yaş ve altı ile 50 yaş ve üzeri işçilerde en az 20 gündür; bölünürse bir bölüm en az 10 gün olmalıdır [3]."},{"q":"Gece çalışması sınırları ve sağlık kontrol sıklığı nedir?","a":"Gece dönemi en geç 20.00–06.00 arası (en çok 11 saat) olup gece çalışması en fazla 7,5 saat olabilir. Gece çalışanlar en geç 2 yılda bir sağlık kontrolüne tabi tutulur [2]."},{"q":"Telafi çalışması tatil günlerinde yapılabilir mi?","a":"Hayır. Telafi çalışması çalışılmayan süreyi izleyen 4 ay içinde, günlük 11 saati aşmamak şartıyla günde en çok 3 saat yaptırılabilir; ancak tatil günlerinde yaptırılamaz [3]."}],"audio":[{"s":"Prof. Dr. Yasin Dursun SARI","t":"İkinci haftamızda 4857 sayılı İş Kanunu'nun çalışma ve dinlenme sürelerini inceliyoruz. Genel haftalık çalışma süresi en çok 45 saat, günlük tavan ise 11 saattir."},{"s":"Önemli Sınırlar","t":"Yer altı maden işlerinde haftalık çalışma 37,5 saatle sınırlıdır. Fazla çalışma yılda en çok 270 saat olabilir; her saat için yüzde 50 zamlı ücret ya da 6 ay içinde 1 saat 30 dakika serbest zaman hakkı doğar."},{"s":"Dinlenme & Gece","t":"Ara dinlenmesi 4 saate kadar 15 dakika, 7,5 saate kadar yarım saat, 7,5 saat üstü 1 saattir ve çalışma süresinden sayılmaz. Gece çalışması en çok 7,5 saattir ve vardiya değişiminde kesintisiz 11 saat dinlenme şarttır."},{"s":"Yıllık İzin","t":"Yıllık izin için 1 yıl kıdem gerekir: 14, 20 ve 26 gün kademeleri uygulanır; 18 yaş altı ve 50 yaş üstü çalışanlara 20 günden az izin verilemez."}],"slides":[{"kick":"ISG 4003 · 2. Hafta","title":"Çalışma ve Dinlenme Süreleri","items":["Haftalık normal çalışma: 45 saat (Yer altı madeni: 37,5 saat)","Günlük tavan: 11 saat · Denkleştirme: 2 ay (TİS ile 4 ay)","Fazla çalışma: %50 zam · 270 saat/yıl · 1 sa 30 dk serbest zaman (6 ay)","Fazla sürelerle çalışma: 45 saat altı sözleşmelerde 45'e kadar olan kısım"],"note":"Aşırı çalışma yorgunluk ve kaza riskini katlar."},{"kick":"Dinlenme & Gece","title":"Ara Dinlenmesi, Gece Postası ve Vardiya","items":["≤4 sa → 15 dk | 4–7,5 sa → 30 dk | >7,5 sa → 1 saat (çalışmadan sayılmaz)","Gece: 20.00–06.00 (en çok 11 sa) · Gece çalışması en çok 7,5 saat","Gece sağlık kontrolü: en geç 2 yılda bir","Posta değişimi: kesintisiz en az 11 saat dinlenme · Nöbetleşe en çok 2 hafta"],"note":"Süt izni ve maden iniş-çıkışı çalışma süresinden sayılır."},{"kick":"İzinler & Tatiller","title":"Hafta Tatili, UBGT, Yıllık İzin ve Telafi","items":["Hafta tatili: kesintisiz en az 24 saat · UBGT çalışması: +1 günlük ücret","Yıllık izin: 1–5 yıl 14 gün | 5–15 yıl 20 gün | 15+ yıl 26 gün","≤18 yaş ve ≥50 yaş: en az 20 gün · Bölünürse bir parça ≥10 gün · Yol izni: 4 gün","Telafi çalışması: 4 ay içinde, günde en çok 3 saat, tatil gününde yasak"],"note":"Yıllık izin hakkı deneme süresi dâhil 1 yıl çalışmayla doğar."}],"map":{"t":"Çalışma & Dinlenme Süreleri","c":[{"t":"Çalışma Süreleri","c":[{"t":"Normal: 45 sa/hf · Günlük max 11 sa"},{"t":"Yer altı madeni: 37,5 sa/hf"},{"t":"Fazla çalışma: %50 · 270 sa/yıl"}]},{"t":"Gece & Postalar","c":[{"t":"Gece: 20.00–06.00 · Max 7,5 sa"},{"t":"Posta değişim dinlenmesi: ≥11 sa"},{"t":"Gece sağlık kontrolü: 2 yılda bir"}]},{"t":"Dinlenme & Tatil","c":[{"t":"Ara: 15 dk / 30 dk / 1 sa"},{"t":"Hafta tatili: ≥24 sa kesintisiz"},{"t":"UBGT çalışması: +1 günlük ücret"}]},{"t":"Yıllık İzin & Telafi","c":[{"t":"14 / 20 / 26 gün (≤18 & ≥50 yaş: ≥20)"},{"t":"Yol izni: 4 güne kadar ücretsiz"},{"t":"Telafi: 4 ay · max 3 sa/gün · tatilde yasak"}]}]},"cards":[{"f":"Yer altı maden işlerinde haftalık çalışma süresi en çok kaç saattir?","b":"37,5 saat."},{"f":"Bir işçiye yılda en fazla kaç saat fazla çalışma yaptırılabilir?","b":"270 saat."},{"f":"1 saat fazla çalışma karşılığı serbest zaman ne kadardır ve ne zaman kullanılır?","b":"1 saat 30 dakika; en geç 6 ay içinde."},{"f":"7,5 saatten fazla günlük çalışmada ara dinlenmesi ne kadardır?","b":"En az 1 saat (çalışma süresinden sayılmaz)."},{"f":"Postası değiştirilecek işçiler en az kaç saat dinlendirilmelidir?","b":"Kesintisiz en az 11 saat."},{"f":"50 yaş üstü veya 18 yaş altı işçinin yıllık izni en az kaç gündür?","b":"20 gün."},{"f":"Yıllık izin bölünürse bir bölüm en az kaç gün olmalıdır?","b":"10 gün."},{"f":"Telafi çalışması tatil günlerinde yaptırılabilir mi?","b":"Hayır, tatil günlerinde telafi çalışması yaptırılamaz."}],"match":[{"l":"Yer altı madeni haftalık sınır","r":"37,5 saat"},{"l":"Yıllık fazla çalışma tavanı","r":"270 saat"},{"l":"7,5 sa üzeri ara dinlenmesi","r":"1 saat"},{"l":"Gece çalışması tavanı","r":"7,5 saat"},{"l":"Posta değişimi dinlenmesi","r":"11 saat kesintisiz"},{"l":"Hafta tatili süresi","r":"En az 24 saat"},{"l":"50 yaş üstü yıllık izin","r":"En az 20 gün"},{"l":"Yol izni (belgeli ücretsiz)","r":"4 güne kadar"}],"caseStages":[{"title":"Gece Vardiyası Planlaması","desc":"Üç vardiyalı bir fabrikada gece postası 22.00'de başlamaktadır. Yönetim gece vardiyasını 9 saat yapıp sabah vardiyasına geçen işçiye 8 saat ara vermeyi planlıyor.","opts":[{"t":"Mevzuata aykırıdır: Gece çalışması en çok 7,5 saat, posta değişim dinlenmesi kesintisiz en az 11 saat olmalıdır.","pts":10,"fb":"Doğru! 4857 md. 69 ve Postalar Yönetmeliği bu iki sınırı kesin olarak zorunlu kılar."},{"t":"İşçi onay verirse gece 9 saat ve 8 saat dinlenme uygundur.","pts":0,"fb":"Hatalı: Gece 7,5 saat ve 11 saat dinlenme kamu düzeni niteliğindedir."},{"t":"Sadece gece 7,5 saate düşürülmeli, 8 saat ara yeterlidir.","pts":3,"fb":"Eksik: Posta değişiminde 11 saat kesintisiz dinlenme de zorunludur."}]},{"title":"Yıllık İzin ve Yaş Kuralı","desc":"İşyerinde 2 yıldır çalışan 52 yaşındaki bir ustaya insan kaynakları 14 gün yıllık izin planlamıştır.","opts":[{"t":"Hatalıdır: 50 ve daha yukarı yaştaki işçilere kıdemine bakılmaksızın en az 20 gün yıllık izin verilmelidir.","pts":10,"fb":"Doğru! 4857 md. 53 uyarınca ≤18 ve ≥50 yaş çalışanlarda alt sınır 20 gündür."},{"t":"Doğrudur: 1–5 yıl arası kıdemde 14 gün uygulanır.","pts":0,"fb":"Hatalı: Yaş koruma hükmü 14 günlük genel kuralın önüne geçer."},{"t":"52 yaş için 26 gün verilmelidir.","pts":2,"fb":"Yanlış: 26 gün 15 yıl ve üzeri kıdem içindir; yaş koruması 20 gündür."}]},{"title":"Telafi Çalışması Talebi","desc":"Zorlayıcı sebeple 2 gün tatil edilen işyerinde işveren, pazar günkü hafta tatilinde 6 saat telafi çalışması yaptırmak istiyor.","opts":[{"t":"Yasaktır: Telafi çalışması tatil günlerinde yaptırılamaz ve normal iş günlerinde günde 3 saati aşamaz.","pts":10,"fb":"Doğru! 4857 md. 64 gereği telafi 4 ay içinde, iş günlerinde ve günde en çok 3 saat yapılır."},{"t":"Pazar günü 3 saat yapılırsa yasaldır.","pts":0,"fb":"Hatalı: Tatil günlerinde telafi çalışması kesinlikle yasaktır."},{"t":"Fazla mesai ücreti ödenirse telafi sayılır.","pts":2,"fb":"Yanlış: Telafi çalışması fazla çalışma değildir ve tatil gününde uygulanamaz."}]}],"quiz":[{"num":30,"q":"4857 sayılı İş Kanunu'nda düzenlenen çalışma sürelerine göre, genel bakımdan haftalık çalışma süresi en çok kaç saattir?","o":["37,5","40","45","48","50"],"a":2},{"num":31,"q":"4857 sayılı İş Kanunu'nda düzenlenen çalışma sürelerine göre, haftalık normal çalışma süresi tarafların anlaşmasıyla haftanın çalışılan günlerine farklı şekilde dağıtıldığında günlük çalışma süresi en çok kaç saat olabilir?","o":["7,5","8","9","10","11"],"a":4},{"num":32,"q":"4857 sayılı İş Kanunu'nda düzenlenen çalışma sürelerine göre, denkleştirme esasının uygulandığı hâllerde denkleştirme süresi, toplu iş sözleşmesi hariç en çok ne kadardır?","o":["1 ay","2 ay","3 ay","4 ay","6 ay"],"a":1},{"num":33,"q":"4857 sayılı İş Kanunu'nda düzenlenen çalışma sürelerine göre, yer altı maden işlerinde çalışan işçilerin haftalık çalışma süresi en çok kaç saattir?","o":["37,5","40","42,5","45","48"],"a":0},{"num":34,"q":"4857 sayılı İş Kanunu'na göre, haftalık 45 saati aşan fazla çalışmalarda her bir saat için ödenecek ücret, normal çalışma ücretinin yüzde kaç yükseltilmesiyle bulunur?","o":["10","25","50","75","100"],"a":2},{"num":35,"q":"4857 sayılı İş Kanunu'na göre, bir işçiye bir yılda yaptırılabilecek fazla çalışma süresi en çok kaç saattir?","o":["90","150","180","270","360"],"a":3},{"num":36,"q":"4857 sayılı İş Kanunu'na göre, fazla çalışma yapan işçi isterse fazla çalıştığı her saat karşılığında ne kadar serbest zaman kullanabilir?","o":["1 saat","1 saat 15 dakika","1 saat 30 dakika","1 saat 45 dakika","2 saat"],"a":2},{"num":37,"q":"4857 sayılı İş Kanunu'na göre, fazla çalışma karşılığında hak edilen serbest zaman en geç kaç ay içinde kullandırılmalıdır?","o":["6","8","9","12","18"],"a":0},{"num":38,"q":"4857 sayılı İş Kanunu'nda düzenlenen çalışma sürelerine göre, haftalık çalışma süresinin sözleşmelerle 45 saatin altında belirlendiği durumlarda ortalama haftalık çalışma süresini aşan ve 45 saate kadar yapılan çalışmalara ne ad verilir?","o":["Telafi çalışması","Kısa çalışma","Nöbet çalışması","Denkleştirme çalışması","Fazla sürelerle çalışma"],"a":4},{"num":39,"q":"4857 sayılı İş Kanunu'nda düzenlenen dinlenme sürelerine göre, günlük çalışma süresi 4 saatten fazla ve 7,5 saate kadar (7,5 saat dâhil) olan işlerde verilmesi gereken ara dinlenmesi süresi ne kadardır?","o":["15 dakika","Yarım saat","45 dakika","1 saat","1,5 saat"],"a":1},{"num":40,"q":"4857 sayılı İş Kanunu'nda düzenlenen dinlenme sürelerine göre, günlük çalışma süresi 7,5 saatten fazla olan işlerde verilmesi gereken ara dinlenmesi süresi ne kadardır?","o":["15 dakika","30 dakika","45 dakika","1 saat","1,5 saat"],"a":3},{"num":41,"q":"4857 sayılı İş Kanunu'nda düzenlenen dinlenme sürelerine göre, günlük çalışma süresi 4 saat veya daha kısa olan işlerde verilmesi gereken ara dinlenmesi süresi ne kadardır?","o":["10 dakika","15 dakika","20 dakika","30 dakika","45 dakika"],"a":1},{"num":42,"q":"4857 sayılı İş Kanunu'nda düzenlenen ara dinlenmeleri ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?","o":["Ara dinlenmeleri, işyerinin gelenekleri ve işin gereğine göre ayarlanır.","Ara dinlenmeleri çalışma süresinin ortalama bir zamanında verilir.","Ara dinlenmeleri iklim, mevsim ve işin niteliği göz önünde tutularak sözleşmelerle bölünerek kullandırılabilir.","Ara dinlenmeleri çalışma süresinden sayılır.","Kanun'da belirtilen ara dinlenmesi süreleri asgari sürelerdir."],"a":3},{"num":43,"q":"4857 sayılı İş Kanunu'na göre, çalışma hayatında \"gece\" kavramı aşağıdakilerden hangisini ifade eder?","o":["En geç 18.00'de başlayarak en erken 06.00'ya kadar süren dönem","En geç 22.00'de başlayarak en erken 05.00'e kadar süren dönem","En geç 20.00'de başlayarak en erken 06.00'ya kadar süren ve her hâlde en fazla 11 saat süren dönem","En geç 21.00'de başlayarak en erken 07.00'ye kadar süren dönem","Güneşin batışından doğuşuna kadar süren dönem"],"a":2},{"num":44,"q":"4857 sayılı İş Kanunu'na göre, işçilerin gece çalışmaları en çok kaç saat sürebilir?","o":["7,5","8","9","10","11"],"a":0},{"num":45,"q":"4857 sayılı İş Kanunu'na göre, gece postalarında çalıştırılacak işçilerin işe başlamadan önce sağlık muayenesinden geçirilmeleri ve gece çalıştıkları sürece en geç hangi aralıkla periyodik sağlık kontrolüne tabi tutulmaları gerekir?","o":["3 ayda bir","6 ayda bir","Yılda bir","18 ayda bir","2 yılda bir"],"a":4},{"num":46,"q":"4857 sayılı İş Kanunu'nda düzenlenen dinlenme sürelerine göre, postaları değiştirilecek işçiler kesintisiz en az kaç saat dinlendirilmeden diğer postada çalıştırılamaz?","o":["7,5","8","10","11","24"],"a":3},{"num":47,"q":"4857 sayılı İş Kanunu'na göre, gece ve gündüz postalarında nöbetleşe çalışılan işlerde işçiler en çok kaç iş haftası gece postasında çalıştırıldıktan sonra gündüz postasına geçirilmelidir?","o":["1","2","3","4","6"],"a":1},{"num":48,"q":"4857 sayılı İş Kanunu'nda düzenlenen hafta tatiline göre, tatil gününden önce altı iş günü çalışmış olan işçilere yedi günlük zaman dilimi içinde verilmesi gereken kesintisiz dinlenme süresi en az kaç saattir?","o":["11","12","16","20","24"],"a":4},{"num":49,"q":"4857 sayılı İş Kanunu'na göre, ulusal bayram ve genel tatil günlerinde çalışmayıp tatil yapan işçilere o günün ücreti tam olarak ödenir. Bu günlerde tatil yapmayarak çalışan işçiye, çalıştığı her gün için ödenecek ücret aşağıdakilerden hangisidir?","o":["Yalnız o günün ücreti","Ayrıca yarım günlük ücret","Ayrıca bir günlük ücret","Ayrıca iki günlük ücret","Ücret yerine izin"],"a":2},{"num":50,"q":"4857 sayılı İş Kanunu'nda düzenlenen yıllık ücretli izne göre, hizmet süresi bir yıldan beş yıla kadar (beş yıl dâhil) olan işçilere verilecek yıllık ücretli izin süresi en az kaç gündür?","o":["14","16","18","20","26"],"a":0},{"num":51,"q":"4857 sayılı İş Kanunu'nda düzenlenen yıllık ücretli izne göre, hizmet süresi beş yıldan fazla ve on beş yıldan az olan işçilere verilecek yıllık ücretli izin süresi en az kaç gündür?","o":["14","18","20","22","26"],"a":2},{"num":52,"q":"4857 sayılı İş Kanunu'nda düzenlenen yıllık ücretli izne göre, hizmet süresi on beş yıl (dâhil) ve daha fazla olan işçilere verilecek yıllık ücretli izin süresi en az kaç gündür?","o":["26","28","30","32","35"],"a":0},{"num":53,"q":"4857 sayılı İş Kanunu'na göre, on sekiz ve daha küçük yaştaki işçilerle elli ve daha yukarı yaştaki işçilere verilecek yıllık ücretli izin süresi kaç günden az olamaz?","o":["12","14","16","18","20"],"a":4},{"num":54,"q":"4857 sayılı İş Kanunu'na göre, yıllık ücretli izin tarafların anlaşmasıyla bölümler hâlinde kullanılabilir. Bu durumda bölümlerden birinin süresi kaç günden az olamaz?","o":["5","10","12","14","15"],"a":1},{"num":55,"q":"4857 sayılı İş Kanunu'na göre, yıllık ücretli iznini işyerinin kurulu bulunduğu yerden başka bir yerde geçirecek olan işçiye, talepte bulunması ve bunu belgelemesi koşuluyla gidiş ve dönüşte yolda geçecek süreleri karşılamak üzere toplam kaç güne kadar ücretsiz izin verilmesi zorunludur?","o":["1","2","3","4","5"],"a":3},{"num":56,"q":"4857 sayılı İş Kanunu'na göre, yıllık ücretli izne hak kazanabilmek için işçinin deneme süresi de içinde olmak üzere işe başladığı günden itibaren en az ne kadar çalışmış olması gerekir?","o":["1 yıl","18 ay","2 yıl","3 yıl","5 yıl"],"a":0},{"num":57,"q":"4857 sayılı İş Kanunu'nda düzenlenen telafi çalışması ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?","o":["İşveren, telafi çalışmasını çalışılmayan süreyi izleyen dört ay içinde yaptırabilir.","Telafi çalışması fazla çalışma veya fazla sürelerle çalışma sayılmaz.","Telafi çalışması, günlük en çok çalışma süresini aşmamak koşuluyla günde üç saatten fazla olamaz.","Telafi çalışması tatil günlerinde de yaptırılabilir.","İşçiye talebi üzerine izin verilmesi, telafi çalışması yaptırılabilecek hâller arasındadır."],"a":3},{"num":58,"q":"I. Madenlerde işçilerin kuyulara veya galerilere girmeleri ve buralardan çıkmaları için gereken süreler / II. Çocuk emziren kadın işçilerin çocuklarına süt vermeleri için belirtilen sürelerI / II. Kanun'da belirtilen ara dinlenmesi süreleri — 4857 sayılı İş Kanunu'na göre, yukarıda verilenlerden hangileri çalışma süresinden sayılır?","o":["Yalnız I","Yalnız II","I ve II","II ve III","I, II ve III"],"a":2}],"cheatsheet":[["Haftalık / Günlük Çalışma","45 saat / hafta · En çok 11 saat / gün · Yer altı madeni: 37,5 saat"],["Fazla Çalışma (md. 41)","%50 zamlı ücret · 1 sa 30 dk serbest zaman (6 ay) · Max 270 saat/yıl"],["Ara Dinlenmesi (md. 68)","≤4 sa: 15 dk · 4–7,5 sa: 30 dk · >7,5 sa: 1 sa (çalışmadan sayılmaz)"],["Gece & Posta (md. 69)","20.00–06.00 (max 11 sa) · Çalışma max 7,5 sa · Sağlık: 2 yılda bir · Posta arası ≥11 sa"],["Yıllık İzin (md. 53)","1–5 yıl: 14g · 5–15 yıl: 20g · 15+ yıl: 26g · ≤18 & ≥50 yaş: ≥20g · Parça ≥10g · Yol: 4g"],["Hafta Tatili & Telafi","Hafta tatili ≥24 sa · UBGT çalışma: +1 günlük ücret · Telafi: 4 ay, max 3 sa/gün, tatilde yasak"]],"labTitle":"Çalışma, Fazla Mesai, Ara Dinlenme & Yıllık İzin Hesaplayıcı","labDesc":"Haftalık saat, günlük süre, kıdem ve yaşa göre 4857 yasal hak ve sınır kontrolü"};
+const DATA = {"weekNum":2,"title":"Çalışma Süreleri ve Dinlenme Süreleri","subtitle":"Haftalık 45 saat, fazla çalışma, gece postası, ara dinlenmesi, hafta tatili ve yıllık izin","kpis":[{"v":"45 sa / 11 sa","l":"Haftalık / Günlük Tavan"},{"v":"270 sa · %50","l":"Yıllık Fazla Çalışma"},{"v":"7,5 sa · 11 sa","l":"Gece / Posta Dinlenme"},{"v":"14 / 20 / 26","l":"Yıllık İzin Günleri"}],"overview":"Çalışma ve dinlenme süreleri hem iş hukukunun hem de yorgunluk kaynaklı iş kazalarını önlemenin temelidir. Bu haftada haftalık 45 saat sınırı, günlük 11 saat tavanı, yer altı madenlerinde 37,5 saat, fazla çalışma (%50 zam / 270 saat / 1,5 saat serbest zaman), gece çalışması (en çok 7,5 saat), ara dinlenmesi ve yıllık ücretli izin kurallarını ele alıyoruz.","sources":[{"id":1,"kind":"law","title":"4857 Çalışma Süreleri ve Fazla Çalışma (md. 41, 63–66)","text":["Genel bakımdan haftalık çalışma süresi en çok 45 saattir (md. 63). Farklı dağıtımlarda günlük çalışma süresi 11 saati aşamaz. Denkleştirme süresi toplu iş sözleşmesi hariç en çok 2 aydır. Yer altı maden işlerinde haftalık çalışma süresi en çok 37,5 saattir.","Haftalık 45 saati aşan çalışmalar fazla çalışmadır; her 1 saat için ücret %50 zamlı ödenir veya işçi isterse 1 saat 30 dakika serbest zamanı 6 ay içinde kullanır. Yıllık fazla çalışma toplamı 270 saati geçemez (md. 41).","Haftalık çalışma süresinin sözleşmeyle 45 saatin altında belirlendiği durumlarda 45 saate kadar yapılan çalışmalar 'fazla sürelerle çalışma'dır (%25 zam / 1 sa 15 dk serbest zaman).","Madenlerde kuyuya iniş-çıkış süreleri ile emziren annelerin süt izni süreleri çalışma süresinden sayılır (md. 66); ancak ara dinlenmeleri çalışma süresinden sayılmaz (md. 68)."]},{"id":2,"kind":"law","title":"Ara Dinlenmesi, Gece Çalışması ve Postalar (md. 68–69)","text":["Ara dinlenmesi (md. 68): 4 saat veya daha kısa işlerde 15 dakika; 4 saatten fazla ve 7,5 saate kadar (dâhil) işlerde yarım saat; 7,5 saatten fazla işlerde 1 saat ara dinlenmesi verilir.","Gece dönemi (md. 69): En geç 20.00'de başlayarak en erken 06.00'ya kadar süren ve her hâlde en fazla 11 saat süren dönemdir. İşçilerin gece çalışmaları en çok 7,5 saat sürebilir.","Gece postalarında çalışanlar işe başlamadan ve çalışırken en geç 2 yılda bir periyodik sağlık kontrolünden geçirilir. Postası değiştirilen işçiler kesintisiz en az 11 saat dinlendirilmeden diğer postada çalıştırılamaz; nöbetleşe gece postası en çok 2 iş haftası sürebilir."]},{"id":3,"kind":"law","title":"Hafta Tatili, UBGT, Yıllık İzin ve Telafi Çalışması","text":["Hafta tatili (md. 46): 6 iş günü çalışan işçiye 7 günlük dilimde en az kesintisiz 24 saat dinlenme verilir. Ulusal bayram ve genel tatillerde çalışan işçiye ayrıca 1 günlük ücret ödenir (md. 47).","Yıllık ücretli izin (md. 53–56): Deneme dâhil en az 1 yıl çalışan işçi hak kazanır. Kıdem 1–5 yıl (dâhil): 14 gün; 5–15 yıl arası: 20 gün; 15 yıl (dâhil) ve üzeri: 26 gün. 18 yaş altı ve 50 yaş üstü işçilere 20 günden az izin verilemez. Bölünerek kullanılırsa bir bölümü 10 günden az olamaz. Yol izni belgeyle 4 güne kadar ücretsiz verilir.","Telafi çalışması (md. 64): Çalışılmayan süreyi izleyen 4 ay içinde yaptırılır, günde 3 saati aşamaz ve tatil günlerinde yaptırılamaz."]}],"kb":[{"q":"Ara dinlenmesi süreleri nelerdir ve çalışma süresinden sayılır mı?","a":"4 saate kadar 15 dk, 4–7,5 saat arası 30 dk, 7,5 saatten fazla işlerde 1 saat ara dinlenmesi zorunludur. Ara dinlenmeleri çalışma süresinden sayılmaz [2]."},{"q":"Yıllık ücretli izin süreleri kıdeme ve yaşa göre kaç gündür?","a":"1–5 yıl: 14 gün, 5–15 yıl: 20 gün, 15+ yıl: 26 gündür. 18 yaş ve altı ile 50 yaş ve üzeri işçilerde en az 20 gündür; bölünürse bir bölüm en az 10 gün olmalıdır [3]."},{"q":"Gece çalışması sınırları ve sağlık kontrol sıklığı nedir?","a":"Gece dönemi en geç 20.00–06.00 arası (en çok 11 saat) olup gece çalışması en fazla 7,5 saat olabilir. Gece çalışanlar en geç 2 yılda bir sağlık kontrolüne tabi tutulur [2]."},{"q":"Telafi çalışması tatil günlerinde yapılabilir mi?","a":"Hayır. Telafi çalışması çalışılmayan süreyi izleyen 4 ay içinde, günlük 11 saati aşmamak şartıyla günde en çok 3 saat yaptırılabilir; ancak tatil günlerinde yaptırılamaz [3]."}],"audio":[{"s":"Bölüm 1 · Haftalık 45 Saat ve Günlük 11 Saat Sınırı","dur":"01:25","mp3":"ses/S00.mp3","t":"Merhaba arkadaşlar, ikinci haftamıza hoş geldiniz. Bu hafta iş kazalarının ve mesleki yorgunluğun en doğrudan belirleyicilerinden biri olan çalışma ve dinlenme sürelerini dört bin sekiz yüz elli yedi sayılı Kanun çerçevesinde inceliyoruz. Genel bakımdan haftalık çalışma süresi en çok kırk beş saattir; aksi kararlaştırılmamışsa haftanın çalışılan günlerine eşit bölünür. Günlük çalışma süresi ise her ne şekilde olursa olsun on bir saati aşamaz. Yer altı maden işlerinde çalışan işçiler için ise çok özel koruyucu sınırlar vardır: günde en çok yedi buçuk saat, haftada en çok otuz yedi buçuk saat."},{"s":"Bölüm 2 · Fazla Çalışma ve Fazla Sürelerle Çalışma","dur":"01:25","mp3":"ses/S01.mp3","t":"Sınavlarda sıkça karıştırılan iki kavramı netleştirelim. Haftalık kırk beş saati aşan çalışmalar fazla çalışmadır ve her bir saat fazla çalışma için normal saatlik ücret yüzde elli yükseltilerek ödenir. Haftalık çalışma süresinin sözleşmeyle kırk beş saatin altında belirlendiği durumlarda —örneğin haftalık kırk saat— bu süreyi aşıp kırk beş saate kadar yapılan çalışmalar fazla sürelerle çalışmadır ve ücret yüzde yirmi beş zamlı ödenir. İşçi isterse zamlı ücret yerine fazla çalışmada bir saat otuz dakika, fazla sürelerle çalışmada bir saat on beş dakika serbest zaman kullanabilir. Fazla çalışma toplamı yılda iki yüz yetmiş saati geçemez."},{"s":"Bölüm 3 · Gece Çalışması ve Postalar Halinde Çalışma","dur":"01:20","mp3":"ses/S02.mp3","t":"Altmış dokuzuncu maddeye göre çalışma hayatında gece en geç saat yirmide başlayıp en erken saat altıda biten en fazla on bir saatlik dönemdir. İşçilerin gece çalışmaları kural olarak yedi buçuk saati geçemez; ancak turizm, özel güvenlik ve sağlık işlerinde işçinin yazılı onayı şartıyla bu sınır aşılabilir. Gece ve gündüz postalarında çalışan işçiler kural olarak en fazla bir hafta gece çalıştırıldıktan sonra diğer hafta gündüz postasına geçirilir; postası değişen işçi kesintisiz en az on bir saat dinlendirilmeden yeniden çalıştırılamaz."},{"s":"Bölüm 4 · Ara Dinlenmesi Süreleri (Madde 68)","dur":"01:20","mp3":"ses/S03.mp3","t":"Ara dinlenmesi, işçinin fizyolojik yorgunluğunu gidermek ve iş kazalarını önlemek için zorunludur ve çalışma süresinden sayılmaz. Kanunun altmış sekizinci maddesine göre asgari ara dinlenmesi süreleri şöyledir: dört saat veya daha kısa süreli işlerde on beş dakika; dört saatten fazla ve yedi buçuk saate kadar olan işlerde yarım saat; yedi buçuk saatten fazla süreli işlerde ise en az bir saattir. Ara dinlenmeleri kural olarak aralıksız kullandırılır ve bu sürelerde işçi serbesttir."},{"s":"Bölüm 5 · Hafta Tatili ve Yıllık Ücretli İzin Süreleri","dur":"01:25","mp3":"ses/S04.mp3","t":"Yedi günlük bir zaman dilimi içinde işçiye kesintisiz en az yirmi dört saat hafta tatili verilmesi zorunludur. En az bir yıl çalışmış olan işçi yıllık ücretli izne hak kazanır. Kıdeme göre asgari yıllık izin süreleri: bir ile beş yıl arasında on dört gün, beş yıldan fazla on beş yıldan az olanlara yirmi gün, on beş yıl ve daha fazla olanlara ise en az yirmi altı gündür. On sekiz ve daha küçük yaştaki işçilerle elli ve daha yukarı yaştaki işçilere verilecek yıllık ücretli izin süresi yirmi günden az olamaz; yer altı maden işçilerinde bu süreler dörder gün artırılır."},{"s":"Bölüm 6 · Denkleştirme, Telafi Çalışması ve Analık İzni","dur":"01:20","mp3":"ses/S05.mp3","t":"Tarafların anlaşmasıyla iki aylık dönem içinde haftalık ortalama kırk beş saati aşmamak koşuluyla denkleştirme yapılabilir; ancak günlük on bir saat sınırı yine aşılamaz. Zorunlu nedenlerle işin durması halinde işveren dört ay içinde günde en fazla üç saat telafi çalışması yaptırabilir ve bu fazla çalışma sayılmaz. Kadın işçilere doğumdan önce sekiz, doğumdan sonra sekiz olmak üzere toplam on altı hafta analık izni ve bir yaşından küçük çocuklarını emzirmeleri için günde toplam bir buçuk saat süt izni verilir."}],"slides":[{"kick":"ISG 4003 · 2. Hafta","title":"Çalışma ve Dinlenme Süreleri","items":["Haftalık normal çalışma: 45 saat (Yer altı madeni: 37,5 saat)","Günlük tavan: 11 saat · Denkleştirme: 2 ay (TİS ile 4 ay)","Fazla çalışma: %50 zam · 270 saat/yıl · 1 sa 30 dk serbest zaman (6 ay)","Fazla sürelerle çalışma: 45 saat altı sözleşmelerde 45'e kadar olan kısım"],"note":"Aşırı çalışma yorgunluk ve kaza riskini katlar.","mp3":"ses/S00.mp3"},{"kick":"Dinlenme & Gece","title":"Ara Dinlenmesi, Gece Postası ve Vardiya","items":["≤4 sa → 15 dk | 4–7,5 sa → 30 dk | >7,5 sa → 1 saat (çalışmadan sayılmaz)","Gece: 20.00–06.00 (en çok 11 sa) · Gece çalışması en çok 7,5 saat","Gece sağlık kontrolü: en geç 2 yılda bir","Posta değişimi: kesintisiz en az 11 saat dinlenme · Nöbetleşe en çok 2 hafta"],"note":"Süt izni ve maden iniş-çıkışı çalışma süresinden sayılır.","mp3":"ses/S02.mp3"},{"kick":"İzinler & Tatiller","title":"Hafta Tatili, UBGT, Yıllık İzin ve Telafi","items":["Hafta tatili: kesintisiz en az 24 saat · UBGT çalışması: +1 günlük ücret","Yıllık izin: 1–5 yıl 14 gün | 5–15 yıl 20 gün | 15+ yıl 26 gün","≤18 yaş ve ≥50 yaş: en az 20 gün · Bölünürse bir parça ≥10 gün · Yol izni: 4 gün","Telafi çalışması: 4 ay içinde, günde en çok 3 saat, tatil gününde yasak"],"note":"Yıllık izin hakkı deneme süresi dâhil 1 yıl çalışmayla doğar.","mp3":"ses/S04.mp3"}],"map":{"t":"Çalışma & Dinlenme Süreleri","c":[{"t":"Çalışma Süreleri","c":[{"t":"Normal: 45 sa/hf · Günlük max 11 sa"},{"t":"Yer altı madeni: 37,5 sa/hf"},{"t":"Fazla çalışma: %50 · 270 sa/yıl"}]},{"t":"Gece & Postalar","c":[{"t":"Gece: 20.00–06.00 · Max 7,5 sa"},{"t":"Posta değişim dinlenmesi: ≥11 sa"},{"t":"Gece sağlık kontrolü: 2 yılda bir"}]},{"t":"Dinlenme & Tatil","c":[{"t":"Ara: 15 dk / 30 dk / 1 sa"},{"t":"Hafta tatili: ≥24 sa kesintisiz"},{"t":"UBGT çalışması: +1 günlük ücret"}]},{"t":"Yıllık İzin & Telafi","c":[{"t":"14 / 20 / 26 gün (≤18 & ≥50 yaş: ≥20)"},{"t":"Yol izni: 4 güne kadar ücretsiz"},{"t":"Telafi: 4 ay · max 3 sa/gün · tatilde yasak"}]}]},"cards":[{"f":"Yer altı maden işlerinde haftalık çalışma süresi en çok kaç saattir?","b":"37,5 saat."},{"f":"Bir işçiye yılda en fazla kaç saat fazla çalışma yaptırılabilir?","b":"270 saat."},{"f":"1 saat fazla çalışma karşılığı serbest zaman ne kadardır ve ne zaman kullanılır?","b":"1 saat 30 dakika; en geç 6 ay içinde."},{"f":"7,5 saatten fazla günlük çalışmada ara dinlenmesi ne kadardır?","b":"En az 1 saat (çalışma süresinden sayılmaz)."},{"f":"Postası değiştirilecek işçiler en az kaç saat dinlendirilmelidir?","b":"Kesintisiz en az 11 saat."},{"f":"50 yaş üstü veya 18 yaş altı işçinin yıllık izni en az kaç gündür?","b":"20 gün."},{"f":"Yıllık izin bölünürse bir bölüm en az kaç gün olmalıdır?","b":"10 gün."},{"f":"Telafi çalışması tatil günlerinde yaptırılabilir mi?","b":"Hayır, tatil günlerinde telafi çalışması yaptırılamaz."}],"match":[{"l":"Yer altı madeni haftalık sınır","r":"37,5 saat"},{"l":"Yıllık fazla çalışma tavanı","r":"270 saat"},{"l":"7,5 sa üzeri ara dinlenmesi","r":"1 saat"},{"l":"Gece çalışması tavanı","r":"7,5 saat"},{"l":"Posta değişimi dinlenmesi","r":"11 saat kesintisiz"},{"l":"Hafta tatili süresi","r":"En az 24 saat"},{"l":"50 yaş üstü yıllık izin","r":"En az 20 gün"},{"l":"Yol izni (belgeli ücretsiz)","r":"4 güne kadar"}],"caseStages":[{"title":"Gece Vardiyası Planlaması","desc":"Üç vardiyalı bir fabrikada gece postası 22.00'de başlamaktadır. Yönetim gece vardiyasını 9 saat yapıp sabah vardiyasına geçen işçiye 8 saat ara vermeyi planlıyor.","opts":[{"t":"Mevzuata aykırıdır: Gece çalışması en çok 7,5 saat, posta değişim dinlenmesi kesintisiz en az 11 saat olmalıdır.","pts":10,"fb":"Doğru! 4857 md. 69 ve Postalar Yönetmeliği bu iki sınırı kesin olarak zorunlu kılar."},{"t":"İşçi onay verirse gece 9 saat ve 8 saat dinlenme uygundur.","pts":0,"fb":"Hatalı: Gece 7,5 saat ve 11 saat dinlenme kamu düzeni niteliğindedir."},{"t":"Sadece gece 7,5 saate düşürülmeli, 8 saat ara yeterlidir.","pts":3,"fb":"Eksik: Posta değişiminde 11 saat kesintisiz dinlenme de zorunludur."}]},{"title":"Yıllık İzin ve Yaş Kuralı","desc":"İşyerinde 2 yıldır çalışan 52 yaşındaki bir ustaya insan kaynakları 14 gün yıllık izin planlamıştır.","opts":[{"t":"Hatalıdır: 50 ve daha yukarı yaştaki işçilere kıdemine bakılmaksızın en az 20 gün yıllık izin verilmelidir.","pts":10,"fb":"Doğru! 4857 md. 53 uyarınca ≤18 ve ≥50 yaş çalışanlarda alt sınır 20 gündür."},{"t":"Doğrudur: 1–5 yıl arası kıdemde 14 gün uygulanır.","pts":0,"fb":"Hatalı: Yaş koruma hükmü 14 günlük genel kuralın önüne geçer."},{"t":"52 yaş için 26 gün verilmelidir.","pts":2,"fb":"Yanlış: 26 gün 15 yıl ve üzeri kıdem içindir; yaş koruması 20 gündür."}]},{"title":"Telafi Çalışması Talebi","desc":"Zorlayıcı sebeple 2 gün tatil edilen işyerinde işveren, pazar günkü hafta tatilinde 6 saat telafi çalışması yaptırmak istiyor.","opts":[{"t":"Yasaktır: Telafi çalışması tatil günlerinde yaptırılamaz ve normal iş günlerinde günde 3 saati aşamaz.","pts":10,"fb":"Doğru! 4857 md. 64 gereği telafi 4 ay içinde, iş günlerinde ve günde en çok 3 saat yapılır."},{"t":"Pazar günü 3 saat yapılırsa yasaldır.","pts":0,"fb":"Hatalı: Tatil günlerinde telafi çalışması kesinlikle yasaktır."},{"t":"Fazla mesai ücreti ödenirse telafi sayılır.","pts":2,"fb":"Yanlış: Telafi çalışması fazla çalışma değildir ve tatil gününde uygulanamaz."}]}],"quiz":[{"num":30,"q":"4857 sayılı İş Kanunu'nda düzenlenen çalışma sürelerine göre, genel bakımdan haftalık çalışma süresi en çok kaç saattir?","o":["37,5","40","45","48","50"],"a":2},{"num":31,"q":"4857 sayılı İş Kanunu'nda düzenlenen çalışma sürelerine göre, haftalık normal çalışma süresi tarafların anlaşmasıyla haftanın çalışılan günlerine farklı şekilde dağıtıldığında günlük çalışma süresi en çok kaç saat olabilir?","o":["7,5","8","9","10","11"],"a":4},{"num":32,"q":"4857 sayılı İş Kanunu'nda düzenlenen çalışma sürelerine göre, denkleştirme esasının uygulandığı hâllerde denkleştirme süresi, toplu iş sözleşmesi hariç en çok ne kadardır?","o":["1 ay","2 ay","3 ay","4 ay","6 ay"],"a":1},{"num":33,"q":"4857 sayılı İş Kanunu'nda düzenlenen çalışma sürelerine göre, yer altı maden işlerinde çalışan işçilerin haftalık çalışma süresi en çok kaç saattir?","o":["37,5","40","42,5","45","48"],"a":0},{"num":34,"q":"4857 sayılı İş Kanunu'na göre, haftalık 45 saati aşan fazla çalışmalarda her bir saat için ödenecek ücret, normal çalışma ücretinin yüzde kaç yükseltilmesiyle bulunur?","o":["10","25","50","75","100"],"a":2},{"num":35,"q":"4857 sayılı İş Kanunu'na göre, bir işçiye bir yılda yaptırılabilecek fazla çalışma süresi en çok kaç saattir?","o":["90","150","180","270","360"],"a":3},{"num":36,"q":"4857 sayılı İş Kanunu'na göre, fazla çalışma yapan işçi isterse fazla çalıştığı her saat karşılığında ne kadar serbest zaman kullanabilir?","o":["1 saat","1 saat 15 dakika","1 saat 30 dakika","1 saat 45 dakika","2 saat"],"a":2},{"num":37,"q":"4857 sayılı İş Kanunu'na göre, fazla çalışma karşılığında hak edilen serbest zaman en geç kaç ay içinde kullandırılmalıdır?","o":["6","8","9","12","18"],"a":0},{"num":38,"q":"4857 sayılı İş Kanunu'nda düzenlenen çalışma sürelerine göre, haftalık çalışma süresinin sözleşmelerle 45 saatin altında belirlendiği durumlarda ortalama haftalık çalışma süresini aşan ve 45 saate kadar yapılan çalışmalara ne ad verilir?","o":["Telafi çalışması","Kısa çalışma","Nöbet çalışması","Denkleştirme çalışması","Fazla sürelerle çalışma"],"a":4},{"num":39,"q":"4857 sayılı İş Kanunu'nda düzenlenen dinlenme sürelerine göre, günlük çalışma süresi 4 saatten fazla ve 7,5 saate kadar (7,5 saat dâhil) olan işlerde verilmesi gereken ara dinlenmesi süresi ne kadardır?","o":["15 dakika","Yarım saat","45 dakika","1 saat","1,5 saat"],"a":1},{"num":40,"q":"4857 sayılı İş Kanunu'nda düzenlenen dinlenme sürelerine göre, günlük çalışma süresi 7,5 saatten fazla olan işlerde verilmesi gereken ara dinlenmesi süresi ne kadardır?","o":["15 dakika","30 dakika","45 dakika","1 saat","1,5 saat"],"a":3},{"num":41,"q":"4857 sayılı İş Kanunu'nda düzenlenen dinlenme sürelerine göre, günlük çalışma süresi 4 saat veya daha kısa olan işlerde verilmesi gereken ara dinlenmesi süresi ne kadardır?","o":["10 dakika","15 dakika","20 dakika","30 dakika","45 dakika"],"a":1},{"num":42,"q":"4857 sayılı İş Kanunu'nda düzenlenen ara dinlenmeleri ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?","o":["Ara dinlenmeleri, işyerinin gelenekleri ve işin gereğine göre ayarlanır.","Ara dinlenmeleri çalışma süresinin ortalama bir zamanında verilir.","Ara dinlenmeleri iklim, mevsim ve işin niteliği göz önünde tutularak sözleşmelerle bölünerek kullandırılabilir.","Ara dinlenmeleri çalışma süresinden sayılır.","Kanun'da belirtilen ara dinlenmesi süreleri asgari sürelerdir."],"a":3},{"num":43,"q":"4857 sayılı İş Kanunu'na göre, çalışma hayatında \"gece\" kavramı aşağıdakilerden hangisini ifade eder?","o":["En geç 18.00'de başlayarak en erken 06.00'ya kadar süren dönem","En geç 22.00'de başlayarak en erken 05.00'e kadar süren dönem","En geç 20.00'de başlayarak en erken 06.00'ya kadar süren ve her hâlde en fazla 11 saat süren dönem","En geç 21.00'de başlayarak en erken 07.00'ye kadar süren dönem","Güneşin batışından doğuşuna kadar süren dönem"],"a":2},{"num":44,"q":"4857 sayılı İş Kanunu'na göre, işçilerin gece çalışmaları en çok kaç saat sürebilir?","o":["7,5","8","9","10","11"],"a":0},{"num":45,"q":"4857 sayılı İş Kanunu'na göre, gece postalarında çalıştırılacak işçilerin işe başlamadan önce sağlık muayenesinden geçirilmeleri ve gece çalıştıkları sürece en geç hangi aralıkla periyodik sağlık kontrolüne tabi tutulmaları gerekir?","o":["3 ayda bir","6 ayda bir","Yılda bir","18 ayda bir","2 yılda bir"],"a":4},{"num":46,"q":"4857 sayılı İş Kanunu'nda düzenlenen dinlenme sürelerine göre, postaları değiştirilecek işçiler kesintisiz en az kaç saat dinlendirilmeden diğer postada çalıştırılamaz?","o":["7,5","8","10","11","24"],"a":3},{"num":47,"q":"4857 sayılı İş Kanunu'na göre, gece ve gündüz postalarında nöbetleşe çalışılan işlerde işçiler en çok kaç iş haftası gece postasında çalıştırıldıktan sonra gündüz postasına geçirilmelidir?","o":["1","2","3","4","6"],"a":1},{"num":48,"q":"4857 sayılı İş Kanunu'nda düzenlenen hafta tatiline göre, tatil gününden önce altı iş günü çalışmış olan işçilere yedi günlük zaman dilimi içinde verilmesi gereken kesintisiz dinlenme süresi en az kaç saattir?","o":["11","12","16","20","24"],"a":4},{"num":49,"q":"4857 sayılı İş Kanunu'na göre, ulusal bayram ve genel tatil günlerinde çalışmayıp tatil yapan işçilere o günün ücreti tam olarak ödenir. Bu günlerde tatil yapmayarak çalışan işçiye, çalıştığı her gün için ödenecek ücret aşağıdakilerden hangisidir?","o":["Yalnız o günün ücreti","Ayrıca yarım günlük ücret","Ayrıca bir günlük ücret","Ayrıca iki günlük ücret","Ücret yerine izin"],"a":2},{"num":50,"q":"4857 sayılı İş Kanunu'nda düzenlenen yıllık ücretli izne göre, hizmet süresi bir yıldan beş yıla kadar (beş yıl dâhil) olan işçilere verilecek yıllık ücretli izin süresi en az kaç gündür?","o":["14","16","18","20","26"],"a":0},{"num":51,"q":"4857 sayılı İş Kanunu'nda düzenlenen yıllık ücretli izne göre, hizmet süresi beş yıldan fazla ve on beş yıldan az olan işçilere verilecek yıllık ücretli izin süresi en az kaç gündür?","o":["14","18","20","22","26"],"a":2},{"num":52,"q":"4857 sayılı İş Kanunu'nda düzenlenen yıllık ücretli izne göre, hizmet süresi on beş yıl (dâhil) ve daha fazla olan işçilere verilecek yıllık ücretli izin süresi en az kaç gündür?","o":["26","28","30","32","35"],"a":0},{"num":53,"q":"4857 sayılı İş Kanunu'na göre, on sekiz ve daha küçük yaştaki işçilerle elli ve daha yukarı yaştaki işçilere verilecek yıllık ücretli izin süresi kaç günden az olamaz?","o":["12","14","16","18","20"],"a":4},{"num":54,"q":"4857 sayılı İş Kanunu'na göre, yıllık ücretli izin tarafların anlaşmasıyla bölümler hâlinde kullanılabilir. Bu durumda bölümlerden birinin süresi kaç günden az olamaz?","o":["5","10","12","14","15"],"a":1},{"num":55,"q":"4857 sayılı İş Kanunu'na göre, yıllık ücretli iznini işyerinin kurulu bulunduğu yerden başka bir yerde geçirecek olan işçiye, talepte bulunması ve bunu belgelemesi koşuluyla gidiş ve dönüşte yolda geçecek süreleri karşılamak üzere toplam kaç güne kadar ücretsiz izin verilmesi zorunludur?","o":["1","2","3","4","5"],"a":3},{"num":56,"q":"4857 sayılı İş Kanunu'na göre, yıllık ücretli izne hak kazanabilmek için işçinin deneme süresi de içinde olmak üzere işe başladığı günden itibaren en az ne kadar çalışmış olması gerekir?","o":["1 yıl","18 ay","2 yıl","3 yıl","5 yıl"],"a":0},{"num":57,"q":"4857 sayılı İş Kanunu'nda düzenlenen telafi çalışması ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?","o":["İşveren, telafi çalışmasını çalışılmayan süreyi izleyen dört ay içinde yaptırabilir.","Telafi çalışması fazla çalışma veya fazla sürelerle çalışma sayılmaz.","Telafi çalışması, günlük en çok çalışma süresini aşmamak koşuluyla günde üç saatten fazla olamaz.","Telafi çalışması tatil günlerinde de yaptırılabilir.","İşçiye talebi üzerine izin verilmesi, telafi çalışması yaptırılabilecek hâller arasındadır."],"a":3},{"num":58,"q":"I. Madenlerde işçilerin kuyulara veya galerilere girmeleri ve buralardan çıkmaları için gereken süreler / II. Çocuk emziren kadın işçilerin çocuklarına süt vermeleri için belirtilen sürelerI / II. Kanun'da belirtilen ara dinlenmesi süreleri — 4857 sayılı İş Kanunu'na göre, yukarıda verilenlerden hangileri çalışma süresinden sayılır?","o":["Yalnız I","Yalnız II","I ve II","II ve III","I, II ve III"],"a":2}],"cheatsheet":[["Haftalık / Günlük Çalışma","45 saat / hafta · En çok 11 saat / gün · Yer altı madeni: 37,5 saat"],["Fazla Çalışma (md. 41)","%50 zamlı ücret · 1 sa 30 dk serbest zaman (6 ay) · Max 270 saat/yıl"],["Ara Dinlenmesi (md. 68)","≤4 sa: 15 dk · 4–7,5 sa: 30 dk · >7,5 sa: 1 sa (çalışmadan sayılmaz)"],["Gece & Posta (md. 69)","20.00–06.00 (max 11 sa) · Çalışma max 7,5 sa · Sağlık: 2 yılda bir · Posta arası ≥11 sa"],["Yıllık İzin (md. 53)","1–5 yıl: 14g · 5–15 yıl: 20g · 15+ yıl: 26g · ≤18 & ≥50 yaş: ≥20g · Parça ≥10g · Yol: 4g"],["Hafta Tatili & Telafi","Hafta tatili ≥24 sa · UBGT çalışma: +1 günlük ücret · Telafi: 4 ay, max 3 sa/gün, tatilde yasak"]],"labTitle":"Çalışma, Fazla Mesai, Ara Dinlenme & Yıllık İzin Hesaplayıcı","labDesc":"Haftalık saat, günlük süre, kıdem ve yaşa göre 4857 yasal hak ve sınır kontrolü"};
 
 const TOOLS = [
   {k:"lab", l:"Uygulama Lab", ic:"i-lab", c:"--t-lab", feat:1},
   {k:"case", l:"Vaka Oyunu", ic:"i-case", c:"--t-case", feat:1},
   {k:"match", l:"Eşleştirme", ic:"i-match", c:"--t-match", feat:1},
   {k:"quiz", l:"Sınav ("+DATA.quiz.length+" Soru)", ic:"i-quiz", c:"--t-quiz", feat:1},
-  {k:"audio", l:"Sesli Özet", ic:"i-audio", c:"--t-audio"},
+  {k:"video", l:"Video Özeti", ic:"i-video", c:"--t-slide", feat:1},
+  {k:"audio", l:"Sesli Anlatım", ic:"i-audio", c:"--t-audio"},
   {k:"slides", l:"Sunum ("+DATA.slides.length+")", ic:"i-slide", c:"--t-slide"},
   {k:"cards", l:"Bilgi Kartları", ic:"i-cards", c:"--t-cards"},
   {k:"map", l:"Zihin Haritası", ic:"i-map", c:"--t-map"},
@@ -312,7 +314,8 @@ const ITEMS = [
   {id:"case", k:"case", title:DATA.title + " · Vaka Simülasyonu", meta:DATA.caseStages.length + " aşamalı karar oyunu"},
   {id:"match", k:"match", title:"Kavram & Mevzuat Eşleştirme", meta:DATA.match.length + " eşleştirme alıştırması"},
   {id:"quiz", k:"quiz", title:"ISG 4003 · " + DATA.weekNum + ". Hafta Sınavı", meta:DATA.quiz.length + " soru · Çalışma / Sınav modu"},
-  {id:"audio", k:"audio", title:"Sesli Ders Özeti (Podcast)", meta:DATA.audio.length + " bölüm · Türkçe seslendirme"},
+  {id:"video", k:"video", title:"Sesli Video Özeti", meta:DATA.slides.length + " slayt · Doğal Türkçe MP3 senkronlu"},
+  {id:"audio", k:"audio", title:"Sesli Ders Anlatımı (MP3)", meta:DATA.audio.length + " bölüm · Doğal Türkçe nöral ses"},
   {id:"slides", k:"slides", title:"Haftalık Ders Sunumu", meta:DATA.slides.length + " slayt · Konuşmacı notlu"},
   {id:"cards", k:"cards", title:"Hızlı Tekrar Bilgi Kartları", meta:DATA.cards.length + " kart · Ustalık takipli"},
   {id:"map", k:"map", title:"Kavram & Mevzuat Haritası", meta:"Aranabilir etkileşimli zihin haritası"},
@@ -435,6 +438,7 @@ function renderChatIntro(){
       <div class="ov-stats">${DATA.kpis.map(k => `<div class="ov-stat"><b>${esc(k.v)}</b><span>${esc(k.l)}</span></div>`).join("")}</div>
       <div class="row" style="margin:10px 0 14px">
         <button class="btn accent sm" data-open="lab">${ic("i-lab")}Uygulama Lab</button>
+        <button class="btn sm" data-open="video">${ic("i-video")}Sesli Video Özeti</button>
         <button class="btn sm" data-open="case">${ic("i-case")}Vaka Oyunu</button>
         <button class="btn sm" data-open="quiz">${ic("i-quiz")}Sınavı Başlat (${DATA.quiz.length} Soru)</button>
         <button class="btn sm" data-open="slides">${ic("i-slide")}Sunum</button>
@@ -675,61 +679,260 @@ function openQuiz(){
   render();
 }
 
-/* Stüdyo 5: Sesli Özet (Podcast) */
+/* Stüdyo 5: Sesli Ders Anlatımı (Gerçek Doğal Türkçe MP3) */
 function openAudio(){
   markDone("audio");
-  let idx = 0, playing = false;
-  function speakCur(){
-    if(!window.speechSynthesis){ toast("Tarayıcınız sesli okumayı desteklemiyor."); return; }
-    speechSynthesis.cancel();
-    if(idx >= DATA.audio.length){ playing = false; render(); return; }
-    const u = new SpeechSynthesisUtterance(DATA.audio[idx].t);
-    u.lang = "tr-TR"; u.rate = 1.02;
-    u.onend = () => { if(playing){ idx++; if(idx < DATA.audio.length){ render(); speakCur(); } else { playing = false; render(); } } };
-    speechSynthesis.speak(u);
+  let idx = 0, rate = 1.0, audioEl = null;
+  const fmtTime = sec => {
+    if(!isFinite(sec) || sec < 0) return "00:00";
+    const m = Math.floor(sec / 60), s = Math.floor(sec % 60);
+    return String(m).padStart(2,"0") + ":" + String(s).padStart(2,"0");
+  };
+  function stopAudio(){
+    if(audioEl){ try{ audioEl.pause(); audioEl.src = ""; }catch(e){} audioEl = null; }
   }
-  onCloseViewer = () => { playing = false; if(window.speechSynthesis) speechSynthesis.cancel(); };
-  function render(){
+  onCloseViewer = () => stopAudio();
+
+  function loadAndPlay(autoPlay){
+    stopAudio();
+    const track = DATA.audio[idx];
+    if(!track) return;
+    audioEl = new Audio(track.mp3);
+    audioEl.playbackRate = rate;
+    const playBtn = $("#auToggle"), bar = $("#auRange"), curEl = $("#auCur"), durEl = $("#auDur"), statusEl = $("#auStatus");
+    const syncBtn = () => { if(playBtn) playBtn.textContent = (audioEl && !audioEl.paused) ? "⏸ Duraklat" : "▶ Dinle"; };
+    audioEl.addEventListener("loadedmetadata", () => {
+      if(durEl) durEl.textContent = fmtTime(audioEl.duration);
+      if(bar) bar.max = Math.floor(audioEl.duration || 100);
+    });
+    audioEl.addEventListener("timeupdate", () => {
+      if(curEl) curEl.textContent = fmtTime(audioEl.currentTime);
+      if(bar && isFinite(audioEl.duration) && audioEl.duration > 0){
+        bar.max = Math.floor(audioEl.duration);
+        bar.value = Math.floor(audioEl.currentTime);
+      }
+    });
+    audioEl.addEventListener("play", () => { syncBtn(); if(statusEl) statusEl.textContent = "Çalıyor · Doğal Türkçe Nöral Anlatım (MP3)"; });
+    audioEl.addEventListener("pause", () => { syncBtn(); if(statusEl) statusEl.textContent = "Duraklatıldı"; });
+    audioEl.addEventListener("ended", () => {
+      if(idx < DATA.audio.length - 1){ idx++; render(true); }
+      else { syncBtn(); if(statusEl) statusEl.textContent = "Tüm bölümler tamamlandı ✓"; }
+    });
+    audioEl.addEventListener("error", () => {
+      if(statusEl) statusEl.textContent = "Ses dosyası yüklenemedi (" + track.mp3 + ")";
+    });
+    if(autoPlay){ audioEl.play().catch(() => syncBtn()); }
+    syncBtn();
+  }
+
+  function render(autoPlay = false){
+    const curTrack = DATA.audio[idx];
     openViewer({
-      title:"Sesli Ders Özeti (Podcast)", icon:"i-audio", c:"--t-audio",
-      meta:`Bölüm ${Math.min(idx+1,DATA.audio.length)} / ${DATA.audio.length} · Türkçe Seslendirme`,
-      html:`<div style="max-width:740px;margin:0 auto;display:grid;gap:12px">
-        <div class="row" style="justify-content:center;padding:12px;background:var(--surface-2);border-radius:12px">
-          <button class="btn primary" id="auToggle">${playing ? "⏸ Duraklat" : "▶ Sesli Dinle"}</button>
-          <button class="btn sm" id="auReset">Baştan Başla</button>
+      title:"Sesli Ders Anlatımı (Nöral MP3)", icon:"i-audio", c:"--t-audio",
+      meta:`Bölüm ${idx+1} / ${DATA.audio.length} · ${esc(curTrack.s)} · Doğal Türkçe Öğretim Elemanı Sesi`,
+      html:`<div style="max-width:780px;margin:0 auto;display:grid;gap:14px">
+        <div style="padding:16px;background:var(--surface-2);border:1px solid var(--line);border-radius:14px;display:grid;gap:12px">
+          <div class="row" style="justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+            <div>
+              <span class="badge accent">${esc(curTrack.s)}</span>
+              <div id="auStatus" class="small muted" style="margin-top:4px">Dinlemek için oynat tuşuna basın · Doğal Türkçe MP3</div>
+            </div>
+            <div class="row" style="gap:6px">
+              <button class="btn sm" id="auPrev" ${idx===0?"disabled":""}>⏮ Önceki</button>
+              <button class="btn primary" id="auToggle">▶ Dinle</button>
+              <button class="btn sm" id="auNext" ${idx===DATA.audio.length-1?"disabled":""}>Sonraki ⏭</button>
+            </div>
+          </div>
+          <div class="row" style="gap:10px;align-items:center">
+            <span id="auCur" class="small" style="font-family:var(--f-mono);min-width:44px">00:00</span>
+            <input id="auRange" type="range" min="0" max="100" value="0" style="flex:1;accent-color:var(--accent)">
+            <span id="auDur" class="small" style="font-family:var(--f-mono);min-width:44px">${esc(curTrack.dur || "01:30")}</span>
+          </div>
+          <div class="row" style="justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+            <span class="small muted">Oynatma Hızı:</span>
+            <div class="row" style="gap:6px">
+              ${[0.85, 1.0, 1.15, 1.25].map(r => `<button class="btn sm ${rate===r?"primary":""}" data-rate="${r}">${r}×</button>`).join("")}
+            </div>
+          </div>
         </div>
-        <div style="display:grid;gap:8px">
-          ${DATA.audio.map((line,i) => `<div data-au="${i}" style="cursor:pointer;padding:11px 14px;border-radius:11px;border:1px solid ${i===idx?"var(--accent)":"var(--line)"};background:${i===idx?"var(--accent-soft)":"var(--surface-2)"}">
-            <b style="font-size:.82rem;color:var(--accent)">${esc(line.s)}</b>
-            <p style="margin:3px 0 0">${esc(line.t)}</p>
+        <div style="display:grid;gap:9px">
+          ${DATA.audio.map((line,i) => `<div data-au="${i}" style="cursor:pointer;padding:13px 16px;border-radius:12px;border:1px solid ${i===idx?"var(--accent)":"var(--line)"};background:${i===idx?"var(--accent-soft)":"var(--surface-2)"}">
+            <div class="row" style="justify-content:space-between;margin-bottom:4px">
+              <b style="font-size:.88rem;color:var(--accent)">${i===idx?"🔊 ":""}${esc(line.s)}</b>
+              <span class="small muted" style="font-family:var(--f-mono)">${esc(line.dur || "")}</span>
+            </div>
+            <p style="margin:0;line-height:1.6">${esc(line.t)}</p>
           </div>`).join("")}
         </div>
       </div>`
     });
+    loadAndPlay(autoPlay);
     $("#auToggle").onclick = () => {
-      if(playing){ playing = false; speechSynthesis.cancel(); render(); }
-      else { playing = true; render(); speakCur(); }
+      if(!audioEl) loadAndPlay(true);
+      else if(audioEl.paused) audioEl.play().catch(()=>{});
+      else audioEl.pause();
     };
-    $("#auReset").onclick = () => { idx = 0; playing = true; render(); speakCur(); };
-    $("#vBody").querySelectorAll("[data-au]").forEach(el => el.onclick = () => { idx = +el.dataset.au; playing = true; render(); speakCur(); });
+    $("#auPrev").onclick = () => { if(idx > 0){ idx--; render(true); } };
+    $("#auNext").onclick = () => { if(idx < DATA.audio.length - 1){ idx++; render(true); } };
+    $("#auRange").oninput = e => { if(audioEl && isFinite(audioEl.duration)) audioEl.currentTime = +e.target.value; };
+    $("#vBody").querySelectorAll("[data-rate]").forEach(b => b.onclick = () => {
+      rate = +b.dataset.rate;
+      if(audioEl) audioEl.playbackRate = rate;
+      $("#vBody").querySelectorAll("[data-rate]").forEach(x => x.classList.toggle("primary", +x.dataset.rate === rate));
+    });
+    $("#vBody").querySelectorAll("[data-au]").forEach(el => el.onclick = () => { idx = +el.dataset.au; render(true); });
   }
-  render();
+  render(false);
 }
 
-/* Stüdyo 6: Ders Sunumu */
+/* Stüdyo 5B: Sesli Video Özeti (Slayt + Gerçek MP3 Senkronlu Video Oynatıcı) */
+function openVideo(){
+  markDone("video");
+  let chIdx = 0, rate = 1.0, showSubs = true, vidAudio = null;
+  const fmt = sec => {
+    if(!isFinite(sec) || sec < 0) return "00:00";
+    return String(Math.floor(sec/60)).padStart(2,"0") + ":" + String(Math.floor(sec%60)).padStart(2,"0");
+  };
+  function stopVid(){
+    if(vidAudio){ try{ vidAudio.pause(); vidAudio.src = ""; }catch(e){} vidAudio = null; }
+  }
+  onCloseViewer = () => stopVid();
+
+  function slidesForChapter(cIdx){
+    const mp3 = DATA.audio[cIdx]?.mp3;
+    const matched = DATA.slides.filter(s => s.mp3 === mp3);
+    if(matched.length) return matched;
+    const per = Math.max(1, Math.ceil(DATA.slides.length / Math.max(1, DATA.audio.length)));
+    return DATA.slides.slice(cIdx * per, (cIdx + 1) * per).length ? DATA.slides.slice(cIdx * per, (cIdx + 1) * per) : [DATA.slides[0]];
+  }
+
+  function renderSlideVisual(sl, subText){
+    const stage = $("#vidStage");
+    if(!stage || !sl) return;
+    stage.innerHTML = `
+      <div style="display:grid;gap:10px;align-content:center;min-height:290px">
+        <span style="font:600 .78rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:#f5c22b">${esc(sl.kick || ("Bölüm " + (chIdx+1)))}</span>
+        <h2 style="font-size:clamp(1.35rem,2.4vw,1.95rem);color:#ffffff;margin:0;line-height:1.2">${esc(sl.title)}</h2>
+        ${sl.items ? `<ul style="margin:6px 0 0;padding-left:1.25rem;display:grid;gap:7px;color:#e2e8f0;font-size:.98rem;line-height:1.5">${sl.items.map(it => `<li>${esc(it)}</li>`).join("")}</ul>` : ""}
+      </div>
+      ${showSubs ? `<div style="margin-top:12px;padding:10px 14px;border-radius:10px;background:rgba(0,0,0,.58);border:1px solid rgba(255,255,255,.12);color:#f8fafc;font-size:.88rem;line-height:1.5">${esc(subText)}</div>` : ""}
+    `;
+  }
+
+  function loadChapter(autoPlay){
+    stopVid();
+    const tr = DATA.audio[chIdx];
+    const chSlides = slidesForChapter(chIdx);
+    const sentences = tr.t.split(/(?<=[.!?])\s+/).filter(Boolean);
+    let lastSubIdx = -1, lastSlIdx = -1;
+    renderSlideVisual(chSlides[0], sentences[0] || tr.t);
+
+    vidAudio = new Audio(tr.mp3);
+    vidAudio.playbackRate = rate;
+    const btn = $("#vidPlay"), bar = $("#vidBar"), cur = $("#vidCur"), dur = $("#vidDur");
+    const syncBtn = () => { if(btn) btn.textContent = (vidAudio && !vidAudio.paused) ? "⏸ Duraklat" : "▶ Videoyu Oynat"; };
+
+    vidAudio.addEventListener("loadedmetadata", () => {
+      if(dur) dur.textContent = fmt(vidAudio.duration);
+      if(bar) bar.max = Math.floor(vidAudio.duration || 100);
+    });
+    vidAudio.addEventListener("timeupdate", () => {
+      if(cur) cur.textContent = fmt(vidAudio.currentTime);
+      if(bar && isFinite(vidAudio.duration) && vidAudio.duration > 0){
+        bar.max = Math.floor(vidAudio.duration);
+        bar.value = Math.floor(vidAudio.currentTime);
+        const pct = vidAudio.currentTime / vidAudio.duration;
+        const slIdx = Math.min(chSlides.length - 1, Math.floor(pct * chSlides.length));
+        const subIdx = Math.min(sentences.length - 1, Math.floor(pct * sentences.length));
+        if(slIdx !== lastSlIdx || subIdx !== lastSubIdx){
+          lastSlIdx = slIdx; lastSubIdx = subIdx;
+          renderSlideVisual(chSlides[slIdx], sentences[subIdx] || tr.t);
+        }
+      }
+    });
+    vidAudio.addEventListener("play", syncBtn);
+    vidAudio.addEventListener("pause", syncBtn);
+    vidAudio.addEventListener("ended", () => {
+      if(chIdx < DATA.audio.length - 1){ chIdx++; render(true); }
+      else { syncBtn(); toast("Sesli Video Özeti tamamlandı ✓"); }
+    });
+    if(autoPlay) vidAudio.play().catch(() => syncBtn());
+    syncBtn();
+  }
+
+  function render(autoPlay = false){
+    const tr = DATA.audio[chIdx];
+    openViewer({
+      title:"Sesli Video Özeti", icon:"i-video", c:"--t-slide",
+      meta:`Bölüm ${chIdx+1} / ${DATA.audio.length} · ${esc(tr.s)} · Doğal Türkçe MP3`,
+      actions:`<button class="btn sm" id="vidSubBtn">${showSubs?"Altyazı: Açık":"Altyazı: Kapalı"}</button>`,
+      html:`<div style="max-width:860px;margin:0 auto;display:grid;gap:14px">
+        <div style="border-radius:16px;overflow:hidden;background:linear-gradient(135deg,#0f172a 0%,#1e293b 55%,#16243d 100%);border:1px solid #334155;box-shadow:0 12px 32px rgba(0,0,0,.28)">
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 18px;background:rgba(0,0,0,.35);border-bottom:1px solid rgba(255,255,255,.08);color:#cbd5e1;font-size:.82rem">
+            <span>🎬 ESTÜ · ${esc(MODULE_META.course)} · ${DATA.weekNum}. Hafta Video Özeti</span>
+            <span style="font-family:var(--f-mono)">Bölüm ${chIdx+1}/${DATA.audio.length}</span>
+          </div>
+          <div id="vidStage" style="padding:24px 28px;min-height:360px;display:flex;flex-direction:column;justify-content:space-between"></div>
+          <div style="padding:12px 18px;background:rgba(0,0,0,.5);border-top:1px solid rgba(255,255,255,.08);display:grid;gap:10px;color:#f8fafc">
+            <div class="row" style="gap:10px;align-items:center">
+              <span id="vidCur" class="small" style="font-family:var(--f-mono);min-width:44px">00:00</span>
+              <input id="vidBar" type="range" min="0" max="100" value="0" style="flex:1;accent-color:#f5c22b">
+              <span id="vidDur" class="small" style="font-family:var(--f-mono);min-width:44px">${esc(tr.dur||"01:25")}</span>
+            </div>
+            <div class="row" style="justify-content:space-between;flex-wrap:wrap;gap:8px">
+              <div class="row" style="gap:6px">
+                <button class="btn sm" id="vidPrev" ${chIdx===0?"disabled":""}>⏮ Önceki</button>
+                <button class="btn primary sm" id="vidPlay">▶ Videoyu Oynat</button>
+                <button class="btn sm" id="vidNext" ${chIdx===DATA.audio.length-1?"disabled":""}>Sonraki ⏭</button>
+              </div>
+              <div class="row" style="gap:5px">
+                ${[0.85,1.0,1.15,1.25].map(r=>`<button class="btn sm ${rate===r?"primary":""}" data-vrate="${r}">${r}×</button>`).join("")}
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row" style="flex-wrap:wrap;gap:6px">
+          ${DATA.audio.map((a,i)=>`<button class="btn sm ${i===chIdx?"primary":""}" data-vch="${i}">${i+1}. ${esc(a.s.replace(/^Bölüm \d+\s*·\s*/,""))}</button>`).join("")}
+        </div>
+      </div>`
+    });
+    loadChapter(autoPlay);
+    $("#vidPlay").onclick = () => {
+      if(!vidAudio) loadChapter(true);
+      else if(vidAudio.paused) vidAudio.play().catch(()=>{});
+      else vidAudio.pause();
+    };
+    $("#vidPrev").onclick = () => { if(chIdx > 0){ chIdx--; render(true); } };
+    $("#vidNext").onclick = () => { if(chIdx < DATA.audio.length - 1){ chIdx++; render(true); } };
+    $("#vidBar").oninput = e => { if(vidAudio && isFinite(vidAudio.duration)) vidAudio.currentTime = +e.target.value; };
+    $("#vidSubBtn").onclick = () => { showSubs = !showSubs; $("#vidSubBtn").textContent = showSubs ? "Altyazı: Açık" : "Altyazı: Kapalı"; loadChapter(vidAudio && !vidAudio.paused); };
+    $("#vBody").querySelectorAll("[data-vrate]").forEach(b => b.onclick = () => {
+      rate = +b.dataset.vrate; if(vidAudio) vidAudio.playbackRate = rate;
+      $("#vBody").querySelectorAll("[data-vrate]").forEach(x => x.classList.toggle("primary", +x.dataset.vrate === rate));
+    });
+    $("#vBody").querySelectorAll("[data-vch]").forEach(b => b.onclick = () => { chIdx = +b.dataset.vch; render(true); });
+  }
+  render(false);
+}
+
+/* Stüdyo 6: Ders Sunumu (12 Slayt + Bölüm Seslendirme Desteği) */
 function openSlides(){
   markDone("slides");
-  let idx = 0;
+  let idx = 0, slideAudio = null;
+  const stopSlideAudio = () => { if(slideAudio){ try{ slideAudio.pause(); slideAudio.src=""; }catch(e){} slideAudio = null; } };
+  onCloseViewer = () => stopSlideAudio();
   function render(){
+    stopSlideAudio();
     const s = DATA.slides[idx];
     openViewer({
       title:"Haftalık Ders Sunumu", icon:"i-slide", c:"--t-slide",
       meta:`Slayt ${idx+1} / ${DATA.slides.length}`, printable:true,
+      actions: s.mp3 ? `<button class="btn sm accent" id="slSpeak">🔊 Bu Bölümü Dinle</button>` : "",
       html:`<div style="max-width:820px;margin:0 auto;display:grid;gap:14px">
         <div class="slide-box ${idx===0?"cover":""}">
           <span class="kick">${esc(s.kick)}</span>
           <h2>${esc(s.title)}</h2>
-          ${s.items ? `<ul style="margin:6px 0 0;padding-left:1.3rem;display:grid;gap:7px;font-size:1.05rem">${s.items.map(it => `<li>${esc(it)}</li>`).join("")}</ul>` : ""}
+          ${s.items ? `<ul style="margin:8px 0 0;padding-left:1.3rem;display:grid;gap:8px;font-size:1.05rem;line-height:1.55">${s.items.map(it => `<li>${esc(it)}</li>`).join("")}</ul>` : ""}
         </div>
         ${s.note ? `<div class="lab-res small"><b>Konuşmacı Notu:</b> ${esc(s.note)}</div>` : ""}
         <div class="row" style="justify-content:space-between">
@@ -741,6 +944,14 @@ function openSlides(){
     });
     $("#slPrev").onclick = () => { idx--; render(); };
     $("#slNext").onclick = () => { idx++; render(); };
+    const spk = $("#slSpeak");
+    if(spk && s.mp3){
+      spk.onclick = () => {
+        if(slideAudio && !slideAudio.paused){ slideAudio.pause(); spk.textContent = "🔊 Bu Bölümü Dinle"; return; }
+        if(!slideAudio){ slideAudio = new Audio(s.mp3); slideAudio.onended = () => { spk.textContent = "🔊 Bu Bölümü Dinle"; }; }
+        slideAudio.play().then(() => { spk.textContent = "⏸ Sesi Durdur"; }).catch(() => toast("Ses oynatılamadı."));
+      };
+    }
   }
   render();
 }
@@ -999,7 +1210,7 @@ function openShareModal(){
 }
 
 /* Stüdyo Render & Olaylar */
-const OPEN = {lab:openLab, case:openCase, match:openMatch, quiz:openQuiz, audio:openAudio, slides:openSlides, cards:openCards, map:openMap, cheatsheet:openCheatSheet, stats:openStatsModal};
+const OPEN = {lab:openLab, case:openCase, match:openMatch, quiz:openQuiz, video:openVideo, audio:openAudio, slides:openSlides, cards:openCards, map:openMap, cheatsheet:openCheatSheet, stats:openStatsModal};
 function renderStudio(){
   $("#tiles").innerHTML = TOOLS.map(t => `<button class="tile ${t.feat?"feat":""}" data-open="${t.k}" style="--c:var(${t.c})">${ic(t.ic)}<span>${esc(t.l)}</span></button>`).join("");
   $("#items").innerHTML = ITEMS.map(i => {

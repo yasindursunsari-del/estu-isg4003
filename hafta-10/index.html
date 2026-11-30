@@ -193,6 +193,7 @@ table.tbl td{padding:8px 11px;border-bottom:1px solid var(--line)}
   <symbol id="i-match" viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5"/><rect x="3" y="13" width="7" height="7" rx="1.5"/><rect x="14" y="13" width="7" height="7" rx="1.5"/></symbol>
   <symbol id="i-quiz" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14M12 17.5v.01"/></symbol>
   <symbol id="i-audio" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></symbol>
   <symbol id="i-slide" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
   <symbol id="i-cards" viewBox="0 0 24 24"><rect x="7" y="3" width="13" height="15" rx="2"/><path d="M4 7v12a2 2 0 0 0 2 2h10"/></symbol>
   <symbol id="i-map" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M7 12h10M7 12c5 0 5-7 10-7M7 12c5 0 5 7 10 7"/></symbol>
@@ -292,14 +293,15 @@ table.tbl td{padding:8px 11px;border-bottom:1px solid var(--line)}
 
 <script>
 const MODULE_META = {"key":"isg4003_h10","classCode":"ESTU-ISG4003-H10","localNs":"isg4003_w10.","course":"ISG 4003","week":"10. Hafta","title":"Toz ve Zararlı Gazlar","hasMatch":true,"matchTotal":8,"hasCase":true};
-const DATA = {"weekNum":10,"title":"Toz ve Zararlı Gazlar","subtitle":"Toz fraksiyonları (inhalabl, torasik, solunabilir), pnömokonyozlar, boğucu/tahriş edici gazlar ve LEL/UEL","kpis":[{"v":"< 5 µm","l":"Alveollere Ulaşan Toz"},{"v":"%19,5–23,5","l":"Güvenli Oksijen Aralığı"},{"v":"LEL – UEL","l":"Patlama Sınır Aralığı"},{"v":"ILO Okuyucu","l":"Pnömokonyoz Değerlendirme"}],"overview":"Toz ve zararlı gazlar, solunum yolu meslek hastalıklarının ve kapalı alan ölümlerinin baş sorumlusudur. Bu haftada aerodinamik çapa göre toz fraksiyonlarını (solunabilir <5–10 µm), fibrogenik/toksik/alerjik tozları, basit ve kimyasal boğucu gazları, tahriş edicileri, LEL–UEL patlama aralığını ve Tozla Mücadele Yönetmeliği esaslarını inceliyoruz.","sources":[{"id":1,"kind":"law","title":"Tozla Mücadele Yönetmeliği ve Toz Fraksiyonları","text":["İnhalabl (solunabilen) toz (<100 µm): Burun ve ağızdan giren toplam fraksiyon. Torasik toz (<10 µm): Gırtlağı geçip bronşlara ulaşan fraksiyon. Solunabilir (respirabl) toz (<4–5 µm): Akciğer alveollerine kadar ulaşarak pnömokonyoz yapan en tehlikeli fraksiyondur.","Fibrogenik tozlar: Kristal silika (silikozis), asbest (asbestoz/mezotelyoma), kömür tozu (antrakozis). İnert tozlar (demir oksit → siderozis, kalay → stannozis). Organik tozlar: Pamuk/keten (bisinoz — 'pazartesi ateşi').","Tozla Mücadele Yönetmeliği gereği çalışanların akciğer grafileri ILO Uluslararası Pnömokonyoz Radyografileri Sınıflandırmasına göre yetkili okuyucularca değerlendirilir. Islak çalışma (su ile bastırma) ve lokal emiş temel toz kontrolüdür."]},{"id":2,"kind":"doc","title":"Zararlı Gazların Sınıflandırılması ve Patlama Sınırları (LEL/UEL)","text":["Basit boğucular: N₂, CO₂, CH₄, Ar, He — kimyasal toksisite yapmadan ortamdaki O₂'yi %19,5 altına düşürerek boğar. Kimyasal boğucular: CO (karboksihemoglobin), HCN (sitokrom oksidaz inhibisyonu), H₂S (hem kimyasal boğucu hem koku felci).","Tahriş edici (irritan) gazlar: Suda yüksek çözünürlüklüler (NH₃ amonyak, HCl, SO₂) üst solunum yolunu; düşük çözünürlüklüler (NO₂ azot dioksit, O₃ ozon, fosgen COCl₂) derin alveolleri etkileyip gecikmiş akciğer ödemi yapar.","Patlama sınırları: LEL (Patlama Alt Sınırı) ve UEL (Patlama Üst Sınırı) arasındaki konsantrasyon aralığında tutuşma kaynağı varsa patlama olur. Kapalı alanda %10 LEL üzerinde sıcak çalışma yasaktır; oksijen %19,5–23,5 arasında olmalıdır."]}],"kb":[{"q":"Alveollere kadar ulaşarak pnömokonyoz yapan toz fraksiyonu hangisidir?","a":"Aerodinamik çapı 4–5 mikrometreden küçük olan solunabilir (respirabl) toz fraksiyonudur [1]."},{"q":"Suda az çözünen tahriş edici gazlar (NO₂, fosgen, ozon) neden daha sinsidir?","a":"Üst solunum yolunda hemen yanma/öksürük uyarısı vermeden derin akciğer alveollerine iner ve saatler sonra gecikmiş akciğer ödemine yol açabilir [2]."},{"q":"Kapalı alana girişte oksijen ve %LEL için güvenli sınırlar nedir?","a":"Oksijen %19,5 ile %23,5 arasında olmalı; yanıcı gaz düzeyi %LEL eşiğinin (genellikle <%10 LEL, girişte ideal %0) altında olmalıdır [2]."},{"q":"Bisinoz hastalığının tipik belirtisi olan 'Pazartesi Ateşi' hangi toza bağlıdır?","a":"Pamuk, keten ve kenevir gibi bitkisel/organik tozların solunmasına bağlı bisinoz hastalığında hafta sonu tatili sonrası ilk iş gününde göğüs sıkışması görülür [1]."}],"audio":[{"s":"Prof. Dr. Yasin Dursun SARI","t":"Onuncu haftada işyerlerindeki toz ve zararlı gaz maruziyetlerini inceliyoruz. Alveollere ulaşıp kalıcı akciğer hasarı yapan tozlar 5 mikrometrenin altındaki solunabilir tozlardır."},{"s":"Toz Türleri","t":"Silika silikozis, asbest asbestoz ve mezotelyoma, kömür antrakozis, pamuk tozu ise pazartesi ateşiyle bilinen bisinoz yapar. Toz kontrolünde ıslak çalışma ve lokal emiş esastır."},{"s":"Gazlar ve Patlama","t":"Azot ve metan basit boğucu; karbon monoksit, hidrojen siyanür ve hidrojen sülfür kimyasal boğucudur. Yanıcı gazlar LEL ile UEL aralığında patlar; kapalı alanda oksijen yüzde 19,5 ila 23,5 arasında olmalıdır."}],"slides":[{"kick":"ISG 4003 · 10. Hafta","title":"Toz Fraksiyonları ve Pnömokonyozlar","items":["İnhalabl (<100 µm) · Torasik (<10 µm) · Solunabilir (<5 µm → Alveoller)","Fibrogenik: Silika (Silikozis), Asbest (Asbestoz), Kömür (Antrakozis)","Organik: Pamuk/Keten → Bisinoz (Pazartesi Ateşi) · Demir → Siderozis","Kontrol: Islak çalışma, kapalı proses, LEV, ILO okuyuculu akciğer grafisi"],"note":"Kuru süpürme ve basınçlı havayla temizlik tozu yeniden havalandırır, yasaklanmalıdır."},{"kick":"Zararlı Gazlar","title":"Boğucu, Tahriş Edici ve Patlayıcı Gazlar","items":["Basit Boğucu: N₂, CH₄, Ar, CO₂ (O₂ < %19,5 riski)","Kimyasal Boğucu: CO, HCN, H₂S (hücresel solunum / Hb bloku)","Tahriş Edici: Üst yol (NH₃, SO₂, HCl) vs Derin alveol (NO₂, O₃, Fosgen)","LEL – UEL Patlama Aralığı · Kapalı alanda O₂ %19,5–23,5 ve <%10 LEL"],"note":"Önce ölçüm (eksplozimetre + O₂ + toksik), sonra havalandırma ve giriş izni!"}],"map":{"t":"Toz & Zararlı Gazlar","c":[{"t":"Tozlar","c":[{"t":"Solunabilir (<5 µm)"},{"t":"Silikozis · Asbestoz · Antrakozis"},{"t":"Bisinoz · Siderozis"},{"t":"Islak çalışma · ILO Okuyucu"}]},{"t":"Boğucu Gazlar","c":[{"t":"Basit: N₂, CH₄, Ar"},{"t":"Kimyasal: CO, HCN, H₂S"}]},{"t":"Tahriş & Patlama","c":[{"t":"Üst yol: NH₃, Cl₂, SO₂"},{"t":"Derin: NO₂, Fosgen, O₃"},{"t":"LEL–UEL · O₂ %19,5–23,5"}]}]},"cards":[{"f":"Akciğer alveollerine kadar inen toz fraksiyonu ve boyutu nedir?","b":"Solunabilir (respirabl) toz (<4–5 µm)."},{"f":"Kömür madencilerinde görülen pnömokonyozun adı nedir?","b":"Antrakozis."},{"f":"Kapalı alan girişinde güvenli oksijen yüzdesi aralığı kaçtır?","b":"%19,5 – %23,5."},{"f":"LEL ve UEL neyi ifade eder?","b":"LEL: Patlama Alt Sınırı · UEL: Patlama Üst Sınırı."},{"f":"Suda az çözünüp gecikmiş akciğer ödemi yapabilen gazlara örnek verin.","b":"Azot dioksit (NO₂), ozon (O₃), fosgen (COCl₂)."},{"f":"Tozlu zemini basınçlı havayla temizlemek neden sakıncalıdır?","b":"Çökmüş ince tozları yeniden solunum bölgesine kaldırarak maruziyeti katlar; vakumlu (HEPA) veya ıslak temizlik gerekir."}],"match":[{"l":"Solunabilir toz çapı","r":"< 5 µm (Alveoller)"},{"l":"Kömür tozu pnömokonyozu","r":"Antrakozis"},{"l":"Demir oksit birikimi","r":"Siderozis"},{"l":"Güvenli O₂ aralığı","r":"%19,5 – %23,5"},{"l":"Patlama alt sınırı","r":"LEL"},{"l":"Üst yol tahriş edici","r":"Amonyak (NH₃)"},{"l":"Gecikmiş ödem riski","r":"Fosgen / NO₂"},{"l":"Grafi değerlendirme","r":"ILO Pnömokonyoz Okuyucu"}],"caseStages":[{"title":"Taş Kesme Atölyesinde Toz","desc":"Kuvars içeren kompoze taş kesiminde kuru kesim yapılıyor ve yerler basınçlı havayla süpürülüyor.","opts":[{"t":"Kuru kesim ve basınçlı hava derhâl durdurulmalı; su ile ıslak kesim, lokal emiş ve HEPA vakumlu temizliğe geçilmelidir.","pts":10,"fb":"Doğru! Kristal silika akut/kronik silikozis yapar; ıslak çalışma tozu kaynağında %90+ bastırır."},{"t":"Sadece cerrahi maske dağıtılarak kuru kesime devam edilir.","pts":0,"fb":"Hatalı: Cerrahi maske ince silika tozunu tutmaz."},{"t":"Sadece çalışma saatini geceye almak yeterlidir.","pts":0,"fb":"Hatalı: Maruziyet konsantrasyonunu değiştirmez."}]},{"title":"Kapalı Silo Atmosfer Ölçümü","desc":"Giriş öncesi yapılan ölçümde O₂ = %17,8 ve metan = %18 LEL okunmuştur.","opts":[{"t":"Giriş kesinlikle yasaktır: Hem O₂ <%19,5 (boğulma riski) hem %LEL ≥ %10 (patlama riski) mevcuttur; mekanik cebri havalandırma ve yeniden ölçüm şarttır.","pts":10,"fb":"Doğru! Kapalı alanda O₂ %19,5–23,5 ve güvenli LEL sağlanmadan giriş yapılamaz."},{"t":"O₂ %17,8 nefes almaya yeterlidir, hızlıca girip çıkılabilir.","pts":0,"fb":"Ölümcül hata! %19,5 altı oksijen hızla bilinç kaybı yapar."},{"t":"Kıvılcım çıkarmaz fenerle giriş serbesttir.","pts":0,"fb":"Hatalı: Oksijen yetersizliği ve yüksek LEL giriş engelidir."}]},{"title":"Hafif Fosgen / NO₂ Maruziyeti","desc":"Kaynak/kimyasal reaksiyon sonrası NO₂ soluyan çalışan 'şu an iyiyim, öksürüğüm geçti' diyerek eve gitmek istiyor.","opts":[{"t":"Suda az çözünen bu gazlar 6–24 saat sonra gecikmiş akciğer ödemi yapabilir; mutlaka tıbbi gözlem altında tutulmalıdır.","pts":10,"fb":"Doğru! NO₂ ve fosgen maruziyetinde gecikmiş pulmoner ödem hayati risktir."},{"t":"Şikâyeti yoksa hemen gönderilebilir.","pts":0,"fb":"Hatalı: Belirtisiz latent dönem yanıltıcıdır."},{"t":"Sadece süt içirmek yeterlidir.","pts":0,"fb":"Hatalı: Süt içmenin bilimsel koruyuculuğu yoktur."}]}],"quiz":[{"q":"Akciğer alveollerine kadar ulaşarak pnömokonyoz oluşturan solunabilir (respirabl) tozların çapı genellikle ne kadardır?","o":["50–100 µm","20–50 µm","10–20 µm","5 mikrometreden küçük","1 mm'den büyük"],"a":3,"w":"5 µm altı tozlar üst solunum filtrelerini geçip alveollere ulaşır."},{"q":"Kömür tozu maruziyetine bağlı olarak gelişen pnömokonyoz aşağıdakilerden hangisidir?","o":["Silikozis","Antrakozis","Bisinoz","Siderozis","Berilyoz"],"a":1,"w":"Kömür işçisi pnömokonyozu antrakozistir."},{"q":"Kapalı bir alana giriş öncesinde güvenli oksijen konsantrasyonu aralığı hangisidir?","o":["%12–16","%16–18","%19,5–23,5","%25–30","%30–40"],"a":2,"w":"%19,5 altı boğulma, %23,5 üstü oksijen zenginleşmesi/yangın riskidir."},{"q":"Yanıcı bir gazın havada patlama oluşturabileceği en düşük hacimsel konsantrasyonuna ne ad verilir?","o":["UEL","LEL","TWA","STEL","IDLH"],"a":1,"w":"LEL (Lower Explosive Limit) patlama alt sınırıdır."},{"q":"Aşağıdaki gazlardan hangisi suda az çözündüğü için üst solunum yolunu az uyarır ancak saatler sonra gecikmiş akciğer ödemine yol açabilir?","o":["Amonyak (NH₃)","Azot (N₂)","Fosgen (COCl₂) ve Azot dioksit (NO₂)","Metan (CH₄)","Argon (Ar)"],"a":2,"w":"Suda az çözünen tahriş ediciler (NO₂, fosgen, ozon) derin alveol hasarı yapar."},{"q":"Tozla Mücadele Yönetmeliği kapsamında akciğer grafileri hangi uluslararası sınıflandırmaya göre değerlendirilir?","o":["ISO 9001","ILO Pnömokonyoz Sınıflandırması","GHS","NFPA 704","ATEX"],"a":1,"w":"Akciğer grafileri yetkili ILO okuyucularınca değerlendirilir."},{"q":"Aşağıdakilerden hangisi toz kontrolünde YANLIŞ ve tehlikeli bir uygulamadır?","o":["Islak kesim/delme","HEPA filtreli vakumlu temizlik","Lokal egzoz havalandırma","Zemindeki tozları basınçlı hava ile üfleyerek temizlemek","Kapalı proses kullanımı"],"a":3,"w":"Basınçlı hava ince tozları solunum bölgesine kaldırır."},{"q":"Hidrojen siyanür (HCN) hangi gaz sınıfında yer alır?","o":["Basit boğucu","Kimyasal boğucu","İnert gaz","Radyoaktif gaz","Sadece alerjen"],"a":1,"w":"HCN hücresel solunumu (sitokrom oksidaz) bloke eden kimyasal boğucudur."},{"q":"Hafta sonu tatilinden sonra ilk iş gününde göğüs sıkışması ('Pazartesi Ateşi') hangi meslek hastalığının tipik bulgusudur?","o":["Silikozis","Bisinoz","Siderozis","Saturnizm","Asbestoz"],"a":1,"w":"Pamuk/keten tozuna bağlı bisinozda görülür."},{"q":"Demir oksit tozlarının akciğerde birikmesiyle oluşan iyi huylu pnömokonyoz hangisidir?","o":["Siderozis","Silikozis","Asbestoz","Antrakozis","Bisinoz"],"a":0,"w":"Demir tozu birikimi siderozis olarak adlandırılır."}],"cheatsheet":[["Toz Fraksiyonları","İnhalabl (<100 µm) · Torasik (<10 µm) · Solunabilir (<5 µm → Alveol)"],["Pnömokonyozlar","Silika→Silikozis · Asbest→Asbestoz · Kömür→Antrakozis · Pamuk→Bisinoz · Demir→Siderozis"],["Kapalı Alan Sınırları","Oksijen: %19,5–%23,5 · Yanıcı Gaz: <%10 LEL (ideal %0)"],["Gaz Sınıfları","Basit boğucu (N₂, CH₄) · Kimyasal boğucu (CO, HCN, H₂S) · İrritan (NH₃ üst, NO₂/fosgen derin)"],["Toz Kontrolü","Islak çalışma · Kapalı sistem · LEV · HEPA vakum (basınçlı hava yasak)"]],"labTitle":"Kapalı Alan Gaz (O₂ / %LEL) & Toz Risk Değerlendirici","labDesc":"Oksijen yüzdesi, yanıcı gaz %LEL ve solunabilir toz düzeyine göre anlık giriş kararı"};
+const DATA = {"weekNum":10,"title":"Toz ve Zararlı Gazlar","subtitle":"Toz fraksiyonları (inhalabl, torasik, solunabilir), pnömokonyozlar, boğucu/tahriş edici gazlar ve LEL/UEL","kpis":[{"v":"< 5 µm","l":"Alveollere Ulaşan Toz"},{"v":"%19,5–23,5","l":"Güvenli Oksijen Aralığı"},{"v":"LEL – UEL","l":"Patlama Sınır Aralığı"},{"v":"ILO Okuyucu","l":"Pnömokonyoz Değerlendirme"}],"overview":"Toz ve zararlı gazlar, solunum yolu meslek hastalıklarının ve kapalı alan ölümlerinin baş sorumlusudur. Bu haftada aerodinamik çapa göre toz fraksiyonlarını (solunabilir <5–10 µm), fibrogenik/toksik/alerjik tozları, basit ve kimyasal boğucu gazları, tahriş edicileri, LEL–UEL patlama aralığını ve Tozla Mücadele Yönetmeliği esaslarını inceliyoruz.","sources":[{"id":1,"kind":"law","title":"Tozla Mücadele Yönetmeliği ve Toz Fraksiyonları","text":["İnhalabl (solunabilen) toz (<100 µm): Burun ve ağızdan giren toplam fraksiyon. Torasik toz (<10 µm): Gırtlağı geçip bronşlara ulaşan fraksiyon. Solunabilir (respirabl) toz (<4–5 µm): Akciğer alveollerine kadar ulaşarak pnömokonyoz yapan en tehlikeli fraksiyondur.","Fibrogenik tozlar: Kristal silika (silikozis), asbest (asbestoz/mezotelyoma), kömür tozu (antrakozis). İnert tozlar (demir oksit → siderozis, kalay → stannozis). Organik tozlar: Pamuk/keten (bisinoz — 'pazartesi ateşi').","Tozla Mücadele Yönetmeliği gereği çalışanların akciğer grafileri ILO Uluslararası Pnömokonyoz Radyografileri Sınıflandırmasına göre yetkili okuyucularca değerlendirilir. Islak çalışma (su ile bastırma) ve lokal emiş temel toz kontrolüdür."]},{"id":2,"kind":"doc","title":"Zararlı Gazların Sınıflandırılması ve Patlama Sınırları (LEL/UEL)","text":["Basit boğucular: N₂, CO₂, CH₄, Ar, He — kimyasal toksisite yapmadan ortamdaki O₂'yi %19,5 altına düşürerek boğar. Kimyasal boğucular: CO (karboksihemoglobin), HCN (sitokrom oksidaz inhibisyonu), H₂S (hem kimyasal boğucu hem koku felci).","Tahriş edici (irritan) gazlar: Suda yüksek çözünürlüklüler (NH₃ amonyak, HCl, SO₂) üst solunum yolunu; düşük çözünürlüklüler (NO₂ azot dioksit, O₃ ozon, fosgen COCl₂) derin alveolleri etkileyip gecikmiş akciğer ödemi yapar.","Patlama sınırları: LEL (Patlama Alt Sınırı) ve UEL (Patlama Üst Sınırı) arasındaki konsantrasyon aralığında tutuşma kaynağı varsa patlama olur. Kapalı alanda %10 LEL üzerinde sıcak çalışma yasaktır; oksijen %19,5–23,5 arasında olmalıdır."]}],"kb":[{"q":"Alveollere kadar ulaşarak pnömokonyoz yapan toz fraksiyonu hangisidir?","a":"Aerodinamik çapı 4–5 mikrometreden küçük olan solunabilir (respirabl) toz fraksiyonudur [1]."},{"q":"Suda az çözünen tahriş edici gazlar (NO₂, fosgen, ozon) neden daha sinsidir?","a":"Üst solunum yolunda hemen yanma/öksürük uyarısı vermeden derin akciğer alveollerine iner ve saatler sonra gecikmiş akciğer ödemine yol açabilir [2]."},{"q":"Kapalı alana girişte oksijen ve %LEL için güvenli sınırlar nedir?","a":"Oksijen %19,5 ile %23,5 arasında olmalı; yanıcı gaz düzeyi %LEL eşiğinin (genellikle <%10 LEL, girişte ideal %0) altında olmalıdır [2]."},{"q":"Bisinoz hastalığının tipik belirtisi olan 'Pazartesi Ateşi' hangi toza bağlıdır?","a":"Pamuk, keten ve kenevir gibi bitkisel/organik tozların solunmasına bağlı bisinoz hastalığında hafta sonu tatili sonrası ilk iş gününde göğüs sıkışması görülür [1]."}],"audio":[{"s":"Bölüm 1 · Toz Fraksiyonları: İnhalabl, Torasik ve Solunabilir Toz","dur":"01:25","mp3":"ses/S00.mp3","t":"Merhaba arkadaşlar, onuncu haftamıza hoş geldiniz. Bu hafta sanayi hijyeninin iki büyük hava kirleticisini, tozları ve zararlı gazları inceliyoruz. Tozların insan sağlığı üzerindeki etkisi öncelikle aerodinamik çapına bağlıdır. Yüz mikrona kadar olan inhalabl tozlar burun ve ağızdan girer; on mikronun altındaki torasik tozlar bronşlara ulaşır; beş mikronun altındaki solunabilir tozlar ise akciğerin en derin kesimi olan alveollere kadar inerek kalıcı pnömokonyozlara yol açar."},{"s":"Bölüm 2 · Biyolojik Etkisine Göre Tozlar ve Pnömokonyozlar","dur":"01:25","mp3":"ses/S01.mp3","t":"Tozlar biyolojik etkilerine göre fibrojenik, toksik, kanserojen, alerjik ve inert tozlar olarak sınıflandırılır. Serbest kristal silis tozu silikozise, kömür tozu antrakozise, asbest lifleri asbestozis ve mezotelyomaya, pamuk ve keten tozu ise Pazartesi hastalığı olarak bilinen bisinozise neden olur. Tozlu işlerde çalışanların akciğer grafileri Uluslararası Çalışma Örgütü standartlarına göre yetkili okuyucular tarafından düzenli olarak değerlendirilir."},{"s":"Bölüm 3 · Zararlı Gazların Sınıflandırılması","dur":"01:25","mp3":"ses/S02.mp3","t":"Zararlı gazları fizyolojik etkilerine göre dört ana grupta inceleriz. Basit boğucu gazlar —azot, metan, karbondioksit, argon— zehirli değildir ancak kapalı ortamda oksijenin yerini alarak boğulmaya yol açar. Kimyasal boğucu gazlar —karbonmonoksit, hidrojen siyanür, hidrojen sülfür— oksijenin kanda taşınmasını veya hücrelerde kullanılmasını engeller. Tahriş edici gazlar —klor, amonyak, kükürt dioksit, fosgen, azot dioksit— solunum yollarında yanma ve akciğer ödemi yapar. Sistemik zehirler ise doğrudan karaciğer, böbrek veya sinir sistemini hedef alır."},{"s":"Bölüm 4 · Parlayıcı Gazlar: LEL ve UEL Patlama Aralığı","dur":"01:20","mp3":"ses/S03.mp3","t":"Yanıcı ve parlayıcı gazların tutuşabilmesi için havadaki konsantrasyonlarının belirli iki sınır arasında olması gerekir. Alt patlama sınırı yani LEL, gazın tutuşabileceği en düşük konsantrasyondur; bunun altında karışım çok fakirdir. Üst patlama sınırı yani UEL ise tutuşabileceği en yüksek konsantrasyondur; bunun üstünde oksijen yetersizdir. İş güvenliğinde en tehlikeli bölge LEL ile UEL arasıdır ve dedektörler genellikle LEL'in yüzde onu düzeyinde erken alarm verecek şekilde ayarlanır."},{"s":"Bölüm 5 · Kapalı Alanlarda Oksijen Sınırları ve Gaz Ölçümü","dur":"01:25","mp3":"ses/S04.mp3","t":"Tank, silo, kuyu ve kanalizasyon gibi kapalı alanlar toz ve gaz kazalarının en ölümcül sahneleridir. Güvenli çalışma için oksijen oranı yüzde on dokuz buçuk ile yirmi üç buçuk aralığında olmalıdır. Yüzde on dokuz buçuğun altı boğulma riski, yüzde yirmi üç buçuğun üstü ise aşırı oksijenlenmeye bağlı şiddetli yangın ve patlama riskidir. Kapalı alana girmeden önce gazlar yoğunluklarına göre tabakalaşabileceği için üst, orta ve alt seviyelerden mutlaka ölçüm yapılmalıdır."},{"s":"Bölüm 6 · Toz ve Gaz Kontrol Stratejileri","dur":"01:15","mp3":"ses/S05.mp3","t":"Toz kontrolünde kuru süpürme ve basınçlı hava ile temizlik kesinlikle yasaktır; bunun yerine ıslak çalışma, kapalı proses, vakumlu temizlik ve lokal egzoz havalandırma uygulanır. Gazlarda ise sürekli gaz izleme sensörleri, ex-proof yani patlamaya dayanıklı elektrik ekipmanları, iş izni sistemi ve oksijen yetersizliğinde bağımsız solunum cihazı kullanımı hayat kurtarır."}],"slides":[{"kick":"ISG 4003 · 10. Hafta","title":"Toz Fraksiyonları ve Pnömokonyozlar","items":["İnhalabl (<100 µm) · Torasik (<10 µm) · Solunabilir (<5 µm → Alveoller)","Fibrogenik: Silika (Silikozis), Asbest (Asbestoz), Kömür (Antrakozis)","Organik: Pamuk/Keten → Bisinoz (Pazartesi Ateşi) · Demir → Siderozis","Kontrol: Islak çalışma, kapalı proses, LEV, ILO okuyuculu akciğer grafisi"],"note":"Kuru süpürme ve basınçlı havayla temizlik tozu yeniden havalandırır, yasaklanmalıdır.","mp3":"ses/S00.mp3"},{"kick":"Zararlı Gazlar","title":"Boğucu, Tahriş Edici ve Patlayıcı Gazlar","items":["Basit Boğucu: N₂, CH₄, Ar, CO₂ (O₂ < %19,5 riski)","Kimyasal Boğucu: CO, HCN, H₂S (hücresel solunum / Hb bloku)","Tahriş Edici: Üst yol (NH₃, SO₂, HCl) vs Derin alveol (NO₂, O₃, Fosgen)","LEL – UEL Patlama Aralığı · Kapalı alanda O₂ %19,5–23,5 ve <%10 LEL"],"note":"Önce ölçüm (eksplozimetre + O₂ + toksik), sonra havalandırma ve giriş izni!","mp3":"ses/S03.mp3"}],"map":{"t":"Toz & Zararlı Gazlar","c":[{"t":"Tozlar","c":[{"t":"Solunabilir (<5 µm)"},{"t":"Silikozis · Asbestoz · Antrakozis"},{"t":"Bisinoz · Siderozis"},{"t":"Islak çalışma · ILO Okuyucu"}]},{"t":"Boğucu Gazlar","c":[{"t":"Basit: N₂, CH₄, Ar"},{"t":"Kimyasal: CO, HCN, H₂S"}]},{"t":"Tahriş & Patlama","c":[{"t":"Üst yol: NH₃, Cl₂, SO₂"},{"t":"Derin: NO₂, Fosgen, O₃"},{"t":"LEL–UEL · O₂ %19,5–23,5"}]}]},"cards":[{"f":"Akciğer alveollerine kadar inen toz fraksiyonu ve boyutu nedir?","b":"Solunabilir (respirabl) toz (<4–5 µm)."},{"f":"Kömür madencilerinde görülen pnömokonyozun adı nedir?","b":"Antrakozis."},{"f":"Kapalı alan girişinde güvenli oksijen yüzdesi aralığı kaçtır?","b":"%19,5 – %23,5."},{"f":"LEL ve UEL neyi ifade eder?","b":"LEL: Patlama Alt Sınırı · UEL: Patlama Üst Sınırı."},{"f":"Suda az çözünüp gecikmiş akciğer ödemi yapabilen gazlara örnek verin.","b":"Azot dioksit (NO₂), ozon (O₃), fosgen (COCl₂)."},{"f":"Tozlu zemini basınçlı havayla temizlemek neden sakıncalıdır?","b":"Çökmüş ince tozları yeniden solunum bölgesine kaldırarak maruziyeti katlar; vakumlu (HEPA) veya ıslak temizlik gerekir."}],"match":[{"l":"Solunabilir toz çapı","r":"< 5 µm (Alveoller)"},{"l":"Kömür tozu pnömokonyozu","r":"Antrakozis"},{"l":"Demir oksit birikimi","r":"Siderozis"},{"l":"Güvenli O₂ aralığı","r":"%19,5 – %23,5"},{"l":"Patlama alt sınırı","r":"LEL"},{"l":"Üst yol tahriş edici","r":"Amonyak (NH₃)"},{"l":"Gecikmiş ödem riski","r":"Fosgen / NO₂"},{"l":"Grafi değerlendirme","r":"ILO Pnömokonyoz Okuyucu"}],"caseStages":[{"title":"Taş Kesme Atölyesinde Toz","desc":"Kuvars içeren kompoze taş kesiminde kuru kesim yapılıyor ve yerler basınçlı havayla süpürülüyor.","opts":[{"t":"Kuru kesim ve basınçlı hava derhâl durdurulmalı; su ile ıslak kesim, lokal emiş ve HEPA vakumlu temizliğe geçilmelidir.","pts":10,"fb":"Doğru! Kristal silika akut/kronik silikozis yapar; ıslak çalışma tozu kaynağında %90+ bastırır."},{"t":"Sadece cerrahi maske dağıtılarak kuru kesime devam edilir.","pts":0,"fb":"Hatalı: Cerrahi maske ince silika tozunu tutmaz."},{"t":"Sadece çalışma saatini geceye almak yeterlidir.","pts":0,"fb":"Hatalı: Maruziyet konsantrasyonunu değiştirmez."}]},{"title":"Kapalı Silo Atmosfer Ölçümü","desc":"Giriş öncesi yapılan ölçümde O₂ = %17,8 ve metan = %18 LEL okunmuştur.","opts":[{"t":"Giriş kesinlikle yasaktır: Hem O₂ <%19,5 (boğulma riski) hem %LEL ≥ %10 (patlama riski) mevcuttur; mekanik cebri havalandırma ve yeniden ölçüm şarttır.","pts":10,"fb":"Doğru! Kapalı alanda O₂ %19,5–23,5 ve güvenli LEL sağlanmadan giriş yapılamaz."},{"t":"O₂ %17,8 nefes almaya yeterlidir, hızlıca girip çıkılabilir.","pts":0,"fb":"Ölümcül hata! %19,5 altı oksijen hızla bilinç kaybı yapar."},{"t":"Kıvılcım çıkarmaz fenerle giriş serbesttir.","pts":0,"fb":"Hatalı: Oksijen yetersizliği ve yüksek LEL giriş engelidir."}]},{"title":"Hafif Fosgen / NO₂ Maruziyeti","desc":"Kaynak/kimyasal reaksiyon sonrası NO₂ soluyan çalışan 'şu an iyiyim, öksürüğüm geçti' diyerek eve gitmek istiyor.","opts":[{"t":"Suda az çözünen bu gazlar 6–24 saat sonra gecikmiş akciğer ödemi yapabilir; mutlaka tıbbi gözlem altında tutulmalıdır.","pts":10,"fb":"Doğru! NO₂ ve fosgen maruziyetinde gecikmiş pulmoner ödem hayati risktir."},{"t":"Şikâyeti yoksa hemen gönderilebilir.","pts":0,"fb":"Hatalı: Belirtisiz latent dönem yanıltıcıdır."},{"t":"Sadece süt içirmek yeterlidir.","pts":0,"fb":"Hatalı: Süt içmenin bilimsel koruyuculuğu yoktur."}]}],"quiz":[{"q":"Akciğer alveollerine kadar ulaşarak pnömokonyoz oluşturan solunabilir (respirabl) tozların çapı genellikle ne kadardır?","o":["50–100 µm","20–50 µm","10–20 µm","5 mikrometreden küçük","1 mm'den büyük"],"a":3,"w":"5 µm altı tozlar üst solunum filtrelerini geçip alveollere ulaşır."},{"q":"Kömür tozu maruziyetine bağlı olarak gelişen pnömokonyoz aşağıdakilerden hangisidir?","o":["Silikozis","Antrakozis","Bisinoz","Siderozis","Berilyoz"],"a":1,"w":"Kömür işçisi pnömokonyozu antrakozistir."},{"q":"Kapalı bir alana giriş öncesinde güvenli oksijen konsantrasyonu aralığı hangisidir?","o":["%12–16","%16–18","%19,5–23,5","%25–30","%30–40"],"a":2,"w":"%19,5 altı boğulma, %23,5 üstü oksijen zenginleşmesi/yangın riskidir."},{"q":"Yanıcı bir gazın havada patlama oluşturabileceği en düşük hacimsel konsantrasyonuna ne ad verilir?","o":["UEL","LEL","TWA","STEL","IDLH"],"a":1,"w":"LEL (Lower Explosive Limit) patlama alt sınırıdır."},{"q":"Aşağıdaki gazlardan hangisi suda az çözündüğü için üst solunum yolunu az uyarır ancak saatler sonra gecikmiş akciğer ödemine yol açabilir?","o":["Amonyak (NH₃)","Azot (N₂)","Fosgen (COCl₂) ve Azot dioksit (NO₂)","Metan (CH₄)","Argon (Ar)"],"a":2,"w":"Suda az çözünen tahriş ediciler (NO₂, fosgen, ozon) derin alveol hasarı yapar."},{"q":"Tozla Mücadele Yönetmeliği kapsamında akciğer grafileri hangi uluslararası sınıflandırmaya göre değerlendirilir?","o":["ISO 9001","ILO Pnömokonyoz Sınıflandırması","GHS","NFPA 704","ATEX"],"a":1,"w":"Akciğer grafileri yetkili ILO okuyucularınca değerlendirilir."},{"q":"Aşağıdakilerden hangisi toz kontrolünde YANLIŞ ve tehlikeli bir uygulamadır?","o":["Islak kesim/delme","HEPA filtreli vakumlu temizlik","Lokal egzoz havalandırma","Zemindeki tozları basınçlı hava ile üfleyerek temizlemek","Kapalı proses kullanımı"],"a":3,"w":"Basınçlı hava ince tozları solunum bölgesine kaldırır."},{"q":"Hidrojen siyanür (HCN) hangi gaz sınıfında yer alır?","o":["Basit boğucu","Kimyasal boğucu","İnert gaz","Radyoaktif gaz","Sadece alerjen"],"a":1,"w":"HCN hücresel solunumu (sitokrom oksidaz) bloke eden kimyasal boğucudur."},{"q":"Hafta sonu tatilinden sonra ilk iş gününde göğüs sıkışması ('Pazartesi Ateşi') hangi meslek hastalığının tipik bulgusudur?","o":["Silikozis","Bisinoz","Siderozis","Saturnizm","Asbestoz"],"a":1,"w":"Pamuk/keten tozuna bağlı bisinozda görülür."},{"q":"Demir oksit tozlarının akciğerde birikmesiyle oluşan iyi huylu pnömokonyoz hangisidir?","o":["Siderozis","Silikozis","Asbestoz","Antrakozis","Bisinoz"],"a":0,"w":"Demir tozu birikimi siderozis olarak adlandırılır."}],"cheatsheet":[["Toz Fraksiyonları","İnhalabl (<100 µm) · Torasik (<10 µm) · Solunabilir (<5 µm → Alveol)"],["Pnömokonyozlar","Silika→Silikozis · Asbest→Asbestoz · Kömür→Antrakozis · Pamuk→Bisinoz · Demir→Siderozis"],["Kapalı Alan Sınırları","Oksijen: %19,5–%23,5 · Yanıcı Gaz: <%10 LEL (ideal %0)"],["Gaz Sınıfları","Basit boğucu (N₂, CH₄) · Kimyasal boğucu (CO, HCN, H₂S) · İrritan (NH₃ üst, NO₂/fosgen derin)"],["Toz Kontrolü","Islak çalışma · Kapalı sistem · LEV · HEPA vakum (basınçlı hava yasak)"]],"labTitle":"Kapalı Alan Gaz (O₂ / %LEL) & Toz Risk Değerlendirici","labDesc":"Oksijen yüzdesi, yanıcı gaz %LEL ve solunabilir toz düzeyine göre anlık giriş kararı"};
 
 const TOOLS = [
   {k:"lab", l:"Uygulama Lab", ic:"i-lab", c:"--t-lab", feat:1},
   {k:"case", l:"Vaka Oyunu", ic:"i-case", c:"--t-case", feat:1},
   {k:"match", l:"Eşleştirme", ic:"i-match", c:"--t-match", feat:1},
   {k:"quiz", l:"Sınav ("+DATA.quiz.length+" Soru)", ic:"i-quiz", c:"--t-quiz", feat:1},
-  {k:"audio", l:"Sesli Özet", ic:"i-audio", c:"--t-audio"},
+  {k:"video", l:"Video Özeti", ic:"i-video", c:"--t-slide", feat:1},
+  {k:"audio", l:"Sesli Anlatım", ic:"i-audio", c:"--t-audio"},
   {k:"slides", l:"Sunum ("+DATA.slides.length+")", ic:"i-slide", c:"--t-slide"},
   {k:"cards", l:"Bilgi Kartları", ic:"i-cards", c:"--t-cards"},
   {k:"map", l:"Zihin Haritası", ic:"i-map", c:"--t-map"},
@@ -312,7 +314,8 @@ const ITEMS = [
   {id:"case", k:"case", title:DATA.title + " · Vaka Simülasyonu", meta:DATA.caseStages.length + " aşamalı karar oyunu"},
   {id:"match", k:"match", title:"Kavram & Mevzuat Eşleştirme", meta:DATA.match.length + " eşleştirme alıştırması"},
   {id:"quiz", k:"quiz", title:"ISG 4003 · " + DATA.weekNum + ". Hafta Sınavı", meta:DATA.quiz.length + " soru · Çalışma / Sınav modu"},
-  {id:"audio", k:"audio", title:"Sesli Ders Özeti (Podcast)", meta:DATA.audio.length + " bölüm · Türkçe seslendirme"},
+  {id:"video", k:"video", title:"Sesli Video Özeti", meta:DATA.slides.length + " slayt · Doğal Türkçe MP3 senkronlu"},
+  {id:"audio", k:"audio", title:"Sesli Ders Anlatımı (MP3)", meta:DATA.audio.length + " bölüm · Doğal Türkçe nöral ses"},
   {id:"slides", k:"slides", title:"Haftalık Ders Sunumu", meta:DATA.slides.length + " slayt · Konuşmacı notlu"},
   {id:"cards", k:"cards", title:"Hızlı Tekrar Bilgi Kartları", meta:DATA.cards.length + " kart · Ustalık takipli"},
   {id:"map", k:"map", title:"Kavram & Mevzuat Haritası", meta:"Aranabilir etkileşimli zihin haritası"},
@@ -435,6 +438,7 @@ function renderChatIntro(){
       <div class="ov-stats">${DATA.kpis.map(k => `<div class="ov-stat"><b>${esc(k.v)}</b><span>${esc(k.l)}</span></div>`).join("")}</div>
       <div class="row" style="margin:10px 0 14px">
         <button class="btn accent sm" data-open="lab">${ic("i-lab")}Uygulama Lab</button>
+        <button class="btn sm" data-open="video">${ic("i-video")}Sesli Video Özeti</button>
         <button class="btn sm" data-open="case">${ic("i-case")}Vaka Oyunu</button>
         <button class="btn sm" data-open="quiz">${ic("i-quiz")}Sınavı Başlat (${DATA.quiz.length} Soru)</button>
         <button class="btn sm" data-open="slides">${ic("i-slide")}Sunum</button>
@@ -673,61 +677,260 @@ function openQuiz(){
   render();
 }
 
-/* Stüdyo 5: Sesli Özet (Podcast) */
+/* Stüdyo 5: Sesli Ders Anlatımı (Gerçek Doğal Türkçe MP3) */
 function openAudio(){
   markDone("audio");
-  let idx = 0, playing = false;
-  function speakCur(){
-    if(!window.speechSynthesis){ toast("Tarayıcınız sesli okumayı desteklemiyor."); return; }
-    speechSynthesis.cancel();
-    if(idx >= DATA.audio.length){ playing = false; render(); return; }
-    const u = new SpeechSynthesisUtterance(DATA.audio[idx].t);
-    u.lang = "tr-TR"; u.rate = 1.02;
-    u.onend = () => { if(playing){ idx++; if(idx < DATA.audio.length){ render(); speakCur(); } else { playing = false; render(); } } };
-    speechSynthesis.speak(u);
+  let idx = 0, rate = 1.0, audioEl = null;
+  const fmtTime = sec => {
+    if(!isFinite(sec) || sec < 0) return "00:00";
+    const m = Math.floor(sec / 60), s = Math.floor(sec % 60);
+    return String(m).padStart(2,"0") + ":" + String(s).padStart(2,"0");
+  };
+  function stopAudio(){
+    if(audioEl){ try{ audioEl.pause(); audioEl.src = ""; }catch(e){} audioEl = null; }
   }
-  onCloseViewer = () => { playing = false; if(window.speechSynthesis) speechSynthesis.cancel(); };
-  function render(){
+  onCloseViewer = () => stopAudio();
+
+  function loadAndPlay(autoPlay){
+    stopAudio();
+    const track = DATA.audio[idx];
+    if(!track) return;
+    audioEl = new Audio(track.mp3);
+    audioEl.playbackRate = rate;
+    const playBtn = $("#auToggle"), bar = $("#auRange"), curEl = $("#auCur"), durEl = $("#auDur"), statusEl = $("#auStatus");
+    const syncBtn = () => { if(playBtn) playBtn.textContent = (audioEl && !audioEl.paused) ? "⏸ Duraklat" : "▶ Dinle"; };
+    audioEl.addEventListener("loadedmetadata", () => {
+      if(durEl) durEl.textContent = fmtTime(audioEl.duration);
+      if(bar) bar.max = Math.floor(audioEl.duration || 100);
+    });
+    audioEl.addEventListener("timeupdate", () => {
+      if(curEl) curEl.textContent = fmtTime(audioEl.currentTime);
+      if(bar && isFinite(audioEl.duration) && audioEl.duration > 0){
+        bar.max = Math.floor(audioEl.duration);
+        bar.value = Math.floor(audioEl.currentTime);
+      }
+    });
+    audioEl.addEventListener("play", () => { syncBtn(); if(statusEl) statusEl.textContent = "Çalıyor · Doğal Türkçe Nöral Anlatım (MP3)"; });
+    audioEl.addEventListener("pause", () => { syncBtn(); if(statusEl) statusEl.textContent = "Duraklatıldı"; });
+    audioEl.addEventListener("ended", () => {
+      if(idx < DATA.audio.length - 1){ idx++; render(true); }
+      else { syncBtn(); if(statusEl) statusEl.textContent = "Tüm bölümler tamamlandı ✓"; }
+    });
+    audioEl.addEventListener("error", () => {
+      if(statusEl) statusEl.textContent = "Ses dosyası yüklenemedi (" + track.mp3 + ")";
+    });
+    if(autoPlay){ audioEl.play().catch(() => syncBtn()); }
+    syncBtn();
+  }
+
+  function render(autoPlay = false){
+    const curTrack = DATA.audio[idx];
     openViewer({
-      title:"Sesli Ders Özeti (Podcast)", icon:"i-audio", c:"--t-audio",
-      meta:`Bölüm ${Math.min(idx+1,DATA.audio.length)} / ${DATA.audio.length} · Türkçe Seslendirme`,
-      html:`<div style="max-width:740px;margin:0 auto;display:grid;gap:12px">
-        <div class="row" style="justify-content:center;padding:12px;background:var(--surface-2);border-radius:12px">
-          <button class="btn primary" id="auToggle">${playing ? "⏸ Duraklat" : "▶ Sesli Dinle"}</button>
-          <button class="btn sm" id="auReset">Baştan Başla</button>
+      title:"Sesli Ders Anlatımı (Nöral MP3)", icon:"i-audio", c:"--t-audio",
+      meta:`Bölüm ${idx+1} / ${DATA.audio.length} · ${esc(curTrack.s)} · Doğal Türkçe Öğretim Elemanı Sesi`,
+      html:`<div style="max-width:780px;margin:0 auto;display:grid;gap:14px">
+        <div style="padding:16px;background:var(--surface-2);border:1px solid var(--line);border-radius:14px;display:grid;gap:12px">
+          <div class="row" style="justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+            <div>
+              <span class="badge accent">${esc(curTrack.s)}</span>
+              <div id="auStatus" class="small muted" style="margin-top:4px">Dinlemek için oynat tuşuna basın · Doğal Türkçe MP3</div>
+            </div>
+            <div class="row" style="gap:6px">
+              <button class="btn sm" id="auPrev" ${idx===0?"disabled":""}>⏮ Önceki</button>
+              <button class="btn primary" id="auToggle">▶ Dinle</button>
+              <button class="btn sm" id="auNext" ${idx===DATA.audio.length-1?"disabled":""}>Sonraki ⏭</button>
+            </div>
+          </div>
+          <div class="row" style="gap:10px;align-items:center">
+            <span id="auCur" class="small" style="font-family:var(--f-mono);min-width:44px">00:00</span>
+            <input id="auRange" type="range" min="0" max="100" value="0" style="flex:1;accent-color:var(--accent)">
+            <span id="auDur" class="small" style="font-family:var(--f-mono);min-width:44px">${esc(curTrack.dur || "01:30")}</span>
+          </div>
+          <div class="row" style="justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+            <span class="small muted">Oynatma Hızı:</span>
+            <div class="row" style="gap:6px">
+              ${[0.85, 1.0, 1.15, 1.25].map(r => `<button class="btn sm ${rate===r?"primary":""}" data-rate="${r}">${r}×</button>`).join("")}
+            </div>
+          </div>
         </div>
-        <div style="display:grid;gap:8px">
-          ${DATA.audio.map((line,i) => `<div data-au="${i}" style="cursor:pointer;padding:11px 14px;border-radius:11px;border:1px solid ${i===idx?"var(--accent)":"var(--line)"};background:${i===idx?"var(--accent-soft)":"var(--surface-2)"}">
-            <b style="font-size:.82rem;color:var(--accent)">${esc(line.s)}</b>
-            <p style="margin:3px 0 0">${esc(line.t)}</p>
+        <div style="display:grid;gap:9px">
+          ${DATA.audio.map((line,i) => `<div data-au="${i}" style="cursor:pointer;padding:13px 16px;border-radius:12px;border:1px solid ${i===idx?"var(--accent)":"var(--line)"};background:${i===idx?"var(--accent-soft)":"var(--surface-2)"}">
+            <div class="row" style="justify-content:space-between;margin-bottom:4px">
+              <b style="font-size:.88rem;color:var(--accent)">${i===idx?"🔊 ":""}${esc(line.s)}</b>
+              <span class="small muted" style="font-family:var(--f-mono)">${esc(line.dur || "")}</span>
+            </div>
+            <p style="margin:0;line-height:1.6">${esc(line.t)}</p>
           </div>`).join("")}
         </div>
       </div>`
     });
+    loadAndPlay(autoPlay);
     $("#auToggle").onclick = () => {
-      if(playing){ playing = false; speechSynthesis.cancel(); render(); }
-      else { playing = true; render(); speakCur(); }
+      if(!audioEl) loadAndPlay(true);
+      else if(audioEl.paused) audioEl.play().catch(()=>{});
+      else audioEl.pause();
     };
-    $("#auReset").onclick = () => { idx = 0; playing = true; render(); speakCur(); };
-    $("#vBody").querySelectorAll("[data-au]").forEach(el => el.onclick = () => { idx = +el.dataset.au; playing = true; render(); speakCur(); });
+    $("#auPrev").onclick = () => { if(idx > 0){ idx--; render(true); } };
+    $("#auNext").onclick = () => { if(idx < DATA.audio.length - 1){ idx++; render(true); } };
+    $("#auRange").oninput = e => { if(audioEl && isFinite(audioEl.duration)) audioEl.currentTime = +e.target.value; };
+    $("#vBody").querySelectorAll("[data-rate]").forEach(b => b.onclick = () => {
+      rate = +b.dataset.rate;
+      if(audioEl) audioEl.playbackRate = rate;
+      $("#vBody").querySelectorAll("[data-rate]").forEach(x => x.classList.toggle("primary", +x.dataset.rate === rate));
+    });
+    $("#vBody").querySelectorAll("[data-au]").forEach(el => el.onclick = () => { idx = +el.dataset.au; render(true); });
   }
-  render();
+  render(false);
 }
 
-/* Stüdyo 6: Ders Sunumu */
+/* Stüdyo 5B: Sesli Video Özeti (Slayt + Gerçek MP3 Senkronlu Video Oynatıcı) */
+function openVideo(){
+  markDone("video");
+  let chIdx = 0, rate = 1.0, showSubs = true, vidAudio = null;
+  const fmt = sec => {
+    if(!isFinite(sec) || sec < 0) return "00:00";
+    return String(Math.floor(sec/60)).padStart(2,"0") + ":" + String(Math.floor(sec%60)).padStart(2,"0");
+  };
+  function stopVid(){
+    if(vidAudio){ try{ vidAudio.pause(); vidAudio.src = ""; }catch(e){} vidAudio = null; }
+  }
+  onCloseViewer = () => stopVid();
+
+  function slidesForChapter(cIdx){
+    const mp3 = DATA.audio[cIdx]?.mp3;
+    const matched = DATA.slides.filter(s => s.mp3 === mp3);
+    if(matched.length) return matched;
+    const per = Math.max(1, Math.ceil(DATA.slides.length / Math.max(1, DATA.audio.length)));
+    return DATA.slides.slice(cIdx * per, (cIdx + 1) * per).length ? DATA.slides.slice(cIdx * per, (cIdx + 1) * per) : [DATA.slides[0]];
+  }
+
+  function renderSlideVisual(sl, subText){
+    const stage = $("#vidStage");
+    if(!stage || !sl) return;
+    stage.innerHTML = `
+      <div style="display:grid;gap:10px;align-content:center;min-height:290px">
+        <span style="font:600 .78rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:#f5c22b">${esc(sl.kick || ("Bölüm " + (chIdx+1)))}</span>
+        <h2 style="font-size:clamp(1.35rem,2.4vw,1.95rem);color:#ffffff;margin:0;line-height:1.2">${esc(sl.title)}</h2>
+        ${sl.items ? `<ul style="margin:6px 0 0;padding-left:1.25rem;display:grid;gap:7px;color:#e2e8f0;font-size:.98rem;line-height:1.5">${sl.items.map(it => `<li>${esc(it)}</li>`).join("")}</ul>` : ""}
+      </div>
+      ${showSubs ? `<div style="margin-top:12px;padding:10px 14px;border-radius:10px;background:rgba(0,0,0,.58);border:1px solid rgba(255,255,255,.12);color:#f8fafc;font-size:.88rem;line-height:1.5">${esc(subText)}</div>` : ""}
+    `;
+  }
+
+  function loadChapter(autoPlay){
+    stopVid();
+    const tr = DATA.audio[chIdx];
+    const chSlides = slidesForChapter(chIdx);
+    const sentences = tr.t.split(/(?<=[.!?])\s+/).filter(Boolean);
+    let lastSubIdx = -1, lastSlIdx = -1;
+    renderSlideVisual(chSlides[0], sentences[0] || tr.t);
+
+    vidAudio = new Audio(tr.mp3);
+    vidAudio.playbackRate = rate;
+    const btn = $("#vidPlay"), bar = $("#vidBar"), cur = $("#vidCur"), dur = $("#vidDur");
+    const syncBtn = () => { if(btn) btn.textContent = (vidAudio && !vidAudio.paused) ? "⏸ Duraklat" : "▶ Videoyu Oynat"; };
+
+    vidAudio.addEventListener("loadedmetadata", () => {
+      if(dur) dur.textContent = fmt(vidAudio.duration);
+      if(bar) bar.max = Math.floor(vidAudio.duration || 100);
+    });
+    vidAudio.addEventListener("timeupdate", () => {
+      if(cur) cur.textContent = fmt(vidAudio.currentTime);
+      if(bar && isFinite(vidAudio.duration) && vidAudio.duration > 0){
+        bar.max = Math.floor(vidAudio.duration);
+        bar.value = Math.floor(vidAudio.currentTime);
+        const pct = vidAudio.currentTime / vidAudio.duration;
+        const slIdx = Math.min(chSlides.length - 1, Math.floor(pct * chSlides.length));
+        const subIdx = Math.min(sentences.length - 1, Math.floor(pct * sentences.length));
+        if(slIdx !== lastSlIdx || subIdx !== lastSubIdx){
+          lastSlIdx = slIdx; lastSubIdx = subIdx;
+          renderSlideVisual(chSlides[slIdx], sentences[subIdx] || tr.t);
+        }
+      }
+    });
+    vidAudio.addEventListener("play", syncBtn);
+    vidAudio.addEventListener("pause", syncBtn);
+    vidAudio.addEventListener("ended", () => {
+      if(chIdx < DATA.audio.length - 1){ chIdx++; render(true); }
+      else { syncBtn(); toast("Sesli Video Özeti tamamlandı ✓"); }
+    });
+    if(autoPlay) vidAudio.play().catch(() => syncBtn());
+    syncBtn();
+  }
+
+  function render(autoPlay = false){
+    const tr = DATA.audio[chIdx];
+    openViewer({
+      title:"Sesli Video Özeti", icon:"i-video", c:"--t-slide",
+      meta:`Bölüm ${chIdx+1} / ${DATA.audio.length} · ${esc(tr.s)} · Doğal Türkçe MP3`,
+      actions:`<button class="btn sm" id="vidSubBtn">${showSubs?"Altyazı: Açık":"Altyazı: Kapalı"}</button>`,
+      html:`<div style="max-width:860px;margin:0 auto;display:grid;gap:14px">
+        <div style="border-radius:16px;overflow:hidden;background:linear-gradient(135deg,#0f172a 0%,#1e293b 55%,#16243d 100%);border:1px solid #334155;box-shadow:0 12px 32px rgba(0,0,0,.28)">
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 18px;background:rgba(0,0,0,.35);border-bottom:1px solid rgba(255,255,255,.08);color:#cbd5e1;font-size:.82rem">
+            <span>🎬 ESTÜ · ${esc(MODULE_META.course)} · ${DATA.weekNum}. Hafta Video Özeti</span>
+            <span style="font-family:var(--f-mono)">Bölüm ${chIdx+1}/${DATA.audio.length}</span>
+          </div>
+          <div id="vidStage" style="padding:24px 28px;min-height:360px;display:flex;flex-direction:column;justify-content:space-between"></div>
+          <div style="padding:12px 18px;background:rgba(0,0,0,.5);border-top:1px solid rgba(255,255,255,.08);display:grid;gap:10px;color:#f8fafc">
+            <div class="row" style="gap:10px;align-items:center">
+              <span id="vidCur" class="small" style="font-family:var(--f-mono);min-width:44px">00:00</span>
+              <input id="vidBar" type="range" min="0" max="100" value="0" style="flex:1;accent-color:#f5c22b">
+              <span id="vidDur" class="small" style="font-family:var(--f-mono);min-width:44px">${esc(tr.dur||"01:25")}</span>
+            </div>
+            <div class="row" style="justify-content:space-between;flex-wrap:wrap;gap:8px">
+              <div class="row" style="gap:6px">
+                <button class="btn sm" id="vidPrev" ${chIdx===0?"disabled":""}>⏮ Önceki</button>
+                <button class="btn primary sm" id="vidPlay">▶ Videoyu Oynat</button>
+                <button class="btn sm" id="vidNext" ${chIdx===DATA.audio.length-1?"disabled":""}>Sonraki ⏭</button>
+              </div>
+              <div class="row" style="gap:5px">
+                ${[0.85,1.0,1.15,1.25].map(r=>`<button class="btn sm ${rate===r?"primary":""}" data-vrate="${r}">${r}×</button>`).join("")}
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row" style="flex-wrap:wrap;gap:6px">
+          ${DATA.audio.map((a,i)=>`<button class="btn sm ${i===chIdx?"primary":""}" data-vch="${i}">${i+1}. ${esc(a.s.replace(/^Bölüm \d+\s*·\s*/,""))}</button>`).join("")}
+        </div>
+      </div>`
+    });
+    loadChapter(autoPlay);
+    $("#vidPlay").onclick = () => {
+      if(!vidAudio) loadChapter(true);
+      else if(vidAudio.paused) vidAudio.play().catch(()=>{});
+      else vidAudio.pause();
+    };
+    $("#vidPrev").onclick = () => { if(chIdx > 0){ chIdx--; render(true); } };
+    $("#vidNext").onclick = () => { if(chIdx < DATA.audio.length - 1){ chIdx++; render(true); } };
+    $("#vidBar").oninput = e => { if(vidAudio && isFinite(vidAudio.duration)) vidAudio.currentTime = +e.target.value; };
+    $("#vidSubBtn").onclick = () => { showSubs = !showSubs; $("#vidSubBtn").textContent = showSubs ? "Altyazı: Açık" : "Altyazı: Kapalı"; loadChapter(vidAudio && !vidAudio.paused); };
+    $("#vBody").querySelectorAll("[data-vrate]").forEach(b => b.onclick = () => {
+      rate = +b.dataset.vrate; if(vidAudio) vidAudio.playbackRate = rate;
+      $("#vBody").querySelectorAll("[data-vrate]").forEach(x => x.classList.toggle("primary", +x.dataset.vrate === rate));
+    });
+    $("#vBody").querySelectorAll("[data-vch]").forEach(b => b.onclick = () => { chIdx = +b.dataset.vch; render(true); });
+  }
+  render(false);
+}
+
+/* Stüdyo 6: Ders Sunumu (12 Slayt + Bölüm Seslendirme Desteği) */
 function openSlides(){
   markDone("slides");
-  let idx = 0;
+  let idx = 0, slideAudio = null;
+  const stopSlideAudio = () => { if(slideAudio){ try{ slideAudio.pause(); slideAudio.src=""; }catch(e){} slideAudio = null; } };
+  onCloseViewer = () => stopSlideAudio();
   function render(){
+    stopSlideAudio();
     const s = DATA.slides[idx];
     openViewer({
       title:"Haftalık Ders Sunumu", icon:"i-slide", c:"--t-slide",
       meta:`Slayt ${idx+1} / ${DATA.slides.length}`, printable:true,
+      actions: s.mp3 ? `<button class="btn sm accent" id="slSpeak">🔊 Bu Bölümü Dinle</button>` : "",
       html:`<div style="max-width:820px;margin:0 auto;display:grid;gap:14px">
         <div class="slide-box ${idx===0?"cover":""}">
           <span class="kick">${esc(s.kick)}</span>
           <h2>${esc(s.title)}</h2>
-          ${s.items ? `<ul style="margin:6px 0 0;padding-left:1.3rem;display:grid;gap:7px;font-size:1.05rem">${s.items.map(it => `<li>${esc(it)}</li>`).join("")}</ul>` : ""}
+          ${s.items ? `<ul style="margin:8px 0 0;padding-left:1.3rem;display:grid;gap:8px;font-size:1.05rem;line-height:1.55">${s.items.map(it => `<li>${esc(it)}</li>`).join("")}</ul>` : ""}
         </div>
         ${s.note ? `<div class="lab-res small"><b>Konuşmacı Notu:</b> ${esc(s.note)}</div>` : ""}
         <div class="row" style="justify-content:space-between">
@@ -739,6 +942,14 @@ function openSlides(){
     });
     $("#slPrev").onclick = () => { idx--; render(); };
     $("#slNext").onclick = () => { idx++; render(); };
+    const spk = $("#slSpeak");
+    if(spk && s.mp3){
+      spk.onclick = () => {
+        if(slideAudio && !slideAudio.paused){ slideAudio.pause(); spk.textContent = "🔊 Bu Bölümü Dinle"; return; }
+        if(!slideAudio){ slideAudio = new Audio(s.mp3); slideAudio.onended = () => { spk.textContent = "🔊 Bu Bölümü Dinle"; }; }
+        slideAudio.play().then(() => { spk.textContent = "⏸ Sesi Durdur"; }).catch(() => toast("Ses oynatılamadı."));
+      };
+    }
   }
   render();
 }
@@ -997,7 +1208,7 @@ function openShareModal(){
 }
 
 /* Stüdyo Render & Olaylar */
-const OPEN = {lab:openLab, case:openCase, match:openMatch, quiz:openQuiz, audio:openAudio, slides:openSlides, cards:openCards, map:openMap, cheatsheet:openCheatSheet, stats:openStatsModal};
+const OPEN = {lab:openLab, case:openCase, match:openMatch, quiz:openQuiz, video:openVideo, audio:openAudio, slides:openSlides, cards:openCards, map:openMap, cheatsheet:openCheatSheet, stats:openStatsModal};
 function renderStudio(){
   $("#tiles").innerHTML = TOOLS.map(t => `<button class="tile ${t.feat?"feat":""}" data-open="${t.k}" style="--c:var(${t.c})">${ic(t.ic)}<span>${esc(t.l)}</span></button>`).join("");
   $("#items").innerHTML = ITEMS.map(i => {

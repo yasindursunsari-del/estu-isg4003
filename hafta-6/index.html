@@ -193,6 +193,7 @@ table.tbl td{padding:8px 11px;border-bottom:1px solid var(--line)}
   <symbol id="i-match" viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5"/><rect x="3" y="13" width="7" height="7" rx="1.5"/><rect x="14" y="13" width="7" height="7" rx="1.5"/></symbol>
   <symbol id="i-quiz" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14M12 17.5v.01"/></symbol>
   <symbol id="i-audio" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></symbol>
   <symbol id="i-slide" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
   <symbol id="i-cards" viewBox="0 0 24 24"><rect x="7" y="3" width="13" height="15" rx="2"/><path d="M4 7v12a2 2 0 0 0 2 2h10"/></symbol>
   <symbol id="i-map" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M7 12h10M7 12c5 0 5-7 10-7M7 12c5 0 5 7 10 7"/></symbol>
@@ -292,14 +293,15 @@ table.tbl td{padding:8px 11px;border-bottom:1px solid var(--line)}
 
 <script>
 const MODULE_META = {"key":"isg4003_h6","classCode":"ESTU-ISG4003-H6","localNs":"isg4003_w6.","course":"ISG 4003","week":"6. Hafta","title":"Mesleki Maruziyet Sınır Değerleri (TWA, STEL, Ceiling)","hasMatch":true,"matchTotal":8,"hasCase":true};
-const DATA = {"weekNum":6,"title":"Mesleki Maruziyet Sınır Değerleri (TWA, STEL, Ceiling)","subtitle":"TLV, PEL, REL, MAK, BOELV/IOELV, Brief-Scala, additif karışım indeksi ve biyolojik sınırlar","kpis":[{"v":"8 sa / 15 dk","l":"TWA / STEL Süreleri"},{"v":"Σ(Ci/Ti) ≤ 1","l":"Additif Karışım Kuralı"},{"v":"0,1 lif/cm³","l":"Asbest TWA Sınırı"},{"v":"RF = 0,5","l":"Brief-Scala 12 sa Vardiya"}],"overview":"Mesleki maruziyet sınır değerleri, çalışanların büyük çoğunluğunun sağlığını korumayı hedefleyen mühendislik eşikleridir. Bu haftada 8 saatlik TWA, 15 dakikalık STEL, tavan değer (Ceiling), IDLH, kurum kısaltmaları (ACGIH-TLV, OSHA-PEL, NIOSH-REL, MAK, AB BOELV), karışım additif indeksi Σ(Ci/Ti), Brief-Scala vardiya düzeltmesi, Deri notasyonu, asbest (0,1 lif/cm³) ve kurşun biyolojik sınır değerini inceliyoruz.","sources":[{"id":1,"kind":"doc","title":"TWA, STEL, Ceiling, IDLH ve Kurum Sınır Değerleri","text":["TWA: Günde 8 saat, haftada 40 saatlik çalışma için zaman ağırlıklı ortalama maruziyet sınırıdır. STEL: 15 dakikalık kısa süreli sınır değerdir (ACGIH kuralı: en çok 15 dk, günde en fazla 4 kez, aralarında en az 60 dk). Ceiling (Tavan): Çalışma süresinin hiçbir anında aşılmaması gereken tepe değerdir.","Kurumlar: ACGIH → TLV (tavsiye); OSHA → PEL (ABD yasal bağlayıcı); NIOSH → REL (önerilen) ve IDLH (hayat ve sağlık için anında tehlikeli); Almanya → MAK; AB → BOELV (bağlayıcı, üye devlet aynı veya daha düşük uygular) ve IOELV (gösterge).","OSHA Eylem Düzeyi (Action Level): Genellikle 8 saatlik PEL'in yarısıdır; aşıldığında ölçüm ve sağlık gözetimi başlar. STEL olmayan maddelerde kısa sapmalar hiçbir koşulda TLV-TWA'nın 5 katını aşmamalıdır."]},{"id":2,"kind":"doc","title":"Matematiksel Hesaplamalar: TWA, Additif İndeks ve Brief-Scala","text":["8 saatlik TWA = Σ(Ci × ti) / 8. Örnek: 2 sa 100 ppm + 4 sa 50 ppm + 2 sa 0 ppm → (200+200+0)/8 = 50 ppm.","Additif karışım indeksi: Aynı hedef organı etkileyen maddelerde I = Σ(Ci / Ti) > 1 ise sınır değer aşılmıştır. Örnek: 75/100 + 100/200 = 0,75 + 0,50 = 1,25 > 1 (aşıldı!).","Brief ve Scala vardiya düzeltme faktörü: RF = (8 / h) × ((24 - h) / 16). 12 saatlik vardiya için RF = (8/12) × (12/16) = 0,50 bulunur."]},{"id":3,"kind":"law","title":"Özel Notasyonlar, Kanserojenler ve Ulusal Mevzuat","text":["'Deri' (Skin) notasyonu maddenin deri yoluyla vücuda önemli miktarda girebileceğini gösterir; bu durumda toplam maruziyet için biyolojik izleme en uygun yöntemdir.","Kanserojen maddeler için güvenli bir eşik kabul edilmez; maruziyet mümkün olan en düşük düzeyde tutulmalıdır. Asbest Yönetmeliği sınır değeri 0,1 lif/cm³'tür.","Ülkemizde kimyasal sınır değerleri 'Kimyasal Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik' eklerinde yer alır ve kurşun/iyonik bileşikleri için biyolojik sınır değeri (70 µg/100 mL kan) tanımlanmıştır."]}],"kb":[{"q":"ACGIH, OSHA, NIOSH, Almanya ve AB sınır değer kısaltmaları nelerdir?","a":"ACGIH: TLV · OSHA: PEL (yasal bağlayıcı) · NIOSH: REL ve IDLH · Almanya: MAK · Avrupa Birliği: BOELV (bağlayıcı) ve IOELV (gösterge) [1]."},{"q":"Brief ve Scala modelinde 12 saatlik vardiya düzeltme faktörü kaçtır?","a":"RF = (8/12) × ((24-12)/16) = 0,667 × 0,75 = 0,50'dir. Yani 8 saatlik TWA sınır değeri yarıya indirilir [2]."},{"q":"STEL kuralı (ACGIH) nedir?","a":"TWA ile STEL arasındaki maruziyetler her biri 15 dakikayı aşmamalı, günde 4 defadan fazla tekrarlanmamalı ve ardışık maruziyetler arasında en az 60 dakika bulunmalıdır [1]."},{"q":"Sınır değer tablosunda 'Deri' (Skin) notasyonu ne anlama gelir?","a":"Maddenin yalnızca cilt tahrişi yaptığını değil, sağlam deriden emilerek vücuda önemli miktarda sistemik olarak girebileceğini ifade eder; biyolojik izleme gerekir [3]."}],"audio":[{"s":"Prof. Dr. Yasin Dursun SARI","t":"Altıncı haftamızda mesleki maruziyet sınır değerlerini ve mühendislik hesaplarını inceliyoruz. TWA 8 saatlik ortalama, STEL 15 dakikalık kısa süre, Ceiling ise hiçbir an aşılmaması gereken tavan değerdir."},{"s":"Kurumlar","t":"ACGIH TLV, OSHA yasal bağlayıcı PEL, NIOSH REL ve IDLH, Almanya MAK, Avrupa Birliği ise bağlayıcı BOELV değerlerini yayımlar."},{"s":"Hesap Formülleri","t":"Karışımlarda additif indeks Σ(Ci/Ti) 1'i aşarsa sınır geçilmiştir. 12 saatlik uzun vardiyalarda Brief-Scala düzeltme faktörü 0,5'tir. Asbest sınırı 0,1 lif bölü santimetreküptür."},{"s":"Önemli İlke","t":"Sınır değerler çalışanların büyük çoğunluğunu korur ancak aşırı duyarlı bireyleri garanti etmez; kanserojenlerde ise güvenli eşik yoktur, maruziyet en düşük düzeyde tutulmalıdır."}],"slides":[{"kick":"ISG 4003 · 6. Hafta","title":"Mesleki Maruziyet Sınır Değerleri (OEL)","items":["TWA: 8 saat/gün, 40 saat/hafta ortalama","STEL: 15 dk (günde max 4 kez, aralarında ≥60 dk)","Ceiling (Tavan): Hiçbir an aşılamaz · IDLH: Anında hayati tehlike","ACGIH→TLV | OSHA→PEL | NIOSH→REL | Almanya→MAK | AB→BOELV"],"note":"Sınır değerler aşırı duyarlı bireyleri koruyamayabilir."},{"kick":"Hesaplamalar","title":"TWA, Additif İndeks ve Brief-Scala","items":["TWA = Σ(Ci × ti) / 8","Additif İndeks: I = Σ(Ci / Ti) > 1 ise sınır aşılmıştır","Brief-Scala: RF = (8/h) × ((24-h)/16) → 12 saatte RF = 0,5","STEL olmayan maddede sapma tavanı: max 5 × TLV-TWA"],"note":"OSHA Eylem Düzeyi genellikle PEL'in yarısıdır (%50)."},{"kick":"Özel Kurallar","title":"Deri Notasyonu, Kanserojenler ve Ulusal Mevzuat","items":["Deri (Skin): Deriden önemli sistemik emilim → Biyolojik izleme","Kanserojenler: Güvenli eşik yoktur, ALARA (en düşük düzey)","Asbest Yönetmeliği sınırı: 0,1 lif/cm³ (8 saatlik TWA)","Kimyasal Maddeler Yönetmeliği biyolojik sınır: Kurşun ve iyonik bileşikleri"],"note":"ppm gaz/buharlarda hacimce milyonda bir kısımdır."}],"map":{"t":"Maruziyet Sınır Değerleri","c":[{"t":"Zaman Türleri","c":[{"t":"TWA (8 saat)"},{"t":"STEL (15 dk · 4× · 60 dk ara)"},{"t":"Ceiling (Hiçbir an aşılamaz)"},{"t":"IDLH (Anında tehlikeli)"}]},{"t":"Kurumlar","c":[{"t":"ACGIH → TLV"},{"t":"OSHA → PEL · Action Level (%50)"},{"t":"NIOSH → REL"},{"t":"MAK (DE) · BOELV (AB)"}]},{"t":"Formüller","c":[{"t":"TWA = Σ(Ci·ti)/8"},{"t":"Additif: Σ(Ci/Ti) ≤ 1"},{"t":"Brief-Scala (12 sa) = 0,5"}]},{"t":"Özel Durumlar","c":[{"t":"Deri Notasyonu → Biyolojik İzleme"},{"t":"Asbest: 0,1 lif/cm³"},{"t":"Kurşun: Biyolojik Sınır"}]}]},"cards":[{"f":"STEL kaç dakikalık referans süre için tanımlanır?","b":"15 dakika (günde max 4 kez, aralarında en az 60 dk)."},{"f":"OSHA'nın yasal bağlayıcılığı olan sınır değerinin adı nedir?","b":"PEL (Permissible Exposure Limit)."},{"f":"ACGIH tarafından yayımlanan sınır değerlerin adı nedir?","b":"TLV (Threshold Limit Value)."},{"f":"Brief-Scala modelinde 12 saatlik vardiya düzeltme faktörü kaçtır?","b":"0,5."},{"f":"Additif etkili karışımda sınır ne zaman aşılmış sayılır?","b":"Σ(Ci / Ti) > 1 olduğunda."},{"f":"Asbest için 8 saatlik TWA sınır değeri kaç lif/cm³'tür?","b":"0,1 lif/cm³."},{"f":"OSHA Eylem Düzeyi genellikle PEL'in ne kadarıdır?","b":"Yarısı (%50'si)."},{"f":"Kimyasal Maddeler Yönetmeliği'nde biyolojik sınırı olan madde hangisidir?","b":"Kurşun ve iyonik bileşikleri."}],"match":[{"l":"ACGIH sınır değeri","r":"TLV"},{"l":"OSHA yasal sınır değeri","r":"PEL"},{"l":"NIOSH önerilen sınır","r":"REL"},{"l":"Almanya sınır değeri","r":"MAK"},{"l":"AB bağlayıcı sınır değeri","r":"BOELV"},{"l":"12 saat Brief-Scala RF","r":"0,50"},{"l":"Asbest TWA sınırı","r":"0,1 lif/cm³"},{"l":"Hiçbir an aşılamayan değer","r":"Tavan değer (Ceiling)"}],"caseStages":[{"title":"Karışım Çözücü Değerlendirmesi","desc":"Aynı hedef organı (merkezi sinir sistemi) etkileyen iki çözücü ölçüldü: A = 75 ppm (sınır 100 ppm), B = 100 ppm (sınır 200 ppm).","opts":[{"t":"Additif indeks I = 75/100 + 100/200 = 1,25 > 1 olduğundan sınır değer aşılmıştır; kontrol önlemi şarttır.","pts":10,"fb":"Doğru! Maddeler tek tek sınırın altında kalsa bile additif indeks 1'i aştığı için maruziyet aşırıdır."},{"t":"İki madde de tek başına sınırının altında olduğu için ortam güvenlidir.","pts":0,"fb":"Hatalı: Aynı hedef organı etkileyen karışımlarda additif kural zorunludur."},{"t":"İndeks 0,75 çıkar, sınır aşılmamıştır.","pts":0,"fb":"Hatalı: 0,75 + 0,50 = 1,25'tir."}]},{"title":"12 Saatlik Vardiya Düzeltmesi","desc":"8 saatlik TWA sınırı 100 ppm olan bir kimyasalın bulunduğu tesiste 12 saatlik vardiyaya geçilmektedir.","opts":[{"t":"Brief-Scala faktörü RF = 0,5 uygulanarak 12 saatlik düzeltilmiş sınır 50 ppm olarak alınmalıdır.","pts":10,"fb":"Doğru! 12 saatlik uzun vardiyada vücudun atılım süresi kısaldığı için sınır yarıya iner."},{"t":"100 ppm sınırı 12 saatte de aynen geçerlidir.","pts":0,"fb":"Hatalı: 8 saatten uzun vardiyalarda sınır değer düşürülür."},{"t":"Sınır değer 150 ppm'e çıkarılır.","pts":0,"fb":"Hatalı: Süre uzadıkça sınır artmaz, azalır."}]},{"title":"Deri Notasyonlu Çözücü","desc":"Hava ölçümü TWA sınırının %40'ında çıkan ancak 'Deri' (Skin) notasyonlu bir kimyasalla eldivensiz temas tespit edilmiştir.","opts":[{"t":"Hava ölçümü tek başına yetmez; deriden emilim nedeniyle toplam iç dozu görmek için biyolojik izleme yapılmalı ve uygun kimyasal eldiven/mühendislik önlemi alınmalıdır.","pts":10,"fb":"Doğru! Deri notasyonlu maddelerde toplam maruziyetin en güvenilir göstergesi biyolojik izlemedir."},{"t":"Hava ölçümü sınırın %40'ında olduğu için hiçbir risk yoktur.","pts":0,"fb":"Hatalı: Deri emilimi hava ölçümüne yansımaz ama sistemik zehirlenme yapar."},{"t":"Sadece solunum maskesi takmak yeterlidir.","pts":0,"fb":"Hatalı: Maske deriden emilimi engellemez."}]}],"quiz":[{"num":144,"q":"Mesleki maruziyet sınır değerlerinden TWA (zaman ağırlıklı ortalama) aşağıdakilerden hangisini ifade eder?","o":["Günde 8 saat, haftada 40 saatlik çalışma için hesaplanan ortalama maruziyet sınırı","Hiçbir an aşılmaması gereken tepe değer","15 dakikalık maruziyet sınırı","Hayat ve sağlık için anında tehlikeli konsantrasyon","Biyolojik örneklerde ölçülen sınır değer"],"a":0},{"num":145,"q":"Mesleki maruziyet sınır değerlerinden STEL (kısa süreli maruziyet sınırı) kaç dakikalık referans süre için tanımlanır?","o":["1","5","8","10","15"],"a":4},{"num":146,"q":"Mesleki maruziyet sınır değerlerinden, çalışma süresinin hiçbir anında aşılmaması gereken konsantrasyonu ifade eden değer aşağıdakilerden hangisidir?","o":["TWA","STEL","Eylem düzeyi","Tavan değer (Ceiling)","BEI"],"a":3},{"num":147,"q":"Mesleki maruziyet sınır değerleri kapsamında, Amerikan Hükümet Endüstriyel Hijyenistler Konferansı (ACGIH) tarafından yayımlanan sınır değerlere ne ad verilir?","o":["PEL","TLV","REL","MAK","WEL"],"a":1},{"num":148,"q":"Mesleki maruziyet sınır değerleri kapsamında, ABD İş Güvenliği ve Sağlığı İdaresi (OSHA) tarafından belirlenen ve yasal bağlayıcılığı olan sınır değerlere ne ad verilir?","o":["TLV","REL","MAK","IDLH","PEL"],"a":4},{"num":149,"q":"Mesleki maruziyet sınır değerleri kapsamında, bir çalışan 8 saatlik vardiyasında 2 saat 100 ppm, 4 saat 50 ppm ve 2 saat 0 ppm toluen konsantrasyonuna maruz kalmıştır. Bu çalışanın 8 saatlik TWA maruziyeti kaç ppm'dir?","o":["25","37,5","50","62,5","75"],"a":2},{"num":150,"q":"Mesleki maruziyet sınır değerleri kapsamında ACGIH'e göre, TWA ile STEL arasındaki maruziyetler için aşağıdaki kurallardan hangisi doğrudur?","o":["Her biri 15 dakikayı aşmamalı, günde 4 defadan fazla tekrarlanmamalı ve ardışık maruziyetler arasında en az 60 dakika bulunmalıdır.","Her biri 30 dakikayı aşmamalı ve günde 8 defaya kadar tekrarlanabilir.","Süre ve tekrar sayısı bakımından herhangi bir kısıtlama yoktur.","Her biri 60 dakikayı aşmamalı ve aralarında 15 dakika bulunmalıdır.","Haftada bir defadan fazla gerçekleşmemelidir."],"a":0},{"num":151,"q":"Mesleki maruziyet sınır değerleri kapsamında, aynı hedef organı etkileyen (aditif etkili) maddelerden oluşan bir karışımda Σ(Ci/Ti) değeri hangi koşulu sağladığında sınır değerin aşıldığı kabul edilir?","o":["0'a eşit olduğunda","0,5'ten küçük olduğunda","1'den büyük olduğunda","1'e eşit veya 1'den küçük olduğunda","0,1'den küçük olduğunda"],"a":2},{"num":152,"q":"Mesleki maruziyet sınır değerleri kapsamında, aditif etkili iki çözücünün bulunduğu bir ortamda A maddesi 75 ppm (sınır değeri 100 ppm), B maddesi 100 ppm (sınır değeri 200 ppm) olarak ölçülmüştür. Karışımın maruziyet indeksi ve değerlendirme sonucu aşağıdakilerden hangisidir?","o":["1,25 – Sınır değer aşılmıştır.","0,75 – Sınır değer aşılmamıştır.","1,00 – Sınır değere eşittir.","0,50 – Sınır değer aşılmamıştır.","1,75 – Sınır değer aşılmıştır."],"a":0},{"num":153,"q":"Mesleki maruziyet sınır değerleri tablolarında bir maddenin yanında yer alan \"Deri\" (Skin) notasyonu aşağıdakilerden hangisini ifade eder?","o":["Maddenin yalnız ciltte tahriş yaptığını","Maddenin kanserojen olduğunu","Maddenin kokusunun bulunmadığını","Maddenin solunum yoluyla emilmediğini","Maddenin deri yoluyla vücuda önemli miktarda girebileceğini"],"a":4},{"num":154,"q":"Mesleki maruziyet kavramları içinde, NIOSH tarafından tanımlanan ve maruziyet hâlinde ölüm, kalıcı sağlık etkileri veya kişinin ortamı terk etmesini engelleyecek etkiler oluşturabilecek konsantrasyona ne ad verilir?","o":["TLV-TWA","IDLH","PEL","STEL","Eylem düzeyi"],"a":1},{"num":155,"q":"Mesleki maruziyet sınır değerleri kapsamında Brief ve Scala modeline göre, 12 saatlik vardiyada çalışan işçiler için 8 saatlik TWA sınır değerine uygulanacak düzeltme faktörü aşağıdakilerden hangisidir?","o":["1,5","1,0","0,75","0,5","0,25"],"a":3},{"num":156,"q":"Mesleki maruziyet sınır değerleri ile ilgili aşağıdaki ifadelerden hangisi doğrudur?","o":["Sınır değerler çalışanların büyük çoğunluğunun sağlığını korumayı amaçlar; ancak aşırı duyarlı bireyleri koruyamayabilir.","Sınır değerin altındaki her maruziyet tüm bireyler için tamamen güvenlidir.","Sınır değerler, güvenli ve tehlikeli koşullar arasında kesin bir çizgi oluşturur.","Sınır değerler, toplumdaki hava kirliliğinin değerlendirilmesinde doğrudan kullanılır.","Sınır değerler, maddelerin göreceli toksisitesinin karşılaştırılmasında güvenilir bir ölçüttür."],"a":0},{"num":157,"q":"Mesleki maruziyet sınır değerleri ile ilgili olarak, ülkemizde kimyasal maddelere ilişkin mesleki maruziyet sınır değerlerinin ek listeler hâlinde yer aldığı mevzuat aşağıdakilerden hangisidir?","o":["İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği","Kişisel Koruyucu Donanımların İşyerlerinde Kullanılması Hakkında Yönetmelik","Binaların Yangından Korunması Hakkında Yönetmelik","Kimyasal Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik","Sağlık ve Güvenlik İşaretleri Yönetmeliği"],"a":3},{"num":158,"q":"Mesleki maruziyet sınır değerleri kapsamında, Asbestle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik'e göre çalışanların havadaki asbest lifine 8 saatlik zaman ağırlıklı ortalama maruziyeti kaç lif/cm³'ü aşamaz?","o":["0,01","0,05","0,1","0,5","1"],"a":2},{"num":159,"q":"Mesleki maruziyet sınır değerleri kapsamında, gaz ve buharlar için kullanılan \"ppm\" birimi aşağıdakilerden hangisini ifade eder?","o":["Metreküp havadaki miligram miktarını","Litre havadaki gram miktarını","Santimetreküpteki lif sayısını","Metrekaredeki watt değerini","Hacimce milyonda bir kısmı"],"a":4},{"num":160,"q":"Mesleki maruziyet sınır değerleri kapsamında ACGIH'e göre, STEL değeri bulunmayan maddeler için kısa süreli sapmalar hiçbir koşulda TLV-TWA değerinin kaç katını aşmamalıdır?","o":["3","5","7","10","15"],"a":1},{"num":161,"q":"Mesleki maruziyet sınır değerleri kapsamında OSHA uygulamalarında, aşıldığında periyodik ölçüm ve sağlık gözetimi gibi önlemlerin başlatıldığı ve genellikle 8 saatlik PEL değerinin yarısı olarak belirlenen düzeye ne ad verilir?","o":["Tavan değer","STEL","IDLH","Eylem düzeyi","Sapma (excursion) limiti"],"a":3},{"num":162,"q":"Mesleki maruziyet sınır değerleri kapsamında, kanserojen maddelerle ilgili aşağıdaki ifadelerden hangisi doğrudur?","o":["Kanserojen maddeler için sınır değer belirlenmez ve maruziyet serbesttir.","Kanserojen maddelerde sınır değerin altında hiçbir risk bulunmaz.","Kanserojen maddeler için STEL değeri her zaman TWA değerinden düşüktür.","Kanserojen maddeler vücuda yalnız deri yoluyla girer.","Kanserojen maddeler için güvenli bir eşik kabul edilmez ve maruziyet mümkün olan en düşük düzeyde tutulmalıdır."],"a":4},{"num":163,"q":"Mesleki maruziyet sınır değerleri kapsamında, Kimyasal Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik'te biyolojik sınır değeri belirlenmiş olan madde aşağıdakilerden hangisidir?","o":["Benzen","Kurşun ve iyonik bileşikleri","Toluen","Asbest","Karbon monoksit"],"a":1},{"num":164,"q":"I. TWA / II. STELI / II. Tavan değer — Mesleki maruziyet sınır değerleri kapsamında, yukarıda verilenlerden hangisi veya hangileri 8 saatlik vardiya ortalamasına dayalı olarak değerlendirilir?","o":["Yalnız I","Yalnız II","I ve II","II ve III","I, II ve III"],"a":0},{"num":165,"q":"Mesleki maruziyet sınır değerleri kapsamında, TWA değeri sağlansa bile kısa süreli yüksek konsantrasyonların akut etkilerini (tahriş, narkoz vb.) önlemek amacıyla belirlenen sınır değer aşağıdakilerden hangisidir?","o":["TLV-TWA","PEL-TWA","STEL","BEI","REL-TWA"],"a":2},{"num":166,"q":"Mesleki maruziyet sınır değerleri kapsamında, Almanya'da kullanılan işyeri havasındaki maksimum konsantrasyon değerlerine ne ad verilir?","o":["TLV","PEL","WEL","REL","MAK"],"a":4},{"num":167,"q":"Mesleki maruziyet sınır değerleri kapsamında, ABD Ulusal İş Güvenliği ve Sağlığı Enstitüsü (NIOSH) tarafından önerilen sınır değerlere ne ad verilir?","o":["PEL","TLV","REL","MAK","BOELV"],"a":2},{"num":168,"q":"Mesleki maruziyet sınır değerleri kapsamında, Avrupa Birliği'nde üye devletlerin ulusal mevzuatlarında aynı veya daha düşük değerle uygulamakla yükümlü olduğu sınır değerlere ne ad verilir?","o":["IOELV (Gösterge niteliğindeki mesleki maruziyet sınır değeri)","BOELV (Bağlayıcı mesleki maruziyet sınır değeri)","TLV","REL","IDLH"],"a":1},{"num":169,"q":"Mesleki maruziyet sınır değerleri kapsamında, TWA sınır değeri 10 mg/m³ olan bir toza 8 saatlik vardiyada 4 saat 16 mg/m³ ve 4 saat 6 mg/m³ düzeyinde maruz kalan çalışanın durumu aşağıdakilerden hangisidir?","o":["TWA 11 mg/m³ olup sınır değer aşılmıştır.","TWA 11 mg/m³ olup sınır değer aşılmamıştır.","TWA 10 mg/m³ olup sınır değer aşılmıştır.","TWA 9 mg/m³ olup sınır değer aşılmamıştır.","TWA 22 mg/m³ olup sınır değer aşılmıştır."],"a":0},{"num":170,"q":"Mesleki maruziyet sınır değerleri kapsamında, tavan değeri (Ceiling) bulunan maddelerin değerlendirilmesinde en uygun ölçüm yaklaşımı aşağıdakilerden hangisidir?","o":["Haftalık ortalamanın belirlenmesi","8 saatlik ortalamanın belirlenmesi","Aylık ortalamanın belirlenmesi","Anlık veya mümkün olan en kısa süreli ölçümlerle tepe konsantrasyonların belirlenmesi","Yıllık ortalamanın belirlenmesi"],"a":3},{"num":171,"q":"Mesleki maruziyet sınır değerleri kapsamında, ortamdaki konsantrasyonu sınır değerin altında olan bir maddenin deri yoluyla da emilmesi durumunda toplam maruziyetin değerlendirilmesi için en uygun yöntem aşağıdakilerden hangisidir?","o":["Biyolojik izleme","Ortam gürültü ölçümü","Aydınlatma ölçümü","Titreşim ölçümü","Hava hızı ölçümü"],"a":0},{"num":172,"q":"Mesleki maruziyet sınır değerleri kapsamında, 25 °C ve 1 atm koşullarında sınır değeri 50 ppm ve molekül ağırlığı 48,9 g/mol olan bir gazın sınır değerinin mg/m³ karşılığı yaklaşık kaçtır?","o":["25","50","100","150","200"],"a":2}],"cheatsheet":[["Temel Süreler","TWA: 8 sa · STEL: 15 dk (4×/gün, ≥60 dk ara) · Ceiling: Hiçbir an aşılamaz"],["Kurumlar","ACGIH: TLV · OSHA: PEL (Eylem: %50) · NIOSH: REL & IDLH · DE: MAK · AB: BOELV/IOELV"],["TWA Formülü","TWA = (C₁t₁ + C₂t₂ + ...) / 8"],["Additif İndeks","I = C₁/T₁ + C₂/T₂ + ... ≤ 1,0 (>1 ise sınır aşılmış)"],["Brief-Scala","RF = (8/h) × ((24-h)/16) · 10 sa: 0,70 · 12 sa: 0,50"],["Özel Sınırlar","Asbest: 0,1 lif/cm³ · Kurşun BLV: 70 µg/100 mL · Kanserojen: Güvenli eşik yok"]],"labTitle":"TWA, Additif Karışım & Brief-Scala Hesaplayıcı","labDesc":"8 saatlik TWA, iki maddeli additif indeks ve uzun vardiya düzeltme faktörü simülatörü"};
+const DATA = {"weekNum":6,"title":"Mesleki Maruziyet Sınır Değerleri (TWA, STEL, Ceiling)","subtitle":"TLV, PEL, REL, MAK, BOELV/IOELV, Brief-Scala, additif karışım indeksi ve biyolojik sınırlar","kpis":[{"v":"8 sa / 15 dk","l":"TWA / STEL Süreleri"},{"v":"Σ(Ci/Ti) ≤ 1","l":"Additif Karışım Kuralı"},{"v":"0,1 lif/cm³","l":"Asbest TWA Sınırı"},{"v":"RF = 0,5","l":"Brief-Scala 12 sa Vardiya"}],"overview":"Mesleki maruziyet sınır değerleri, çalışanların büyük çoğunluğunun sağlığını korumayı hedefleyen mühendislik eşikleridir. Bu haftada 8 saatlik TWA, 15 dakikalık STEL, tavan değer (Ceiling), IDLH, kurum kısaltmaları (ACGIH-TLV, OSHA-PEL, NIOSH-REL, MAK, AB BOELV), karışım additif indeksi Σ(Ci/Ti), Brief-Scala vardiya düzeltmesi, Deri notasyonu, asbest (0,1 lif/cm³) ve kurşun biyolojik sınır değerini inceliyoruz.","sources":[{"id":1,"kind":"doc","title":"TWA, STEL, Ceiling, IDLH ve Kurum Sınır Değerleri","text":["TWA: Günde 8 saat, haftada 40 saatlik çalışma için zaman ağırlıklı ortalama maruziyet sınırıdır. STEL: 15 dakikalık kısa süreli sınır değerdir (ACGIH kuralı: en çok 15 dk, günde en fazla 4 kez, aralarında en az 60 dk). Ceiling (Tavan): Çalışma süresinin hiçbir anında aşılmaması gereken tepe değerdir.","Kurumlar: ACGIH → TLV (tavsiye); OSHA → PEL (ABD yasal bağlayıcı); NIOSH → REL (önerilen) ve IDLH (hayat ve sağlık için anında tehlikeli); Almanya → MAK; AB → BOELV (bağlayıcı, üye devlet aynı veya daha düşük uygular) ve IOELV (gösterge).","OSHA Eylem Düzeyi (Action Level): Genellikle 8 saatlik PEL'in yarısıdır; aşıldığında ölçüm ve sağlık gözetimi başlar. STEL olmayan maddelerde kısa sapmalar hiçbir koşulda TLV-TWA'nın 5 katını aşmamalıdır."]},{"id":2,"kind":"doc","title":"Matematiksel Hesaplamalar: TWA, Additif İndeks ve Brief-Scala","text":["8 saatlik TWA = Σ(Ci × ti) / 8. Örnek: 2 sa 100 ppm + 4 sa 50 ppm + 2 sa 0 ppm → (200+200+0)/8 = 50 ppm.","Additif karışım indeksi: Aynı hedef organı etkileyen maddelerde I = Σ(Ci / Ti) > 1 ise sınır değer aşılmıştır. Örnek: 75/100 + 100/200 = 0,75 + 0,50 = 1,25 > 1 (aşıldı!).","Brief ve Scala vardiya düzeltme faktörü: RF = (8 / h) × ((24 - h) / 16). 12 saatlik vardiya için RF = (8/12) × (12/16) = 0,50 bulunur."]},{"id":3,"kind":"law","title":"Özel Notasyonlar, Kanserojenler ve Ulusal Mevzuat","text":["'Deri' (Skin) notasyonu maddenin deri yoluyla vücuda önemli miktarda girebileceğini gösterir; bu durumda toplam maruziyet için biyolojik izleme en uygun yöntemdir.","Kanserojen maddeler için güvenli bir eşik kabul edilmez; maruziyet mümkün olan en düşük düzeyde tutulmalıdır. Asbest Yönetmeliği sınır değeri 0,1 lif/cm³'tür.","Ülkemizde kimyasal sınır değerleri 'Kimyasal Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik' eklerinde yer alır ve kurşun/iyonik bileşikleri için biyolojik sınır değeri (70 µg/100 mL kan) tanımlanmıştır."]}],"kb":[{"q":"ACGIH, OSHA, NIOSH, Almanya ve AB sınır değer kısaltmaları nelerdir?","a":"ACGIH: TLV · OSHA: PEL (yasal bağlayıcı) · NIOSH: REL ve IDLH · Almanya: MAK · Avrupa Birliği: BOELV (bağlayıcı) ve IOELV (gösterge) [1]."},{"q":"Brief ve Scala modelinde 12 saatlik vardiya düzeltme faktörü kaçtır?","a":"RF = (8/12) × ((24-12)/16) = 0,667 × 0,75 = 0,50'dir. Yani 8 saatlik TWA sınır değeri yarıya indirilir [2]."},{"q":"STEL kuralı (ACGIH) nedir?","a":"TWA ile STEL arasındaki maruziyetler her biri 15 dakikayı aşmamalı, günde 4 defadan fazla tekrarlanmamalı ve ardışık maruziyetler arasında en az 60 dakika bulunmalıdır [1]."},{"q":"Sınır değer tablosunda 'Deri' (Skin) notasyonu ne anlama gelir?","a":"Maddenin yalnızca cilt tahrişi yaptığını değil, sağlam deriden emilerek vücuda önemli miktarda sistemik olarak girebileceğini ifade eder; biyolojik izleme gerekir [3]."}],"audio":[{"s":"Bölüm 1 · TWA, STEL ve Tavan (Ceiling) Değerleri","dur":"01:30","mp3":"ses/S00.mp3","t":"Merhaba arkadaşlar, altıncı haftamıza hoş geldiniz. Bu hafta iş hijyeninin en kritik sayısal karar araçlarını, yani mesleki maruziyet sınır değerlerini inceliyoruz. Üç temel sınır değer tanımı vardır. Birincisi TWA yani zaman ağırlıklı ortalama: günde sekiz saatlik ve haftada kırk saatlik çalışma süresi için ortalama maruziyet sınırıdır. İkincisi STEL yani kısa süreli maruziyet sınır değeri: başka bir süre belirtilmedikçe on beş dakikalık süre için aşılmaması gereken üst sınırdır ve günde en fazla dört kez, aralarında en az altmış dakika olmak koşuluyla maruz kalınabilir. Üçüncüsü ise Tavan yani Ceiling değeridir: çalışma süresinin hiçbir anında kesinlikle aşılmaması gereken mutlak üst sınırdır."},{"s":"Bölüm 2 · Uluslararası ve Ulusal Sınır Değer Kısaltmaları","dur":"01:20","mp3":"ses/S01.mp3","t":"Teknik kaynaklarda ve güvenlik bilgi formlarında farklı kurumların sınır değer kısaltmalarıyla karşılaşırız. TLV, Amerikan Endüstriyel Hijyenistler Konferansı'nın tavsiye niteliğindeki eşik sınır değeridir. PEL, ABD İş Güvenliği ve Sağlığı İdaresi OSHA'nın yasal zorunlu sınırıdır. REL, NIOSH'un önerilen maruziyet sınırı; MAK ise Almanya'nın maksimum işyeri konsantrasyonudur. Avrupa Birliği ve Türkiye mevzuatında ise IOELV gösterge niteliğindeki, BOELV ise benzen ve asbest gibi kanserojenlerde uyulması zorunlu bağlayıcı sınır değerdir."},{"s":"Bölüm 3 · Karışım Etkisi ve Additif Maruziyet İndeksi","dur":"01:25","mp3":"ses/S02.mp3","t":"Gerçek sanayi ortamlarında çalışanlar genellikle tek bir kimyasala değil, aynı anda birden fazla çözücüye maruz kalır. Aynı hedef organ üzerinde benzer toksik etki gösteren kimyasallar bir aradaysa tek tek sınırın altında kalmaları yeterli değildir; toplam additif etki hesaplanır. Her maddenin ölçülen konsantrasyonu kendi sınır değerine bölünür ve bu oranlar toplanır. Elde edilen toplam additif indeks birden büyük çıkarsa, her bir madde tek başına sınırın altında olsa bile toplam maruziyet sınırı aşılmış kabul edilir."},{"s":"Bölüm 4 · Uzun Vardiyalarda Brief ve Scala Düzeltme Faktörü","dur":"01:20","mp3":"ses/S03.mp3","t":"Standart TWA sınır değerleri günde sekiz saat çalışıp on altı saat dinlenen bir çalışan için belirlenmiştir. Peki bir işletmede on iki saatlik vardiya yapılıyorsa ne olur? Hem maruziyet süresi uzar hem de vücudun kimyasalı atacağı dinlenme süresi kısalır. Brief ve Scala modeli bu durumu düzeltmek için bir azaltma faktörü uygular: sekiz bölü vardiya saati çarpı yirmi dört eksi vardiya saati bölü on altı. On iki saatlik bir vardiyada bu faktör sıfır virgül beş çıkar; yani izin verilen sınır değer yarıya düşürülür."},{"s":"Bölüm 5 · Deri Notasyonu ve Biyolojik Sınır Değer (BLV)","dur":"01:15","mp3":"ses/S04.mp3","t":"Bazı kimyasalların sınır değer tablolarında yanında 'Deri' notasyonu bulunur. Bu işaret, maddenin solunumun yanı sıra sağlam deriden de önemli ölçüde emilerek sistemik zehirlenme yapabileceğini uyarır; örneğin anilin, fenol ve bazı solventler. Bu maddelerde yalnızca ortam havası ölçümü yetmez, biyolojik izleme ve biyolojik sınır değer yani BLV takibi ile kimyasal eldiven kullanımı zorunludur."},{"s":"Bölüm 6 · Asbest ve Benzen Bağlayıcı Sınır Değerleri","dur":"01:20","mp3":"ses/S05.mp3","t":"Son olarak sınavlarda mutlaka bilinmesi gereken iki bağlayıcı sınır değeri hatırlayalım. Asbestle çalışmalarda sekiz saatlik zaman ağırlıklı ortalama sınır değer santimetreküpte sıfır virgül bir liftir. Kanserojen bir aromatik çözücü olan benzende ise sekiz saatlik sınır değer bir ppm yani metreküpte üç virgül yirmi beş miligramdır. Bu bağlayıcı değerlerin aşılması kesinlikle yasaktır."}],"slides":[{"kick":"ISG 4003 · 6. Hafta","title":"Mesleki Maruziyet Sınır Değerleri (OEL)","items":["TWA: 8 saat/gün, 40 saat/hafta ortalama","STEL: 15 dk (günde max 4 kez, aralarında ≥60 dk)","Ceiling (Tavan): Hiçbir an aşılamaz · IDLH: Anında hayati tehlike","ACGIH→TLV | OSHA→PEL | NIOSH→REL | Almanya→MAK | AB→BOELV"],"note":"Sınır değerler aşırı duyarlı bireyleri koruyamayabilir.","mp3":"ses/S00.mp3"},{"kick":"Hesaplamalar","title":"TWA, Additif İndeks ve Brief-Scala","items":["TWA = Σ(Ci × ti) / 8","Additif İndeks: I = Σ(Ci / Ti) > 1 ise sınır aşılmıştır","Brief-Scala: RF = (8/h) × ((24-h)/16) → 12 saatte RF = 0,5","STEL olmayan maddede sapma tavanı: max 5 × TLV-TWA"],"note":"OSHA Eylem Düzeyi genellikle PEL'in yarısıdır (%50).","mp3":"ses/S02.mp3"},{"kick":"Özel Kurallar","title":"Deri Notasyonu, Kanserojenler ve Ulusal Mevzuat","items":["Deri (Skin): Deriden önemli sistemik emilim → Biyolojik izleme","Kanserojenler: Güvenli eşik yoktur, ALARA (en düşük düzey)","Asbest Yönetmeliği sınırı: 0,1 lif/cm³ (8 saatlik TWA)","Kimyasal Maddeler Yönetmeliği biyolojik sınır: Kurşun ve iyonik bileşikleri"],"note":"ppm gaz/buharlarda hacimce milyonda bir kısımdır.","mp3":"ses/S04.mp3"}],"map":{"t":"Maruziyet Sınır Değerleri","c":[{"t":"Zaman Türleri","c":[{"t":"TWA (8 saat)"},{"t":"STEL (15 dk · 4× · 60 dk ara)"},{"t":"Ceiling (Hiçbir an aşılamaz)"},{"t":"IDLH (Anında tehlikeli)"}]},{"t":"Kurumlar","c":[{"t":"ACGIH → TLV"},{"t":"OSHA → PEL · Action Level (%50)"},{"t":"NIOSH → REL"},{"t":"MAK (DE) · BOELV (AB)"}]},{"t":"Formüller","c":[{"t":"TWA = Σ(Ci·ti)/8"},{"t":"Additif: Σ(Ci/Ti) ≤ 1"},{"t":"Brief-Scala (12 sa) = 0,5"}]},{"t":"Özel Durumlar","c":[{"t":"Deri Notasyonu → Biyolojik İzleme"},{"t":"Asbest: 0,1 lif/cm³"},{"t":"Kurşun: Biyolojik Sınır"}]}]},"cards":[{"f":"STEL kaç dakikalık referans süre için tanımlanır?","b":"15 dakika (günde max 4 kez, aralarında en az 60 dk)."},{"f":"OSHA'nın yasal bağlayıcılığı olan sınır değerinin adı nedir?","b":"PEL (Permissible Exposure Limit)."},{"f":"ACGIH tarafından yayımlanan sınır değerlerin adı nedir?","b":"TLV (Threshold Limit Value)."},{"f":"Brief-Scala modelinde 12 saatlik vardiya düzeltme faktörü kaçtır?","b":"0,5."},{"f":"Additif etkili karışımda sınır ne zaman aşılmış sayılır?","b":"Σ(Ci / Ti) > 1 olduğunda."},{"f":"Asbest için 8 saatlik TWA sınır değeri kaç lif/cm³'tür?","b":"0,1 lif/cm³."},{"f":"OSHA Eylem Düzeyi genellikle PEL'in ne kadarıdır?","b":"Yarısı (%50'si)."},{"f":"Kimyasal Maddeler Yönetmeliği'nde biyolojik sınırı olan madde hangisidir?","b":"Kurşun ve iyonik bileşikleri."}],"match":[{"l":"ACGIH sınır değeri","r":"TLV"},{"l":"OSHA yasal sınır değeri","r":"PEL"},{"l":"NIOSH önerilen sınır","r":"REL"},{"l":"Almanya sınır değeri","r":"MAK"},{"l":"AB bağlayıcı sınır değeri","r":"BOELV"},{"l":"12 saat Brief-Scala RF","r":"0,50"},{"l":"Asbest TWA sınırı","r":"0,1 lif/cm³"},{"l":"Hiçbir an aşılamayan değer","r":"Tavan değer (Ceiling)"}],"caseStages":[{"title":"Karışım Çözücü Değerlendirmesi","desc":"Aynı hedef organı (merkezi sinir sistemi) etkileyen iki çözücü ölçüldü: A = 75 ppm (sınır 100 ppm), B = 100 ppm (sınır 200 ppm).","opts":[{"t":"Additif indeks I = 75/100 + 100/200 = 1,25 > 1 olduğundan sınır değer aşılmıştır; kontrol önlemi şarttır.","pts":10,"fb":"Doğru! Maddeler tek tek sınırın altında kalsa bile additif indeks 1'i aştığı için maruziyet aşırıdır."},{"t":"İki madde de tek başına sınırının altında olduğu için ortam güvenlidir.","pts":0,"fb":"Hatalı: Aynı hedef organı etkileyen karışımlarda additif kural zorunludur."},{"t":"İndeks 0,75 çıkar, sınır aşılmamıştır.","pts":0,"fb":"Hatalı: 0,75 + 0,50 = 1,25'tir."}]},{"title":"12 Saatlik Vardiya Düzeltmesi","desc":"8 saatlik TWA sınırı 100 ppm olan bir kimyasalın bulunduğu tesiste 12 saatlik vardiyaya geçilmektedir.","opts":[{"t":"Brief-Scala faktörü RF = 0,5 uygulanarak 12 saatlik düzeltilmiş sınır 50 ppm olarak alınmalıdır.","pts":10,"fb":"Doğru! 12 saatlik uzun vardiyada vücudun atılım süresi kısaldığı için sınır yarıya iner."},{"t":"100 ppm sınırı 12 saatte de aynen geçerlidir.","pts":0,"fb":"Hatalı: 8 saatten uzun vardiyalarda sınır değer düşürülür."},{"t":"Sınır değer 150 ppm'e çıkarılır.","pts":0,"fb":"Hatalı: Süre uzadıkça sınır artmaz, azalır."}]},{"title":"Deri Notasyonlu Çözücü","desc":"Hava ölçümü TWA sınırının %40'ında çıkan ancak 'Deri' (Skin) notasyonlu bir kimyasalla eldivensiz temas tespit edilmiştir.","opts":[{"t":"Hava ölçümü tek başına yetmez; deriden emilim nedeniyle toplam iç dozu görmek için biyolojik izleme yapılmalı ve uygun kimyasal eldiven/mühendislik önlemi alınmalıdır.","pts":10,"fb":"Doğru! Deri notasyonlu maddelerde toplam maruziyetin en güvenilir göstergesi biyolojik izlemedir."},{"t":"Hava ölçümü sınırın %40'ında olduğu için hiçbir risk yoktur.","pts":0,"fb":"Hatalı: Deri emilimi hava ölçümüne yansımaz ama sistemik zehirlenme yapar."},{"t":"Sadece solunum maskesi takmak yeterlidir.","pts":0,"fb":"Hatalı: Maske deriden emilimi engellemez."}]}],"quiz":[{"num":144,"q":"Mesleki maruziyet sınır değerlerinden TWA (zaman ağırlıklı ortalama) aşağıdakilerden hangisini ifade eder?","o":["Günde 8 saat, haftada 40 saatlik çalışma için hesaplanan ortalama maruziyet sınırı","Hiçbir an aşılmaması gereken tepe değer","15 dakikalık maruziyet sınırı","Hayat ve sağlık için anında tehlikeli konsantrasyon","Biyolojik örneklerde ölçülen sınır değer"],"a":0},{"num":145,"q":"Mesleki maruziyet sınır değerlerinden STEL (kısa süreli maruziyet sınırı) kaç dakikalık referans süre için tanımlanır?","o":["1","5","8","10","15"],"a":4},{"num":146,"q":"Mesleki maruziyet sınır değerlerinden, çalışma süresinin hiçbir anında aşılmaması gereken konsantrasyonu ifade eden değer aşağıdakilerden hangisidir?","o":["TWA","STEL","Eylem düzeyi","Tavan değer (Ceiling)","BEI"],"a":3},{"num":147,"q":"Mesleki maruziyet sınır değerleri kapsamında, Amerikan Hükümet Endüstriyel Hijyenistler Konferansı (ACGIH) tarafından yayımlanan sınır değerlere ne ad verilir?","o":["PEL","TLV","REL","MAK","WEL"],"a":1},{"num":148,"q":"Mesleki maruziyet sınır değerleri kapsamında, ABD İş Güvenliği ve Sağlığı İdaresi (OSHA) tarafından belirlenen ve yasal bağlayıcılığı olan sınır değerlere ne ad verilir?","o":["TLV","REL","MAK","IDLH","PEL"],"a":4},{"num":149,"q":"Mesleki maruziyet sınır değerleri kapsamında, bir çalışan 8 saatlik vardiyasında 2 saat 100 ppm, 4 saat 50 ppm ve 2 saat 0 ppm toluen konsantrasyonuna maruz kalmıştır. Bu çalışanın 8 saatlik TWA maruziyeti kaç ppm'dir?","o":["25","37,5","50","62,5","75"],"a":2},{"num":150,"q":"Mesleki maruziyet sınır değerleri kapsamında ACGIH'e göre, TWA ile STEL arasındaki maruziyetler için aşağıdaki kurallardan hangisi doğrudur?","o":["Her biri 15 dakikayı aşmamalı, günde 4 defadan fazla tekrarlanmamalı ve ardışık maruziyetler arasında en az 60 dakika bulunmalıdır.","Her biri 30 dakikayı aşmamalı ve günde 8 defaya kadar tekrarlanabilir.","Süre ve tekrar sayısı bakımından herhangi bir kısıtlama yoktur.","Her biri 60 dakikayı aşmamalı ve aralarında 15 dakika bulunmalıdır.","Haftada bir defadan fazla gerçekleşmemelidir."],"a":0},{"num":151,"q":"Mesleki maruziyet sınır değerleri kapsamında, aynı hedef organı etkileyen (aditif etkili) maddelerden oluşan bir karışımda Σ(Ci/Ti) değeri hangi koşulu sağladığında sınır değerin aşıldığı kabul edilir?","o":["0'a eşit olduğunda","0,5'ten küçük olduğunda","1'den büyük olduğunda","1'e eşit veya 1'den küçük olduğunda","0,1'den küçük olduğunda"],"a":2},{"num":152,"q":"Mesleki maruziyet sınır değerleri kapsamında, aditif etkili iki çözücünün bulunduğu bir ortamda A maddesi 75 ppm (sınır değeri 100 ppm), B maddesi 100 ppm (sınır değeri 200 ppm) olarak ölçülmüştür. Karışımın maruziyet indeksi ve değerlendirme sonucu aşağıdakilerden hangisidir?","o":["1,25 – Sınır değer aşılmıştır.","0,75 – Sınır değer aşılmamıştır.","1,00 – Sınır değere eşittir.","0,50 – Sınır değer aşılmamıştır.","1,75 – Sınır değer aşılmıştır."],"a":0},{"num":153,"q":"Mesleki maruziyet sınır değerleri tablolarında bir maddenin yanında yer alan \"Deri\" (Skin) notasyonu aşağıdakilerden hangisini ifade eder?","o":["Maddenin yalnız ciltte tahriş yaptığını","Maddenin kanserojen olduğunu","Maddenin kokusunun bulunmadığını","Maddenin solunum yoluyla emilmediğini","Maddenin deri yoluyla vücuda önemli miktarda girebileceğini"],"a":4},{"num":154,"q":"Mesleki maruziyet kavramları içinde, NIOSH tarafından tanımlanan ve maruziyet hâlinde ölüm, kalıcı sağlık etkileri veya kişinin ortamı terk etmesini engelleyecek etkiler oluşturabilecek konsantrasyona ne ad verilir?","o":["TLV-TWA","IDLH","PEL","STEL","Eylem düzeyi"],"a":1},{"num":155,"q":"Mesleki maruziyet sınır değerleri kapsamında Brief ve Scala modeline göre, 12 saatlik vardiyada çalışan işçiler için 8 saatlik TWA sınır değerine uygulanacak düzeltme faktörü aşağıdakilerden hangisidir?","o":["1,5","1,0","0,75","0,5","0,25"],"a":3},{"num":156,"q":"Mesleki maruziyet sınır değerleri ile ilgili aşağıdaki ifadelerden hangisi doğrudur?","o":["Sınır değerler çalışanların büyük çoğunluğunun sağlığını korumayı amaçlar; ancak aşırı duyarlı bireyleri koruyamayabilir.","Sınır değerin altındaki her maruziyet tüm bireyler için tamamen güvenlidir.","Sınır değerler, güvenli ve tehlikeli koşullar arasında kesin bir çizgi oluşturur.","Sınır değerler, toplumdaki hava kirliliğinin değerlendirilmesinde doğrudan kullanılır.","Sınır değerler, maddelerin göreceli toksisitesinin karşılaştırılmasında güvenilir bir ölçüttür."],"a":0},{"num":157,"q":"Mesleki maruziyet sınır değerleri ile ilgili olarak, ülkemizde kimyasal maddelere ilişkin mesleki maruziyet sınır değerlerinin ek listeler hâlinde yer aldığı mevzuat aşağıdakilerden hangisidir?","o":["İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği","Kişisel Koruyucu Donanımların İşyerlerinde Kullanılması Hakkında Yönetmelik","Binaların Yangından Korunması Hakkında Yönetmelik","Kimyasal Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik","Sağlık ve Güvenlik İşaretleri Yönetmeliği"],"a":3},{"num":158,"q":"Mesleki maruziyet sınır değerleri kapsamında, Asbestle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik'e göre çalışanların havadaki asbest lifine 8 saatlik zaman ağırlıklı ortalama maruziyeti kaç lif/cm³'ü aşamaz?","o":["0,01","0,05","0,1","0,5","1"],"a":2},{"num":159,"q":"Mesleki maruziyet sınır değerleri kapsamında, gaz ve buharlar için kullanılan \"ppm\" birimi aşağıdakilerden hangisini ifade eder?","o":["Metreküp havadaki miligram miktarını","Litre havadaki gram miktarını","Santimetreküpteki lif sayısını","Metrekaredeki watt değerini","Hacimce milyonda bir kısmı"],"a":4},{"num":160,"q":"Mesleki maruziyet sınır değerleri kapsamında ACGIH'e göre, STEL değeri bulunmayan maddeler için kısa süreli sapmalar hiçbir koşulda TLV-TWA değerinin kaç katını aşmamalıdır?","o":["3","5","7","10","15"],"a":1},{"num":161,"q":"Mesleki maruziyet sınır değerleri kapsamında OSHA uygulamalarında, aşıldığında periyodik ölçüm ve sağlık gözetimi gibi önlemlerin başlatıldığı ve genellikle 8 saatlik PEL değerinin yarısı olarak belirlenen düzeye ne ad verilir?","o":["Tavan değer","STEL","IDLH","Eylem düzeyi","Sapma (excursion) limiti"],"a":3},{"num":162,"q":"Mesleki maruziyet sınır değerleri kapsamında, kanserojen maddelerle ilgili aşağıdaki ifadelerden hangisi doğrudur?","o":["Kanserojen maddeler için sınır değer belirlenmez ve maruziyet serbesttir.","Kanserojen maddelerde sınır değerin altında hiçbir risk bulunmaz.","Kanserojen maddeler için STEL değeri her zaman TWA değerinden düşüktür.","Kanserojen maddeler vücuda yalnız deri yoluyla girer.","Kanserojen maddeler için güvenli bir eşik kabul edilmez ve maruziyet mümkün olan en düşük düzeyde tutulmalıdır."],"a":4},{"num":163,"q":"Mesleki maruziyet sınır değerleri kapsamında, Kimyasal Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik'te biyolojik sınır değeri belirlenmiş olan madde aşağıdakilerden hangisidir?","o":["Benzen","Kurşun ve iyonik bileşikleri","Toluen","Asbest","Karbon monoksit"],"a":1},{"num":164,"q":"I. TWA / II. STELI / II. Tavan değer — Mesleki maruziyet sınır değerleri kapsamında, yukarıda verilenlerden hangisi veya hangileri 8 saatlik vardiya ortalamasına dayalı olarak değerlendirilir?","o":["Yalnız I","Yalnız II","I ve II","II ve III","I, II ve III"],"a":0},{"num":165,"q":"Mesleki maruziyet sınır değerleri kapsamında, TWA değeri sağlansa bile kısa süreli yüksek konsantrasyonların akut etkilerini (tahriş, narkoz vb.) önlemek amacıyla belirlenen sınır değer aşağıdakilerden hangisidir?","o":["TLV-TWA","PEL-TWA","STEL","BEI","REL-TWA"],"a":2},{"num":166,"q":"Mesleki maruziyet sınır değerleri kapsamında, Almanya'da kullanılan işyeri havasındaki maksimum konsantrasyon değerlerine ne ad verilir?","o":["TLV","PEL","WEL","REL","MAK"],"a":4},{"num":167,"q":"Mesleki maruziyet sınır değerleri kapsamında, ABD Ulusal İş Güvenliği ve Sağlığı Enstitüsü (NIOSH) tarafından önerilen sınır değerlere ne ad verilir?","o":["PEL","TLV","REL","MAK","BOELV"],"a":2},{"num":168,"q":"Mesleki maruziyet sınır değerleri kapsamında, Avrupa Birliği'nde üye devletlerin ulusal mevzuatlarında aynı veya daha düşük değerle uygulamakla yükümlü olduğu sınır değerlere ne ad verilir?","o":["IOELV (Gösterge niteliğindeki mesleki maruziyet sınır değeri)","BOELV (Bağlayıcı mesleki maruziyet sınır değeri)","TLV","REL","IDLH"],"a":1},{"num":169,"q":"Mesleki maruziyet sınır değerleri kapsamında, TWA sınır değeri 10 mg/m³ olan bir toza 8 saatlik vardiyada 4 saat 16 mg/m³ ve 4 saat 6 mg/m³ düzeyinde maruz kalan çalışanın durumu aşağıdakilerden hangisidir?","o":["TWA 11 mg/m³ olup sınır değer aşılmıştır.","TWA 11 mg/m³ olup sınır değer aşılmamıştır.","TWA 10 mg/m³ olup sınır değer aşılmıştır.","TWA 9 mg/m³ olup sınır değer aşılmamıştır.","TWA 22 mg/m³ olup sınır değer aşılmıştır."],"a":0},{"num":170,"q":"Mesleki maruziyet sınır değerleri kapsamında, tavan değeri (Ceiling) bulunan maddelerin değerlendirilmesinde en uygun ölçüm yaklaşımı aşağıdakilerden hangisidir?","o":["Haftalık ortalamanın belirlenmesi","8 saatlik ortalamanın belirlenmesi","Aylık ortalamanın belirlenmesi","Anlık veya mümkün olan en kısa süreli ölçümlerle tepe konsantrasyonların belirlenmesi","Yıllık ortalamanın belirlenmesi"],"a":3},{"num":171,"q":"Mesleki maruziyet sınır değerleri kapsamında, ortamdaki konsantrasyonu sınır değerin altında olan bir maddenin deri yoluyla da emilmesi durumunda toplam maruziyetin değerlendirilmesi için en uygun yöntem aşağıdakilerden hangisidir?","o":["Biyolojik izleme","Ortam gürültü ölçümü","Aydınlatma ölçümü","Titreşim ölçümü","Hava hızı ölçümü"],"a":0},{"num":172,"q":"Mesleki maruziyet sınır değerleri kapsamında, 25 °C ve 1 atm koşullarında sınır değeri 50 ppm ve molekül ağırlığı 48,9 g/mol olan bir gazın sınır değerinin mg/m³ karşılığı yaklaşık kaçtır?","o":["25","50","100","150","200"],"a":2}],"cheatsheet":[["Temel Süreler","TWA: 8 sa · STEL: 15 dk (4×/gün, ≥60 dk ara) · Ceiling: Hiçbir an aşılamaz"],["Kurumlar","ACGIH: TLV · OSHA: PEL (Eylem: %50) · NIOSH: REL & IDLH · DE: MAK · AB: BOELV/IOELV"],["TWA Formülü","TWA = (C₁t₁ + C₂t₂ + ...) / 8"],["Additif İndeks","I = C₁/T₁ + C₂/T₂ + ... ≤ 1,0 (>1 ise sınır aşılmış)"],["Brief-Scala","RF = (8/h) × ((24-h)/16) · 10 sa: 0,70 · 12 sa: 0,50"],["Özel Sınırlar","Asbest: 0,1 lif/cm³ · Kurşun BLV: 70 µg/100 mL · Kanserojen: Güvenli eşik yok"]],"labTitle":"TWA, Additif Karışım & Brief-Scala Hesaplayıcı","labDesc":"8 saatlik TWA, iki maddeli additif indeks ve uzun vardiya düzeltme faktörü simülatörü"};
 
 const TOOLS = [
   {k:"lab", l:"Uygulama Lab", ic:"i-lab", c:"--t-lab", feat:1},
   {k:"case", l:"Vaka Oyunu", ic:"i-case", c:"--t-case", feat:1},
   {k:"match", l:"Eşleştirme", ic:"i-match", c:"--t-match", feat:1},
   {k:"quiz", l:"Sınav ("+DATA.quiz.length+" Soru)", ic:"i-quiz", c:"--t-quiz", feat:1},
-  {k:"audio", l:"Sesli Özet", ic:"i-audio", c:"--t-audio"},
+  {k:"video", l:"Video Özeti", ic:"i-video", c:"--t-slide", feat:1},
+  {k:"audio", l:"Sesli Anlatım", ic:"i-audio", c:"--t-audio"},
   {k:"slides", l:"Sunum ("+DATA.slides.length+")", ic:"i-slide", c:"--t-slide"},
   {k:"cards", l:"Bilgi Kartları", ic:"i-cards", c:"--t-cards"},
   {k:"map", l:"Zihin Haritası", ic:"i-map", c:"--t-map"},
@@ -312,7 +314,8 @@ const ITEMS = [
   {id:"case", k:"case", title:DATA.title + " · Vaka Simülasyonu", meta:DATA.caseStages.length + " aşamalı karar oyunu"},
   {id:"match", k:"match", title:"Kavram & Mevzuat Eşleştirme", meta:DATA.match.length + " eşleştirme alıştırması"},
   {id:"quiz", k:"quiz", title:"ISG 4003 · " + DATA.weekNum + ". Hafta Sınavı", meta:DATA.quiz.length + " soru · Çalışma / Sınav modu"},
-  {id:"audio", k:"audio", title:"Sesli Ders Özeti (Podcast)", meta:DATA.audio.length + " bölüm · Türkçe seslendirme"},
+  {id:"video", k:"video", title:"Sesli Video Özeti", meta:DATA.slides.length + " slayt · Doğal Türkçe MP3 senkronlu"},
+  {id:"audio", k:"audio", title:"Sesli Ders Anlatımı (MP3)", meta:DATA.audio.length + " bölüm · Doğal Türkçe nöral ses"},
   {id:"slides", k:"slides", title:"Haftalık Ders Sunumu", meta:DATA.slides.length + " slayt · Konuşmacı notlu"},
   {id:"cards", k:"cards", title:"Hızlı Tekrar Bilgi Kartları", meta:DATA.cards.length + " kart · Ustalık takipli"},
   {id:"map", k:"map", title:"Kavram & Mevzuat Haritası", meta:"Aranabilir etkileşimli zihin haritası"},
@@ -435,6 +438,7 @@ function renderChatIntro(){
       <div class="ov-stats">${DATA.kpis.map(k => `<div class="ov-stat"><b>${esc(k.v)}</b><span>${esc(k.l)}</span></div>`).join("")}</div>
       <div class="row" style="margin:10px 0 14px">
         <button class="btn accent sm" data-open="lab">${ic("i-lab")}Uygulama Lab</button>
+        <button class="btn sm" data-open="video">${ic("i-video")}Sesli Video Özeti</button>
         <button class="btn sm" data-open="case">${ic("i-case")}Vaka Oyunu</button>
         <button class="btn sm" data-open="quiz">${ic("i-quiz")}Sınavı Başlat (${DATA.quiz.length} Soru)</button>
         <button class="btn sm" data-open="slides">${ic("i-slide")}Sunum</button>
@@ -669,61 +673,260 @@ function openQuiz(){
   render();
 }
 
-/* Stüdyo 5: Sesli Özet (Podcast) */
+/* Stüdyo 5: Sesli Ders Anlatımı (Gerçek Doğal Türkçe MP3) */
 function openAudio(){
   markDone("audio");
-  let idx = 0, playing = false;
-  function speakCur(){
-    if(!window.speechSynthesis){ toast("Tarayıcınız sesli okumayı desteklemiyor."); return; }
-    speechSynthesis.cancel();
-    if(idx >= DATA.audio.length){ playing = false; render(); return; }
-    const u = new SpeechSynthesisUtterance(DATA.audio[idx].t);
-    u.lang = "tr-TR"; u.rate = 1.02;
-    u.onend = () => { if(playing){ idx++; if(idx < DATA.audio.length){ render(); speakCur(); } else { playing = false; render(); } } };
-    speechSynthesis.speak(u);
+  let idx = 0, rate = 1.0, audioEl = null;
+  const fmtTime = sec => {
+    if(!isFinite(sec) || sec < 0) return "00:00";
+    const m = Math.floor(sec / 60), s = Math.floor(sec % 60);
+    return String(m).padStart(2,"0") + ":" + String(s).padStart(2,"0");
+  };
+  function stopAudio(){
+    if(audioEl){ try{ audioEl.pause(); audioEl.src = ""; }catch(e){} audioEl = null; }
   }
-  onCloseViewer = () => { playing = false; if(window.speechSynthesis) speechSynthesis.cancel(); };
-  function render(){
+  onCloseViewer = () => stopAudio();
+
+  function loadAndPlay(autoPlay){
+    stopAudio();
+    const track = DATA.audio[idx];
+    if(!track) return;
+    audioEl = new Audio(track.mp3);
+    audioEl.playbackRate = rate;
+    const playBtn = $("#auToggle"), bar = $("#auRange"), curEl = $("#auCur"), durEl = $("#auDur"), statusEl = $("#auStatus");
+    const syncBtn = () => { if(playBtn) playBtn.textContent = (audioEl && !audioEl.paused) ? "⏸ Duraklat" : "▶ Dinle"; };
+    audioEl.addEventListener("loadedmetadata", () => {
+      if(durEl) durEl.textContent = fmtTime(audioEl.duration);
+      if(bar) bar.max = Math.floor(audioEl.duration || 100);
+    });
+    audioEl.addEventListener("timeupdate", () => {
+      if(curEl) curEl.textContent = fmtTime(audioEl.currentTime);
+      if(bar && isFinite(audioEl.duration) && audioEl.duration > 0){
+        bar.max = Math.floor(audioEl.duration);
+        bar.value = Math.floor(audioEl.currentTime);
+      }
+    });
+    audioEl.addEventListener("play", () => { syncBtn(); if(statusEl) statusEl.textContent = "Çalıyor · Doğal Türkçe Nöral Anlatım (MP3)"; });
+    audioEl.addEventListener("pause", () => { syncBtn(); if(statusEl) statusEl.textContent = "Duraklatıldı"; });
+    audioEl.addEventListener("ended", () => {
+      if(idx < DATA.audio.length - 1){ idx++; render(true); }
+      else { syncBtn(); if(statusEl) statusEl.textContent = "Tüm bölümler tamamlandı ✓"; }
+    });
+    audioEl.addEventListener("error", () => {
+      if(statusEl) statusEl.textContent = "Ses dosyası yüklenemedi (" + track.mp3 + ")";
+    });
+    if(autoPlay){ audioEl.play().catch(() => syncBtn()); }
+    syncBtn();
+  }
+
+  function render(autoPlay = false){
+    const curTrack = DATA.audio[idx];
     openViewer({
-      title:"Sesli Ders Özeti (Podcast)", icon:"i-audio", c:"--t-audio",
-      meta:`Bölüm ${Math.min(idx+1,DATA.audio.length)} / ${DATA.audio.length} · Türkçe Seslendirme`,
-      html:`<div style="max-width:740px;margin:0 auto;display:grid;gap:12px">
-        <div class="row" style="justify-content:center;padding:12px;background:var(--surface-2);border-radius:12px">
-          <button class="btn primary" id="auToggle">${playing ? "⏸ Duraklat" : "▶ Sesli Dinle"}</button>
-          <button class="btn sm" id="auReset">Baştan Başla</button>
+      title:"Sesli Ders Anlatımı (Nöral MP3)", icon:"i-audio", c:"--t-audio",
+      meta:`Bölüm ${idx+1} / ${DATA.audio.length} · ${esc(curTrack.s)} · Doğal Türkçe Öğretim Elemanı Sesi`,
+      html:`<div style="max-width:780px;margin:0 auto;display:grid;gap:14px">
+        <div style="padding:16px;background:var(--surface-2);border:1px solid var(--line);border-radius:14px;display:grid;gap:12px">
+          <div class="row" style="justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+            <div>
+              <span class="badge accent">${esc(curTrack.s)}</span>
+              <div id="auStatus" class="small muted" style="margin-top:4px">Dinlemek için oynat tuşuna basın · Doğal Türkçe MP3</div>
+            </div>
+            <div class="row" style="gap:6px">
+              <button class="btn sm" id="auPrev" ${idx===0?"disabled":""}>⏮ Önceki</button>
+              <button class="btn primary" id="auToggle">▶ Dinle</button>
+              <button class="btn sm" id="auNext" ${idx===DATA.audio.length-1?"disabled":""}>Sonraki ⏭</button>
+            </div>
+          </div>
+          <div class="row" style="gap:10px;align-items:center">
+            <span id="auCur" class="small" style="font-family:var(--f-mono);min-width:44px">00:00</span>
+            <input id="auRange" type="range" min="0" max="100" value="0" style="flex:1;accent-color:var(--accent)">
+            <span id="auDur" class="small" style="font-family:var(--f-mono);min-width:44px">${esc(curTrack.dur || "01:30")}</span>
+          </div>
+          <div class="row" style="justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+            <span class="small muted">Oynatma Hızı:</span>
+            <div class="row" style="gap:6px">
+              ${[0.85, 1.0, 1.15, 1.25].map(r => `<button class="btn sm ${rate===r?"primary":""}" data-rate="${r}">${r}×</button>`).join("")}
+            </div>
+          </div>
         </div>
-        <div style="display:grid;gap:8px">
-          ${DATA.audio.map((line,i) => `<div data-au="${i}" style="cursor:pointer;padding:11px 14px;border-radius:11px;border:1px solid ${i===idx?"var(--accent)":"var(--line)"};background:${i===idx?"var(--accent-soft)":"var(--surface-2)"}">
-            <b style="font-size:.82rem;color:var(--accent)">${esc(line.s)}</b>
-            <p style="margin:3px 0 0">${esc(line.t)}</p>
+        <div style="display:grid;gap:9px">
+          ${DATA.audio.map((line,i) => `<div data-au="${i}" style="cursor:pointer;padding:13px 16px;border-radius:12px;border:1px solid ${i===idx?"var(--accent)":"var(--line)"};background:${i===idx?"var(--accent-soft)":"var(--surface-2)"}">
+            <div class="row" style="justify-content:space-between;margin-bottom:4px">
+              <b style="font-size:.88rem;color:var(--accent)">${i===idx?"🔊 ":""}${esc(line.s)}</b>
+              <span class="small muted" style="font-family:var(--f-mono)">${esc(line.dur || "")}</span>
+            </div>
+            <p style="margin:0;line-height:1.6">${esc(line.t)}</p>
           </div>`).join("")}
         </div>
       </div>`
     });
+    loadAndPlay(autoPlay);
     $("#auToggle").onclick = () => {
-      if(playing){ playing = false; speechSynthesis.cancel(); render(); }
-      else { playing = true; render(); speakCur(); }
+      if(!audioEl) loadAndPlay(true);
+      else if(audioEl.paused) audioEl.play().catch(()=>{});
+      else audioEl.pause();
     };
-    $("#auReset").onclick = () => { idx = 0; playing = true; render(); speakCur(); };
-    $("#vBody").querySelectorAll("[data-au]").forEach(el => el.onclick = () => { idx = +el.dataset.au; playing = true; render(); speakCur(); });
+    $("#auPrev").onclick = () => { if(idx > 0){ idx--; render(true); } };
+    $("#auNext").onclick = () => { if(idx < DATA.audio.length - 1){ idx++; render(true); } };
+    $("#auRange").oninput = e => { if(audioEl && isFinite(audioEl.duration)) audioEl.currentTime = +e.target.value; };
+    $("#vBody").querySelectorAll("[data-rate]").forEach(b => b.onclick = () => {
+      rate = +b.dataset.rate;
+      if(audioEl) audioEl.playbackRate = rate;
+      $("#vBody").querySelectorAll("[data-rate]").forEach(x => x.classList.toggle("primary", +x.dataset.rate === rate));
+    });
+    $("#vBody").querySelectorAll("[data-au]").forEach(el => el.onclick = () => { idx = +el.dataset.au; render(true); });
   }
-  render();
+  render(false);
 }
 
-/* Stüdyo 6: Ders Sunumu */
+/* Stüdyo 5B: Sesli Video Özeti (Slayt + Gerçek MP3 Senkronlu Video Oynatıcı) */
+function openVideo(){
+  markDone("video");
+  let chIdx = 0, rate = 1.0, showSubs = true, vidAudio = null;
+  const fmt = sec => {
+    if(!isFinite(sec) || sec < 0) return "00:00";
+    return String(Math.floor(sec/60)).padStart(2,"0") + ":" + String(Math.floor(sec%60)).padStart(2,"0");
+  };
+  function stopVid(){
+    if(vidAudio){ try{ vidAudio.pause(); vidAudio.src = ""; }catch(e){} vidAudio = null; }
+  }
+  onCloseViewer = () => stopVid();
+
+  function slidesForChapter(cIdx){
+    const mp3 = DATA.audio[cIdx]?.mp3;
+    const matched = DATA.slides.filter(s => s.mp3 === mp3);
+    if(matched.length) return matched;
+    const per = Math.max(1, Math.ceil(DATA.slides.length / Math.max(1, DATA.audio.length)));
+    return DATA.slides.slice(cIdx * per, (cIdx + 1) * per).length ? DATA.slides.slice(cIdx * per, (cIdx + 1) * per) : [DATA.slides[0]];
+  }
+
+  function renderSlideVisual(sl, subText){
+    const stage = $("#vidStage");
+    if(!stage || !sl) return;
+    stage.innerHTML = `
+      <div style="display:grid;gap:10px;align-content:center;min-height:290px">
+        <span style="font:600 .78rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:#f5c22b">${esc(sl.kick || ("Bölüm " + (chIdx+1)))}</span>
+        <h2 style="font-size:clamp(1.35rem,2.4vw,1.95rem);color:#ffffff;margin:0;line-height:1.2">${esc(sl.title)}</h2>
+        ${sl.items ? `<ul style="margin:6px 0 0;padding-left:1.25rem;display:grid;gap:7px;color:#e2e8f0;font-size:.98rem;line-height:1.5">${sl.items.map(it => `<li>${esc(it)}</li>`).join("")}</ul>` : ""}
+      </div>
+      ${showSubs ? `<div style="margin-top:12px;padding:10px 14px;border-radius:10px;background:rgba(0,0,0,.58);border:1px solid rgba(255,255,255,.12);color:#f8fafc;font-size:.88rem;line-height:1.5">${esc(subText)}</div>` : ""}
+    `;
+  }
+
+  function loadChapter(autoPlay){
+    stopVid();
+    const tr = DATA.audio[chIdx];
+    const chSlides = slidesForChapter(chIdx);
+    const sentences = tr.t.split(/(?<=[.!?])\s+/).filter(Boolean);
+    let lastSubIdx = -1, lastSlIdx = -1;
+    renderSlideVisual(chSlides[0], sentences[0] || tr.t);
+
+    vidAudio = new Audio(tr.mp3);
+    vidAudio.playbackRate = rate;
+    const btn = $("#vidPlay"), bar = $("#vidBar"), cur = $("#vidCur"), dur = $("#vidDur");
+    const syncBtn = () => { if(btn) btn.textContent = (vidAudio && !vidAudio.paused) ? "⏸ Duraklat" : "▶ Videoyu Oynat"; };
+
+    vidAudio.addEventListener("loadedmetadata", () => {
+      if(dur) dur.textContent = fmt(vidAudio.duration);
+      if(bar) bar.max = Math.floor(vidAudio.duration || 100);
+    });
+    vidAudio.addEventListener("timeupdate", () => {
+      if(cur) cur.textContent = fmt(vidAudio.currentTime);
+      if(bar && isFinite(vidAudio.duration) && vidAudio.duration > 0){
+        bar.max = Math.floor(vidAudio.duration);
+        bar.value = Math.floor(vidAudio.currentTime);
+        const pct = vidAudio.currentTime / vidAudio.duration;
+        const slIdx = Math.min(chSlides.length - 1, Math.floor(pct * chSlides.length));
+        const subIdx = Math.min(sentences.length - 1, Math.floor(pct * sentences.length));
+        if(slIdx !== lastSlIdx || subIdx !== lastSubIdx){
+          lastSlIdx = slIdx; lastSubIdx = subIdx;
+          renderSlideVisual(chSlides[slIdx], sentences[subIdx] || tr.t);
+        }
+      }
+    });
+    vidAudio.addEventListener("play", syncBtn);
+    vidAudio.addEventListener("pause", syncBtn);
+    vidAudio.addEventListener("ended", () => {
+      if(chIdx < DATA.audio.length - 1){ chIdx++; render(true); }
+      else { syncBtn(); toast("Sesli Video Özeti tamamlandı ✓"); }
+    });
+    if(autoPlay) vidAudio.play().catch(() => syncBtn());
+    syncBtn();
+  }
+
+  function render(autoPlay = false){
+    const tr = DATA.audio[chIdx];
+    openViewer({
+      title:"Sesli Video Özeti", icon:"i-video", c:"--t-slide",
+      meta:`Bölüm ${chIdx+1} / ${DATA.audio.length} · ${esc(tr.s)} · Doğal Türkçe MP3`,
+      actions:`<button class="btn sm" id="vidSubBtn">${showSubs?"Altyazı: Açık":"Altyazı: Kapalı"}</button>`,
+      html:`<div style="max-width:860px;margin:0 auto;display:grid;gap:14px">
+        <div style="border-radius:16px;overflow:hidden;background:linear-gradient(135deg,#0f172a 0%,#1e293b 55%,#16243d 100%);border:1px solid #334155;box-shadow:0 12px 32px rgba(0,0,0,.28)">
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 18px;background:rgba(0,0,0,.35);border-bottom:1px solid rgba(255,255,255,.08);color:#cbd5e1;font-size:.82rem">
+            <span>🎬 ESTÜ · ${esc(MODULE_META.course)} · ${DATA.weekNum}. Hafta Video Özeti</span>
+            <span style="font-family:var(--f-mono)">Bölüm ${chIdx+1}/${DATA.audio.length}</span>
+          </div>
+          <div id="vidStage" style="padding:24px 28px;min-height:360px;display:flex;flex-direction:column;justify-content:space-between"></div>
+          <div style="padding:12px 18px;background:rgba(0,0,0,.5);border-top:1px solid rgba(255,255,255,.08);display:grid;gap:10px;color:#f8fafc">
+            <div class="row" style="gap:10px;align-items:center">
+              <span id="vidCur" class="small" style="font-family:var(--f-mono);min-width:44px">00:00</span>
+              <input id="vidBar" type="range" min="0" max="100" value="0" style="flex:1;accent-color:#f5c22b">
+              <span id="vidDur" class="small" style="font-family:var(--f-mono);min-width:44px">${esc(tr.dur||"01:25")}</span>
+            </div>
+            <div class="row" style="justify-content:space-between;flex-wrap:wrap;gap:8px">
+              <div class="row" style="gap:6px">
+                <button class="btn sm" id="vidPrev" ${chIdx===0?"disabled":""}>⏮ Önceki</button>
+                <button class="btn primary sm" id="vidPlay">▶ Videoyu Oynat</button>
+                <button class="btn sm" id="vidNext" ${chIdx===DATA.audio.length-1?"disabled":""}>Sonraki ⏭</button>
+              </div>
+              <div class="row" style="gap:5px">
+                ${[0.85,1.0,1.15,1.25].map(r=>`<button class="btn sm ${rate===r?"primary":""}" data-vrate="${r}">${r}×</button>`).join("")}
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row" style="flex-wrap:wrap;gap:6px">
+          ${DATA.audio.map((a,i)=>`<button class="btn sm ${i===chIdx?"primary":""}" data-vch="${i}">${i+1}. ${esc(a.s.replace(/^Bölüm \d+\s*·\s*/,""))}</button>`).join("")}
+        </div>
+      </div>`
+    });
+    loadChapter(autoPlay);
+    $("#vidPlay").onclick = () => {
+      if(!vidAudio) loadChapter(true);
+      else if(vidAudio.paused) vidAudio.play().catch(()=>{});
+      else vidAudio.pause();
+    };
+    $("#vidPrev").onclick = () => { if(chIdx > 0){ chIdx--; render(true); } };
+    $("#vidNext").onclick = () => { if(chIdx < DATA.audio.length - 1){ chIdx++; render(true); } };
+    $("#vidBar").oninput = e => { if(vidAudio && isFinite(vidAudio.duration)) vidAudio.currentTime = +e.target.value; };
+    $("#vidSubBtn").onclick = () => { showSubs = !showSubs; $("#vidSubBtn").textContent = showSubs ? "Altyazı: Açık" : "Altyazı: Kapalı"; loadChapter(vidAudio && !vidAudio.paused); };
+    $("#vBody").querySelectorAll("[data-vrate]").forEach(b => b.onclick = () => {
+      rate = +b.dataset.vrate; if(vidAudio) vidAudio.playbackRate = rate;
+      $("#vBody").querySelectorAll("[data-vrate]").forEach(x => x.classList.toggle("primary", +x.dataset.vrate === rate));
+    });
+    $("#vBody").querySelectorAll("[data-vch]").forEach(b => b.onclick = () => { chIdx = +b.dataset.vch; render(true); });
+  }
+  render(false);
+}
+
+/* Stüdyo 6: Ders Sunumu (12 Slayt + Bölüm Seslendirme Desteği) */
 function openSlides(){
   markDone("slides");
-  let idx = 0;
+  let idx = 0, slideAudio = null;
+  const stopSlideAudio = () => { if(slideAudio){ try{ slideAudio.pause(); slideAudio.src=""; }catch(e){} slideAudio = null; } };
+  onCloseViewer = () => stopSlideAudio();
   function render(){
+    stopSlideAudio();
     const s = DATA.slides[idx];
     openViewer({
       title:"Haftalık Ders Sunumu", icon:"i-slide", c:"--t-slide",
       meta:`Slayt ${idx+1} / ${DATA.slides.length}`, printable:true,
+      actions: s.mp3 ? `<button class="btn sm accent" id="slSpeak">🔊 Bu Bölümü Dinle</button>` : "",
       html:`<div style="max-width:820px;margin:0 auto;display:grid;gap:14px">
         <div class="slide-box ${idx===0?"cover":""}">
           <span class="kick">${esc(s.kick)}</span>
           <h2>${esc(s.title)}</h2>
-          ${s.items ? `<ul style="margin:6px 0 0;padding-left:1.3rem;display:grid;gap:7px;font-size:1.05rem">${s.items.map(it => `<li>${esc(it)}</li>`).join("")}</ul>` : ""}
+          ${s.items ? `<ul style="margin:8px 0 0;padding-left:1.3rem;display:grid;gap:8px;font-size:1.05rem;line-height:1.55">${s.items.map(it => `<li>${esc(it)}</li>`).join("")}</ul>` : ""}
         </div>
         ${s.note ? `<div class="lab-res small"><b>Konuşmacı Notu:</b> ${esc(s.note)}</div>` : ""}
         <div class="row" style="justify-content:space-between">
@@ -735,6 +938,14 @@ function openSlides(){
     });
     $("#slPrev").onclick = () => { idx--; render(); };
     $("#slNext").onclick = () => { idx++; render(); };
+    const spk = $("#slSpeak");
+    if(spk && s.mp3){
+      spk.onclick = () => {
+        if(slideAudio && !slideAudio.paused){ slideAudio.pause(); spk.textContent = "🔊 Bu Bölümü Dinle"; return; }
+        if(!slideAudio){ slideAudio = new Audio(s.mp3); slideAudio.onended = () => { spk.textContent = "🔊 Bu Bölümü Dinle"; }; }
+        slideAudio.play().then(() => { spk.textContent = "⏸ Sesi Durdur"; }).catch(() => toast("Ses oynatılamadı."));
+      };
+    }
   }
   render();
 }
@@ -993,7 +1204,7 @@ function openShareModal(){
 }
 
 /* Stüdyo Render & Olaylar */
-const OPEN = {lab:openLab, case:openCase, match:openMatch, quiz:openQuiz, audio:openAudio, slides:openSlides, cards:openCards, map:openMap, cheatsheet:openCheatSheet, stats:openStatsModal};
+const OPEN = {lab:openLab, case:openCase, match:openMatch, quiz:openQuiz, video:openVideo, audio:openAudio, slides:openSlides, cards:openCards, map:openMap, cheatsheet:openCheatSheet, stats:openStatsModal};
 function renderStudio(){
   $("#tiles").innerHTML = TOOLS.map(t => `<button class="tile ${t.feat?"feat":""}" data-open="${t.k}" style="--c:var(${t.c})">${ic(t.ic)}<span>${esc(t.l)}</span></button>`).join("");
   $("#items").innerHTML = ITEMS.map(i => {

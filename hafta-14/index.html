@@ -193,6 +193,7 @@ table.tbl td{padding:8px 11px;border-bottom:1px solid var(--line)}
   <symbol id="i-match" viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5"/><rect x="3" y="13" width="7" height="7" rx="1.5"/><rect x="14" y="13" width="7" height="7" rx="1.5"/></symbol>
   <symbol id="i-quiz" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14M12 17.5v.01"/></symbol>
   <symbol id="i-audio" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></symbol>
   <symbol id="i-slide" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
   <symbol id="i-cards" viewBox="0 0 24 24"><rect x="7" y="3" width="13" height="15" rx="2"/><path d="M4 7v12a2 2 0 0 0 2 2h10"/></symbol>
   <symbol id="i-map" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M7 12h10M7 12c5 0 5-7 10-7M7 12c5 0 5 7 10 7"/></symbol>
@@ -292,14 +293,15 @@ table.tbl td{padding:8px 11px;border-bottom:1px solid var(--line)}
 
 <script>
 const MODULE_META = {"key":"isg4003_h14","classCode":"ESTU-ISG4003-H14","localNs":"isg4003_w14.","course":"ISG 4003","week":"14. Hafta","title":"Genel Değerlendirme ve Tekrar","hasMatch":true,"matchTotal":8,"hasCase":true};
-const DATA = {"weekNum":14,"title":"Genel Değerlendirme ve Tekrar","subtitle":"ISG 4003 tüm 13 haftanın bütüncül mühendislik sentezi, kritik sınır değerler ve karma final denemesi","kpis":[{"v":"14 Hafta","l":"Tam Müfredat Özeti"},{"v":"20 Soru","l":"Karma Final Denemesi"},{"v":"4857 + 6331","l":"Mevzuat Bütünlüğü"},{"v":"80/85/87 · TWA","l":"Altın Sınır Değerler"}],"overview":"Dönemin son haftasında 4857 İş Kanunu'ndan 6331 İSG Kanunu'na, iş hijyeni ve laboratuvar ölçümlerinden mesleki maruziyet sınırlarına, gürültü–titreşim–termal–aydınlatmadan kimyasal/toz/gaz, biyolojik riskler, sağlık gözetimi ve epidemiyolojiye kadar tüm 13 haftayı tek bir bütüncül çerçevede tekrar ediyoruz.","sources":[{"id":1,"kind":"law","title":"1–3. Hafta Sentezi: 4857 İş Kanunu ve 6331 İSG Kanunu","text":["4857: 2003 yürürlük · İhbar 2/4/6/8 hafta · İş güvencesi 30 işçi/6 ay · Haftalık 45 sa (maden 37,5 sa), günlük max 11 sa · Fazla çalışma %50/270 sa/1,5 sa serbest zaman · Gece max 7,5 sa, posta arası ≥11 sa · Yıllık izin 14/20/26 gün (≤18 & ≥50 yaş: ≥20 gün).","6331: 2012 yürürlük · Maliyet çalışana yansıtılamaz · Toplu korunma önceliği · Kaçınma hakkı (ücret saklı) · SGK kaza & MH bildirimi 3 iş günü · Eğitim 8/12/16 sa (3/2/1 yıl) · Muayene 5/3/1 yıl (gebe/genç 6 ay) · Risk 6/4/2 yıl · Kurul ≥50 çalışan."]},{"id":2,"kind":"doc","title":"4–13. Hafta Sentezi: Hijyen, Fiziksel, Kimyasal, Biyolojik & Epidemiyoloji","text":["İş Hijyeni: Öngörme–Tanıma–Değerlendirme–Kontrol · Kontrol Hiyerarşisi (Eliminasyon > İkame > LEV > İdari > KKD) · Analiz: Toz (Siklon+Gravimetri), Çözücü (Aktif kömür+GC), Metal (AAS), Silika (XRD), Asbest (PCM), ISO/IEC 17025, TS EN 689.","Sınır Değerler: TWA (8 sa), STEL (15 dk), Ceiling · Additif Σ(Ci/Ti) ≤ 1 · Brief-Scala 12 sa = 0,5 · Asbest 0,1 lif/cm³ · Kurşun BLV 70 µg/100 mL.","Fiziksel: Gürültü 80/85/87 dB(A) (KKD sadece 87'de düşülür; 3 dB kuralı; 4000 Hz) · Titreşim El-Kol 2,5/5, Tüm Vücut 0,5/1,15 m/s² · WBGT (0,7·Tnw+0,3·Tg) · Ofis 500 lux.","Toz/Gaz, Biyolojik, Sağlık & Epidemiyoloji: Solunabilir <5 µm · Kapalı alan O₂ %19,5–23,5, <%10 LEL · Biyolojik Grup 1–4, 30 gün ön bildirim · Sağlık dosyası 15 yıl (CMR/Asbest 40 yıl) · Kohort (RR), Vaka-Kontrol (OR), Sağlıklı İşçi Etkisi."]}],"kb":[{"q":"Final sınavında en çok karıştırılan 4857 ve 6331 süreleri nelerdir?","a":"4857: İhbar 2-4-6-8 hf, haklı fesih 6 iş günü, ücret kaçınma 20 gün, yıllık izin 14-20-26 gün. 6331: SGK bildirimi 3 iş günü, eğitim 8-12-16 sa (3-2-1 yıl), muayene 5-3-1 yıl, risk 6-4-2 yıl, sağlık dosyası 15 yıl (CMR/Asbest 40 yıl) [1]."},{"q":"Tüm fiziksel ve kimyasal altın sınır değerleri tek listede özetler misiniz?","a":"Gürültü: 80/85/87 dB(A) · El-kol: 2,5/5 m/s² · Tüm vücut: 0,5/1,15 m/s² · Ofis ışığı: 500 lux · Asbest: 0,1 lif/cm³ · Kurşun BLV: 70 µg/100 mL · Kapalı alan O₂: %19,5–23,5 · Additif indeks ≤1 [2]."},{"q":"Hangi analiz yöntemi hangi kirletici içindir?","a":"Organik çözücü → GC · Metaller → AAS · Kristal silika → XRD · Asbest → PCM · VOC anlık → PID · Yanıcı gaz → Eksplozimetre · Hava hızı → Anemometre · Işık → Lüksmetre [2]."}],"audio":[{"s":"Prof. Dr. Yasin Dursun SARI","t":"ISG 4003 dersimizin 14. ve son haftasında tüm dönemi kuş bakışı özetliyoruz. Bu derste hukuk, mühendislik ve koruyucu tıp disiplinlerini birleştirdik."},{"s":"Sınav Stratejisi","t":"Final sınavına hazırlanırken özellikle 6331 periyot tablosunu, gürültü ve titreşim sınırlarını, TWA ve additif indeks hesaplarını, WBGT ve lüks değerlerini, biyolojik risk gruplarını ve kohort-vaka kontrol farkını mutlaka pekiştirin."},{"s":"Başarı Dileği","t":"Stüdyodaki 20 soruluk karma final denemesini Sınav Modunda çözerek eksik kalan haftalarınızı anında görebilirsiniz. Hepinize sınavlarda ve mühendislik hayatınızda güvenli çalışmalar dilerim."}],"slides":[{"kick":"ISG 4003 · 14. Hafta","title":"Dönem Sonu Genel Değerlendirme ve Tekrar","items":["Hafta 1–3: 4857 İş Kanunu, Çalışma/Dinlenme Süreleri, 6331 Hak & Yükümlülükler","Hafta 4–6: İş Hijyeni, Ölçüm-Analiz (ISO 17025, TS EN 689), OEL (TWA/STEL/Additif)","Hafta 7–8: Gürültü (80/85/87), Titreşim (2,5/5 & 0,5/1,15), Termal (WBGT) & Aydınlatma (lux)","Hafta 9–13: Kimyasal, Toz/Gaz, Biyolojik (Grup 1–4), Sağlık Gözetimi (15/40 yıl) & Epidemiyoloji"],"note":"Tüm haftalar birbirini tamamlayan bütüncül bir İSG yönetim sistemidir."},{"kick":"Altın Sayılar","title":"Final Öncesi Tek Bakışta Kritik Sınırlar","items":["45 sa/hf · 11 sa/gün · 7,5 sa gece · 270 sa/yıl fazla mesai · 3 iş günü SGK","80 / 85 / 87 dB(A) · 2,5 / 5 m/s² · 0,5 / 1,15 m/s² · 500 lux ofis","Asbest 0,1 lif/cm³ · Kurşun 70 µg/100 mL · Additif ≤1 · Brief-Scala 12sa = 0,5","Kapalı alan O₂ %19,5–23,5 · Biyolojik bildirim 30 gün · Kayıt 15/40 yıl"],"note":"Stüdyodaki karma final denemesini mutlaka çözün."}],"map":{"t":"ISG 4003 Tüm Dönem","c":[{"t":"Hukuk (H1–H3)","c":[{"t":"4857 İş Kanunu"},{"t":"Süreler & İzinler"},{"t":"6331 Hak & Yükümlülükler"}]},{"t":"Hijyen & Ölçüm (H4–H6)","c":[{"t":"Ö-T-D-K & Hiyerarşi"},{"t":"GC, AAS, XRD, PCM"},{"t":"TWA, STEL, Additif"}]},{"t":"Fiziksel & Kimyasal (H7–H10)","c":[{"t":"Gürültü & Titreşim"},{"t":"WBGT & Lüks"},{"t":"Kimyasal, Toz & Gazlar"}]},{"t":"Biyolojik, Sağlık & Epi (H11–H13)","c":[{"t":"Grup 1–4 & BSL"},{"t":"Sağlık Gözetimi 15/40 yıl"},{"t":"İnsidans, RR, OR"}]}]},"cards":[{"f":"Gürültüde KKD etkisi hangi değerde düşülür?","b":"Yalnızca 87 dB(A) maruziyet sınır değerinde."},{"f":"Biyolojik Grup 2–4 ön bildirim süresi kaç gündür?","b":"İşin başlamasından en az 30 gün önce."},{"f":"CMR ve asbest sağlık kayıtları kaç yıl saklanır?","b":"En az 40 yıl."},{"f":"Kapalı alanda güvenli oksijen aralığı kaçtır?","b":"%19,5 – %23,5."},{"f":"Kohort ve vaka-kontrol temel ölçütleri sırasıyla nedir?","b":"Kohort → Rölatif Risk (RR) · Vaka-Kontrol → Odds Oranı (OR)."},{"f":"12 saatlik vardiyada Brief-Scala faktörü kaçtır?","b":"0,5."}],"match":[{"l":"4857 İhbar (>3 yıl)","r":"8 hafta"},{"l":"6331 SGK bildirimi","r":"3 iş günü"},{"l":"Kristal silika analizi","r":"XRD"},{"l":"Asbest TWA sınırı","r":"0,1 lif/cm³"},{"l":"Gürültü sınır değeri","r":"87 dB(A)"},{"l":"Ofis aydınlatması","r":"500 lux"},{"l":"Biyolojik Grup 4","r":"Etkili tedavisi yok"},{"l":"Vaka-kontrol ölçütü","r":"Odds Oranı (OR)"}],"caseStages":[{"title":"Bütüncül Fabrika Denetimi — Aşama 1","desc":"180 çalışanlı çok tehlikeli bir metal-boya tesisinde İSG denetimi yapıyorsunuz. Gürültü 88 dB(A), ofis ışığı 320 lux ve periyodik muayeneler 3 yılda bir yapılıyor.","opts":[{"t":"Üç uygunsuzluk da düzeltilmeli: Çok tehlikelide muayene yılda bir olmalı, gürültüde kaynakta kontrol + zorunlu KKD + odyometri uygulanmalı, ofis 500 lux'e çıkarılmalıdır.","pts":10,"fb":"Mükemmel bütüncül tespit! 6331, Gürültü Yönetmeliği ve TS EN 12464-1 birlikte sağlandı."},{"t":"Yalnızca gürültü sorunludur, diğerleri mevzuata uygundur.","pts":2,"fb":"Eksik: Çok tehlikelide 3 yıl muayene ve 320 lux ofis mevzuata/standartlara aykırıdır."},{"t":"Tesis tamamen uygundur.","pts":0,"fb":"Hatalı: Üç temel uygunsuzluk mevcuttur."}]},{"title":"Bütüncül Fabrika Denetimi — Aşama 2","desc":"Boyahanede iki additif solventin indeksi I = 1,35 çıkmış ve çalışanlar iş tulumlarıyla yemekhaneye girmektedir.","opts":[{"t":"I > 1 olduğundan ikame/LEV mühendislik önlemi alınmalı, çift dolap ve yemekhane hijyeni ayrımı zorunlu kılınmalıdır.","pts":10,"fb":"Doğru! Hem hava maruziyeti hem sindirim/ikincil maruziyet kontrol altına alındı."},{"t":"Sadece yemekhaneye uyarı levhası asmak yeterlidir.","pts":0,"fb":"Hatalı: Additif indeks 1'i aştığı için acil mühendislik kontrolü gerekir."},{"t":"İndeks 2'yi aşmadığı için sorun yoktur.","pts":0,"fb":"Hatalı: Additif sınır 1,0'dır."}]},{"title":"Bütüncül Fabrika Denetimi — Aşama 3","desc":"Tesisin epidemiyolojik taramasında boyahane kohortunda RR = 3,2 saptanmıştır.","opts":[{"t":"Boyahane maruziyeti hastalık riskini 3,2 kat artırmaktadır; kök neden analizi, biyolojik izleme ve kayıtların 15–40 yıl saklanması sağlanmalıdır.","pts":10,"fb":"Harika! Epidemiyolojik bulgu doğrudan koruyucu mühendislik ve sağlık gözetimine dönüştürüldü."},{"t":"RR = 3,2 koruyucu etki gösterir.","pts":0,"fb":"Hatalı: RR > 1 risk artışıdır."},{"t":"Veriler gizli olduğu için hiçbir önlem alınmaz.","pts":0,"fb":"Hatalı: Kişisel kimlik gizli tutulur ama toplu epidemiyolojik veriyle önlem alınır."}]}],"quiz":[{"q":"4857 sayılı İş Kanunu'na göre 3 yıldan fazla kıdemi olan işçinin ihbar süresi kaç haftadır?","o":["2","4","6","8","10"],"a":3,"w":"3 yıldan fazla kıdemde ihbar 8 haftadır."},{"q":"4857 sayılı İş Kanunu'na göre işçilerin gece çalışmaları en çok kaç saat sürebilir?","o":["6","7,5","8","9","11"],"a":1,"w":"Gece çalışması en çok 7,5 saattir."},{"q":"6331 sayılı Kanun'a göre çok tehlikeli sınıfta İSG eğitimi ve periyodik sağlık muayenesi sıklığı nedir?","o":["3 yılda bir – 5 yılda bir","2 yılda bir – 3 yılda bir","Yılda bir (16 saat) – Yılda bir","6 ayda bir – 2 yılda bir","Sadece işe girişte"],"a":2,"w":"Çok tehlikeli sınıfta eğitim ≥16 sa/yıl, muayene yılda birdir."},{"q":"İş hijyeni çalışmalarının doğru sıralaması hangisidir?","o":["Kontrol – Tanıma – Öngörme – Değerlendirme","Öngörme – Tanıma – Değerlendirme – Kontrol","Değerlendirme – Kontrol – Tanıma – Öngörme","Tanıma – Kontrol – Değerlendirme – Öngörme","Öngörme – Kontrol – Tanıma – Değerlendirme"],"a":1,"w":"Öngörme → Tanıma → Değerlendirme → Kontrol."},{"q":"Solunabilir toz içindeki kristal silika (kuvars) miktarını belirleyen laboratuvar yöntemi hangisidir?","o":["GC","AAS","XRD","PID","Lüksmetre"],"a":2,"w":"Kristal silika X-ışını kırınımı (XRD) ile analiz edilir."},{"q":"Brief-Scala modelinde 12 saatlik vardiya için 8 saatlik TWA düzeltme faktörü kaçtır?","o":["1,0","0,75","0,5","0,25","1,5"],"a":2,"w":"12 saatlik vardiyada RF = 0,5'tir."},{"q":"Gürültü Yönetmeliği'ne göre kulak koruyucu etkisi hangi değerde hesaba katılır?","o":["80 dB(A)","85 dB(A)","Yalnızca 87 dB(A) maruziyet sınır değerinde","Her üç değerde","Hiçbirinde"],"a":2,"w":"Kulak koruyucu etkisi yalnızca 87 dB(A) sınır değerinde düşülür."},{"q":"Tüm vücut titreşimi için günlük maruziyet eylem ve sınır değerleri kaç m/s²'dir?","o":["2,5 / 5","0,5 / 1,15","1 / 2","5 / 10","0,1 / 0,5"],"a":1,"w":"Tüm vücut: Eylem 0,5 m/s², Sınır 1,15 m/s²."},{"q":"Sıcak iş ortamlarında ısı stresinin değerlendirilmesinde kullanılan indeks hangisidir?","o":["WBGT","SNR","LEL","OR","RR"],"a":0,"w":"WBGT (TS EN ISO 7243) ısı stresi indeksidir."},{"q":"TS EN 12464-1'e göre genel ofis ve ekranlı araç çalışması için asgari aydınlatma kaç lux'tür?","o":["100","200","300","500","1500"],"a":3,"w":"Genel ofis çalışması için asgari 500 lux gerekir."},{"q":"Asbest Yönetmeliği'ne göre 8 saatlik TWA asbest lifi sınır değeri kaç lif/cm³'tür?","o":["0,01","0,1","0,5","1,0","5,0"],"a":1,"w":"Asbest TWA sınırı 0,1 lif/cm³'tür."},{"q":"Kapalı alana girişte güvenli oksijen yüzdesi aralığı hangisidir?","o":["%15–18","%19,5–23,5","%24–30","%10–15","%30–35"],"a":1,"w":"Güvenli O₂ aralığı %19,5–%23,5'tir."},{"q":"Etkili korunma veya tedavisi bulunmayan en tehlikeli biyolojik etkenler hangi gruptadır?","o":["Grup 1","Grup 2","Grup 3","Grup 4","Grup 0"],"a":3,"w":"Grup 4 (Ebola, KKKA vb.) etkili tedavisi olmayan en riskli gruptur."},{"q":"Grup 2, 3 ve 4 biyolojik etkenlerin ilk kullanımında Bakanlığa kaç gün önce bildirim yapılır?","o":["3 gün","7 gün","15 gün","30 gün","90 gün"],"a":3,"w":"En az 30 gün önce ön bildirim yapılır."},{"q":"Kanserojen, mutajen ve asbest maruziyeti bulunan çalışanların sağlık kayıtları kaç yıl saklanmalıdır?","o":["5 yıl","10 yıl","15 yıl","20 yıl","40 yıl"],"a":4,"w":"CMR ve asbest sağlık kayıtları en az 40 yıl saklanır."},{"q":"İş hijyeni ölçüm ve analiz laboratuvarlarının akreditasyon standardı hangisidir?","o":["ISO 9001","ISO 14001","ISO 45001","TS EN ISO/IEC 17025","TS EN 689"],"a":3,"w":"Laboratuvar akreditasyon standardı TS EN ISO/IEC 17025'tir."},{"q":"Belirli bir sürede risk altındaki sağlam grupta ortaya çıkan YENİ vaka oranına ne denir?","o":["Prevalans","İnsidans","Odds oranı","Rölatif risk","Fatalite"],"a":1,"w":"Yeni vaka oranı insidanstır."},{"q":"Vaka-kontrol çalışmalarında maruziyet–hastalık ilişkisini ölçen temel istatistik hangisidir?","o":["Odds Oranı (OR)","Prevalans","WBGT","İKSH","MAK"],"a":0,"w":"Vaka-kontrol çalışmalarında Odds Oranı (OR) hesaplanır."},{"q":"Çalışanların genel topluma göre daha sağlıklı seçilmesi nedeniyle hastalık hızlarının düşük görünmesi yanlılığına ne denir?","o":["Sinerjik etki","Sağlıklı İşçi Etkisi","Stroboskopik etki","Raynaud fenomeni","Bisinoz"],"a":1,"w":"Sağlıklı İşçi Etkisi (Healthy Worker Effect)."},{"q":"Additif etkili iki çözücüde A=60/100 ppm ve B=100/200 ppm ölçülmüştür. İndeks ve karar nedir?","o":["0,80 – Sınır aşılmamıştır","1,10 – Sınır aşılmıştır","1,60 – Sınır aşılmıştır","0,50 – Sınır aşılmamıştır","1,00 – Tam sınırdadır"],"a":1,"w":"I = 0,60 + 0,50 = 1,10 > 1 olduğundan sınır aşılmıştır."}],"cheatsheet":[["H1–H2 (4857)","45 sa/hf · 11 sa/gün · 7,5 sa gece · 270 sa fazla mesai · İhbar 2/4/6/8 hf · İzin 14/20/26"],["H3 (6331)","Eğitim 8/12/16 sa (3/2/1y) · Muayene 5/3/1y · Risk 6/4/2y · SGK 3 iş günü · Maliyet işverene"],["H4–H6 (Hijyen & OEL)","Ö-T-D-K · GC/AAS/XRD/PCM · ISO 17025 · TS EN 689 · Σ(Ci/Ti)≤1 · Brief-Scala 12sa=0,5"],["H7–H8 (Fiziksel)","Gürültü 80/85/87 dB(A) · El-Kol 2,5/5 · Tüm Vücut 0,5/1,15 · WBGT · Ofis 500 lux"],["H9–H10 (Kimya/Toz/Gaz)","Asbest 0,1 lif/cm³ · Kurşun 70 µg/100 mL · Solunabilir <5 µm · O₂ %19,5–23,5 · <%10 LEL"],["H11–H13 (Biyo/Sağlık/Epi)","Grup 1–4 · 30 gün bildirim · Kayıt 15/40 yıl · İnsidans/Prevalans · Kohort (RR) · Vaka-Kontrol (OR)"]],"labTitle":"ISG 4003 Dönem Sonu Hızlı Sınır Değer Kontrol Paneli","labDesc":"Tüm 14 haftanın kritik yasal sınırlarını tek ekranda anlık test edin"};
+const DATA = {"weekNum":14,"title":"Genel Değerlendirme ve Tekrar","subtitle":"ISG 4003 tüm 13 haftanın bütüncül mühendislik sentezi, kritik sınır değerler ve karma final denemesi","kpis":[{"v":"14 Hafta","l":"Tam Müfredat Özeti"},{"v":"20 Soru","l":"Karma Final Denemesi"},{"v":"4857 + 6331","l":"Mevzuat Bütünlüğü"},{"v":"80/85/87 · TWA","l":"Altın Sınır Değerler"}],"overview":"Dönemin son haftasında 4857 İş Kanunu'ndan 6331 İSG Kanunu'na, iş hijyeni ve laboratuvar ölçümlerinden mesleki maruziyet sınırlarına, gürültü–titreşim–termal–aydınlatmadan kimyasal/toz/gaz, biyolojik riskler, sağlık gözetimi ve epidemiyolojiye kadar tüm 13 haftayı tek bir bütüncül çerçevede tekrar ediyoruz.","sources":[{"id":1,"kind":"law","title":"1–3. Hafta Sentezi: 4857 İş Kanunu ve 6331 İSG Kanunu","text":["4857: 2003 yürürlük · İhbar 2/4/6/8 hafta · İş güvencesi 30 işçi/6 ay · Haftalık 45 sa (maden 37,5 sa), günlük max 11 sa · Fazla çalışma %50/270 sa/1,5 sa serbest zaman · Gece max 7,5 sa, posta arası ≥11 sa · Yıllık izin 14/20/26 gün (≤18 & ≥50 yaş: ≥20 gün).","6331: 2012 yürürlük · Maliyet çalışana yansıtılamaz · Toplu korunma önceliği · Kaçınma hakkı (ücret saklı) · SGK kaza & MH bildirimi 3 iş günü · Eğitim 8/12/16 sa (3/2/1 yıl) · Muayene 5/3/1 yıl (gebe/genç 6 ay) · Risk 6/4/2 yıl · Kurul ≥50 çalışan."]},{"id":2,"kind":"doc","title":"4–13. Hafta Sentezi: Hijyen, Fiziksel, Kimyasal, Biyolojik & Epidemiyoloji","text":["İş Hijyeni: Öngörme–Tanıma–Değerlendirme–Kontrol · Kontrol Hiyerarşisi (Eliminasyon > İkame > LEV > İdari > KKD) · Analiz: Toz (Siklon+Gravimetri), Çözücü (Aktif kömür+GC), Metal (AAS), Silika (XRD), Asbest (PCM), ISO/IEC 17025, TS EN 689.","Sınır Değerler: TWA (8 sa), STEL (15 dk), Ceiling · Additif Σ(Ci/Ti) ≤ 1 · Brief-Scala 12 sa = 0,5 · Asbest 0,1 lif/cm³ · Kurşun BLV 70 µg/100 mL.","Fiziksel: Gürültü 80/85/87 dB(A) (KKD sadece 87'de düşülür; 3 dB kuralı; 4000 Hz) · Titreşim El-Kol 2,5/5, Tüm Vücut 0,5/1,15 m/s² · WBGT (0,7·Tnw+0,3·Tg) · Ofis 500 lux.","Toz/Gaz, Biyolojik, Sağlık & Epidemiyoloji: Solunabilir <5 µm · Kapalı alan O₂ %19,5–23,5, <%10 LEL · Biyolojik Grup 1–4, 30 gün ön bildirim · Sağlık dosyası 15 yıl (CMR/Asbest 40 yıl) · Kohort (RR), Vaka-Kontrol (OR), Sağlıklı İşçi Etkisi."]}],"kb":[{"q":"Final sınavında en çok karıştırılan 4857 ve 6331 süreleri nelerdir?","a":"4857: İhbar 2-4-6-8 hf, haklı fesih 6 iş günü, ücret kaçınma 20 gün, yıllık izin 14-20-26 gün. 6331: SGK bildirimi 3 iş günü, eğitim 8-12-16 sa (3-2-1 yıl), muayene 5-3-1 yıl, risk 6-4-2 yıl, sağlık dosyası 15 yıl (CMR/Asbest 40 yıl) [1]."},{"q":"Tüm fiziksel ve kimyasal altın sınır değerleri tek listede özetler misiniz?","a":"Gürültü: 80/85/87 dB(A) · El-kol: 2,5/5 m/s² · Tüm vücut: 0,5/1,15 m/s² · Ofis ışığı: 500 lux · Asbest: 0,1 lif/cm³ · Kurşun BLV: 70 µg/100 mL · Kapalı alan O₂: %19,5–23,5 · Additif indeks ≤1 [2]."},{"q":"Hangi analiz yöntemi hangi kirletici içindir?","a":"Organik çözücü → GC · Metaller → AAS · Kristal silika → XRD · Asbest → PCM · VOC anlık → PID · Yanıcı gaz → Eksplozimetre · Hava hızı → Anemometre · Işık → Lüksmetre [2]."}],"audio":[{"s":"Bölüm 1 · 1–3. Haftalar Özeti: 4857 İş Kanunu ve 6331 Çerçevesi","dur":"01:25","mp3":"ses/S00.mp3","t":"Merhaba arkadaşlar, on dördüncü ve dönemimizin son genel tekrar dersine hoş geldiniz. Bu hafta tüm dönem boyunca işlediğimiz on üç haftayı sınav ve mühendislik pratiği gözüyle sentezliyoruz. İlk üç haftada dört bin sekiz yüz elli yedi sayılı İş Kanunu'nun ihbar sürelerini (iki, dört, altı, sekiz hafta), iş güvencesini (otuz işçi, altı ay kıdem), haftalık kırk beş ve günlük on bir saat sınırını, gece yedi buçuk saat kuralını ve altı bin üç yüz otuz bir sayılı Kanun'un maliyet yansıtmama, toplu koruma ve çalışmaktan kaçınma ilkelerini öğrendik."},{"s":"Bölüm 2 · 4–6. Haftalar Özeti: İş Hijyeni, Ölçüm ve Sınır Değerler","dur":"01:25","mp3":"ses/S01.mp3","t":"Dördüncü, beşinci ve altıncı haftalarda iş hijyeninin dört adımını —öngörme, tanıma, değerlendirme, kontrol— kişisel solunum zonu örneklemesini, siklon ve gravimetriyi, GC, AAS, XRD ve PCM analizlerini, ISO on yedi bin yirmi beş akreditasyonunu ve TS EN altı yüz seksen dokuzu inceledik. Sınır değerlerde sekiz saatlik TWA, on beş dakikalık STEL, mutlak üst sınır Tavan değerini, karışım additif indeksini ve on iki saatlik vardiyada sıfır virgül beşlik Brief-Scala faktörünü hesapladık."},{"s":"Bölüm 3 · 7–8. Haftalar Özeti: Gürültü, Titreşim, Termal Konfor ve Aydınlatma","dur":"01:25","mp3":"ses/S02.mp3","t":"Yedinci ve sekizinci haftalarda fiziksel risk etmenlerini sayısal değerleriyle oturttuk. Gürültüde seksen, seksen beş ve seksen yedi desibel sınırları, üç desibel eşit enerji kuralı ve dört bin hertz çentiği; el-kol titreşiminde iki virgül beş ve beş, tüm vücut titreşiminde sıfır virgül beş ve bir virgül on beş metre bölü saniye kare değerleri temel taşlardır. Termal konforda dört çevresel parametre, yüzde otuz-altmış beş nem, WBGT indeksi ve aydınlatmada beş yüz lüks ofis standardı ile stroboskopik etkiyi inceledik."},{"s":"Bölüm 4 · 9–10. Haftalar Özeti: Kimyasallar, Tozlar ve Zararlı Gazlar","dur":"01:25","mp3":"ses/S03.mp3","t":"Dokuzuncu ve onuncu haftalarda kimyasal maruziyet yönetimini, on altı bölümlük güvenlik bilgi formunu, GHS piktogramlarını, kanserojen ve mutajen maddelerde kırk yıllık kayıt zorunluluğunu ve kurşun biyolojik sınır değerlerini işledik. Tozlarda beş mikron altı solunabilir fraksiyonu, silikozis ve bisinozisi; kapalı alanlarda ise yüzde on dokuz buçuk ile yirmi üç buçuk oksijen aralığını ve LEL-UEL patlama sınırlarını öğrendik."},{"s":"Bölüm 5 · 11–13. Haftalar Özeti: Biyolojik Riskler, Sağlık Gözetimi ve Epidemiyoloji","dur":"01:25","mp3":"ses/S04.mp3","t":"Son üç teknik haftamızda biyolojik etkenlerin dört risk grubunu, BSL üç ve dörtte negatif basınç ve HEPA filtrasyonunu, otuz gün önceden Bakanlık bildirimini ve enjektör kapağının kapatılmaması kuralını vurguladık. Sağlık gözetiminde bir, üç ve beş yıllık periyodik muayeneleri, özel gruplarda altı ay sınırını ve çift dolap hijyenini; epidemiyolojide ise insidans, prevalans, kohortta Rölatif Risk, vaka-kontrolde Odds Oranı, Sağlıklı İşçi Etkisi ve Bradford Hill kriterlerini birleştirdik."},{"s":"Bölüm 6 · Final Sınavı Stratejisi ve Kapanış","dur":"01:15","mp3":"ses/S05.mp3","t":"Dönem sonu sınavına hazırlanırken özellikle sekizinci haftadan on üçüncü haftaya kadar olan sayısal sınır değerleri, additif indeks ve Rölatif Risk hesaplarını, biyolojik grup ayrımlarını ve sağlık gözetimi sürelerini bu haftadaki yirmi soruluk karma deneme sınavıyla mutlaka test edin. Tüm öğrencilerimize dönem sonu sınavında başarılar ve güvenli bir mühendislik kariyeri dilerim."}],"slides":[{"kick":"ISG 4003 · 14. Hafta","title":"Dönem Sonu Genel Değerlendirme ve Tekrar","items":["Hafta 1–3: 4857 İş Kanunu, Çalışma/Dinlenme Süreleri, 6331 Hak & Yükümlülükler","Hafta 4–6: İş Hijyeni, Ölçüm-Analiz (ISO 17025, TS EN 689), OEL (TWA/STEL/Additif)","Hafta 7–8: Gürültü (80/85/87), Titreşim (2,5/5 & 0,5/1,15), Termal (WBGT) & Aydınlatma (lux)","Hafta 9–13: Kimyasal, Toz/Gaz, Biyolojik (Grup 1–4), Sağlık Gözetimi (15/40 yıl) & Epidemiyoloji"],"note":"Tüm haftalar birbirini tamamlayan bütüncül bir İSG yönetim sistemidir.","mp3":"ses/S00.mp3"},{"kick":"Altın Sayılar","title":"Final Öncesi Tek Bakışta Kritik Sınırlar","items":["45 sa/hf · 11 sa/gün · 7,5 sa gece · 270 sa/yıl fazla mesai · 3 iş günü SGK","80 / 85 / 87 dB(A) · 2,5 / 5 m/s² · 0,5 / 1,15 m/s² · 500 lux ofis","Asbest 0,1 lif/cm³ · Kurşun 70 µg/100 mL · Additif ≤1 · Brief-Scala 12sa = 0,5","Kapalı alan O₂ %19,5–23,5 · Biyolojik bildirim 30 gün · Kayıt 15/40 yıl"],"note":"Stüdyodaki karma final denemesini mutlaka çözün.","mp3":"ses/S03.mp3"}],"map":{"t":"ISG 4003 Tüm Dönem","c":[{"t":"Hukuk (H1–H3)","c":[{"t":"4857 İş Kanunu"},{"t":"Süreler & İzinler"},{"t":"6331 Hak & Yükümlülükler"}]},{"t":"Hijyen & Ölçüm (H4–H6)","c":[{"t":"Ö-T-D-K & Hiyerarşi"},{"t":"GC, AAS, XRD, PCM"},{"t":"TWA, STEL, Additif"}]},{"t":"Fiziksel & Kimyasal (H7–H10)","c":[{"t":"Gürültü & Titreşim"},{"t":"WBGT & Lüks"},{"t":"Kimyasal, Toz & Gazlar"}]},{"t":"Biyolojik, Sağlık & Epi (H11–H13)","c":[{"t":"Grup 1–4 & BSL"},{"t":"Sağlık Gözetimi 15/40 yıl"},{"t":"İnsidans, RR, OR"}]}]},"cards":[{"f":"Gürültüde KKD etkisi hangi değerde düşülür?","b":"Yalnızca 87 dB(A) maruziyet sınır değerinde."},{"f":"Biyolojik Grup 2–4 ön bildirim süresi kaç gündür?","b":"İşin başlamasından en az 30 gün önce."},{"f":"CMR ve asbest sağlık kayıtları kaç yıl saklanır?","b":"En az 40 yıl."},{"f":"Kapalı alanda güvenli oksijen aralığı kaçtır?","b":"%19,5 – %23,5."},{"f":"Kohort ve vaka-kontrol temel ölçütleri sırasıyla nedir?","b":"Kohort → Rölatif Risk (RR) · Vaka-Kontrol → Odds Oranı (OR)."},{"f":"12 saatlik vardiyada Brief-Scala faktörü kaçtır?","b":"0,5."}],"match":[{"l":"4857 İhbar (>3 yıl)","r":"8 hafta"},{"l":"6331 SGK bildirimi","r":"3 iş günü"},{"l":"Kristal silika analizi","r":"XRD"},{"l":"Asbest TWA sınırı","r":"0,1 lif/cm³"},{"l":"Gürültü sınır değeri","r":"87 dB(A)"},{"l":"Ofis aydınlatması","r":"500 lux"},{"l":"Biyolojik Grup 4","r":"Etkili tedavisi yok"},{"l":"Vaka-kontrol ölçütü","r":"Odds Oranı (OR)"}],"caseStages":[{"title":"Bütüncül Fabrika Denetimi — Aşama 1","desc":"180 çalışanlı çok tehlikeli bir metal-boya tesisinde İSG denetimi yapıyorsunuz. Gürültü 88 dB(A), ofis ışığı 320 lux ve periyodik muayeneler 3 yılda bir yapılıyor.","opts":[{"t":"Üç uygunsuzluk da düzeltilmeli: Çok tehlikelide muayene yılda bir olmalı, gürültüde kaynakta kontrol + zorunlu KKD + odyometri uygulanmalı, ofis 500 lux'e çıkarılmalıdır.","pts":10,"fb":"Mükemmel bütüncül tespit! 6331, Gürültü Yönetmeliği ve TS EN 12464-1 birlikte sağlandı."},{"t":"Yalnızca gürültü sorunludur, diğerleri mevzuata uygundur.","pts":2,"fb":"Eksik: Çok tehlikelide 3 yıl muayene ve 320 lux ofis mevzuata/standartlara aykırıdır."},{"t":"Tesis tamamen uygundur.","pts":0,"fb":"Hatalı: Üç temel uygunsuzluk mevcuttur."}]},{"title":"Bütüncül Fabrika Denetimi — Aşama 2","desc":"Boyahanede iki additif solventin indeksi I = 1,35 çıkmış ve çalışanlar iş tulumlarıyla yemekhaneye girmektedir.","opts":[{"t":"I > 1 olduğundan ikame/LEV mühendislik önlemi alınmalı, çift dolap ve yemekhane hijyeni ayrımı zorunlu kılınmalıdır.","pts":10,"fb":"Doğru! Hem hava maruziyeti hem sindirim/ikincil maruziyet kontrol altına alındı."},{"t":"Sadece yemekhaneye uyarı levhası asmak yeterlidir.","pts":0,"fb":"Hatalı: Additif indeks 1'i aştığı için acil mühendislik kontrolü gerekir."},{"t":"İndeks 2'yi aşmadığı için sorun yoktur.","pts":0,"fb":"Hatalı: Additif sınır 1,0'dır."}]},{"title":"Bütüncül Fabrika Denetimi — Aşama 3","desc":"Tesisin epidemiyolojik taramasında boyahane kohortunda RR = 3,2 saptanmıştır.","opts":[{"t":"Boyahane maruziyeti hastalık riskini 3,2 kat artırmaktadır; kök neden analizi, biyolojik izleme ve kayıtların 15–40 yıl saklanması sağlanmalıdır.","pts":10,"fb":"Harika! Epidemiyolojik bulgu doğrudan koruyucu mühendislik ve sağlık gözetimine dönüştürüldü."},{"t":"RR = 3,2 koruyucu etki gösterir.","pts":0,"fb":"Hatalı: RR > 1 risk artışıdır."},{"t":"Veriler gizli olduğu için hiçbir önlem alınmaz.","pts":0,"fb":"Hatalı: Kişisel kimlik gizli tutulur ama toplu epidemiyolojik veriyle önlem alınır."}]}],"quiz":[{"q":"4857 sayılı İş Kanunu'na göre 3 yıldan fazla kıdemi olan işçinin ihbar süresi kaç haftadır?","o":["2","4","6","8","10"],"a":3,"w":"3 yıldan fazla kıdemde ihbar 8 haftadır."},{"q":"4857 sayılı İş Kanunu'na göre işçilerin gece çalışmaları en çok kaç saat sürebilir?","o":["6","7,5","8","9","11"],"a":1,"w":"Gece çalışması en çok 7,5 saattir."},{"q":"6331 sayılı Kanun'a göre çok tehlikeli sınıfta İSG eğitimi ve periyodik sağlık muayenesi sıklığı nedir?","o":["3 yılda bir – 5 yılda bir","2 yılda bir – 3 yılda bir","Yılda bir (16 saat) – Yılda bir","6 ayda bir – 2 yılda bir","Sadece işe girişte"],"a":2,"w":"Çok tehlikeli sınıfta eğitim ≥16 sa/yıl, muayene yılda birdir."},{"q":"İş hijyeni çalışmalarının doğru sıralaması hangisidir?","o":["Kontrol – Tanıma – Öngörme – Değerlendirme","Öngörme – Tanıma – Değerlendirme – Kontrol","Değerlendirme – Kontrol – Tanıma – Öngörme","Tanıma – Kontrol – Değerlendirme – Öngörme","Öngörme – Kontrol – Tanıma – Değerlendirme"],"a":1,"w":"Öngörme → Tanıma → Değerlendirme → Kontrol."},{"q":"Solunabilir toz içindeki kristal silika (kuvars) miktarını belirleyen laboratuvar yöntemi hangisidir?","o":["GC","AAS","XRD","PID","Lüksmetre"],"a":2,"w":"Kristal silika X-ışını kırınımı (XRD) ile analiz edilir."},{"q":"Brief-Scala modelinde 12 saatlik vardiya için 8 saatlik TWA düzeltme faktörü kaçtır?","o":["1,0","0,75","0,5","0,25","1,5"],"a":2,"w":"12 saatlik vardiyada RF = 0,5'tir."},{"q":"Gürültü Yönetmeliği'ne göre kulak koruyucu etkisi hangi değerde hesaba katılır?","o":["80 dB(A)","85 dB(A)","Yalnızca 87 dB(A) maruziyet sınır değerinde","Her üç değerde","Hiçbirinde"],"a":2,"w":"Kulak koruyucu etkisi yalnızca 87 dB(A) sınır değerinde düşülür."},{"q":"Tüm vücut titreşimi için günlük maruziyet eylem ve sınır değerleri kaç m/s²'dir?","o":["2,5 / 5","0,5 / 1,15","1 / 2","5 / 10","0,1 / 0,5"],"a":1,"w":"Tüm vücut: Eylem 0,5 m/s², Sınır 1,15 m/s²."},{"q":"Sıcak iş ortamlarında ısı stresinin değerlendirilmesinde kullanılan indeks hangisidir?","o":["WBGT","SNR","LEL","OR","RR"],"a":0,"w":"WBGT (TS EN ISO 7243) ısı stresi indeksidir."},{"q":"TS EN 12464-1'e göre genel ofis ve ekranlı araç çalışması için asgari aydınlatma kaç lux'tür?","o":["100","200","300","500","1500"],"a":3,"w":"Genel ofis çalışması için asgari 500 lux gerekir."},{"q":"Asbest Yönetmeliği'ne göre 8 saatlik TWA asbest lifi sınır değeri kaç lif/cm³'tür?","o":["0,01","0,1","0,5","1,0","5,0"],"a":1,"w":"Asbest TWA sınırı 0,1 lif/cm³'tür."},{"q":"Kapalı alana girişte güvenli oksijen yüzdesi aralığı hangisidir?","o":["%15–18","%19,5–23,5","%24–30","%10–15","%30–35"],"a":1,"w":"Güvenli O₂ aralığı %19,5–%23,5'tir."},{"q":"Etkili korunma veya tedavisi bulunmayan en tehlikeli biyolojik etkenler hangi gruptadır?","o":["Grup 1","Grup 2","Grup 3","Grup 4","Grup 0"],"a":3,"w":"Grup 4 (Ebola, KKKA vb.) etkili tedavisi olmayan en riskli gruptur."},{"q":"Grup 2, 3 ve 4 biyolojik etkenlerin ilk kullanımında Bakanlığa kaç gün önce bildirim yapılır?","o":["3 gün","7 gün","15 gün","30 gün","90 gün"],"a":3,"w":"En az 30 gün önce ön bildirim yapılır."},{"q":"Kanserojen, mutajen ve asbest maruziyeti bulunan çalışanların sağlık kayıtları kaç yıl saklanmalıdır?","o":["5 yıl","10 yıl","15 yıl","20 yıl","40 yıl"],"a":4,"w":"CMR ve asbest sağlık kayıtları en az 40 yıl saklanır."},{"q":"İş hijyeni ölçüm ve analiz laboratuvarlarının akreditasyon standardı hangisidir?","o":["ISO 9001","ISO 14001","ISO 45001","TS EN ISO/IEC 17025","TS EN 689"],"a":3,"w":"Laboratuvar akreditasyon standardı TS EN ISO/IEC 17025'tir."},{"q":"Belirli bir sürede risk altındaki sağlam grupta ortaya çıkan YENİ vaka oranına ne denir?","o":["Prevalans","İnsidans","Odds oranı","Rölatif risk","Fatalite"],"a":1,"w":"Yeni vaka oranı insidanstır."},{"q":"Vaka-kontrol çalışmalarında maruziyet–hastalık ilişkisini ölçen temel istatistik hangisidir?","o":["Odds Oranı (OR)","Prevalans","WBGT","İKSH","MAK"],"a":0,"w":"Vaka-kontrol çalışmalarında Odds Oranı (OR) hesaplanır."},{"q":"Çalışanların genel topluma göre daha sağlıklı seçilmesi nedeniyle hastalık hızlarının düşük görünmesi yanlılığına ne denir?","o":["Sinerjik etki","Sağlıklı İşçi Etkisi","Stroboskopik etki","Raynaud fenomeni","Bisinoz"],"a":1,"w":"Sağlıklı İşçi Etkisi (Healthy Worker Effect)."},{"q":"Additif etkili iki çözücüde A=60/100 ppm ve B=100/200 ppm ölçülmüştür. İndeks ve karar nedir?","o":["0,80 – Sınır aşılmamıştır","1,10 – Sınır aşılmıştır","1,60 – Sınır aşılmıştır","0,50 – Sınır aşılmamıştır","1,00 – Tam sınırdadır"],"a":1,"w":"I = 0,60 + 0,50 = 1,10 > 1 olduğundan sınır aşılmıştır."}],"cheatsheet":[["H1–H2 (4857)","45 sa/hf · 11 sa/gün · 7,5 sa gece · 270 sa fazla mesai · İhbar 2/4/6/8 hf · İzin 14/20/26"],["H3 (6331)","Eğitim 8/12/16 sa (3/2/1y) · Muayene 5/3/1y · Risk 6/4/2y · SGK 3 iş günü · Maliyet işverene"],["H4–H6 (Hijyen & OEL)","Ö-T-D-K · GC/AAS/XRD/PCM · ISO 17025 · TS EN 689 · Σ(Ci/Ti)≤1 · Brief-Scala 12sa=0,5"],["H7–H8 (Fiziksel)","Gürültü 80/85/87 dB(A) · El-Kol 2,5/5 · Tüm Vücut 0,5/1,15 · WBGT · Ofis 500 lux"],["H9–H10 (Kimya/Toz/Gaz)","Asbest 0,1 lif/cm³ · Kurşun 70 µg/100 mL · Solunabilir <5 µm · O₂ %19,5–23,5 · <%10 LEL"],["H11–H13 (Biyo/Sağlık/Epi)","Grup 1–4 · 30 gün bildirim · Kayıt 15/40 yıl · İnsidans/Prevalans · Kohort (RR) · Vaka-Kontrol (OR)"]],"labTitle":"ISG 4003 Dönem Sonu Hızlı Sınır Değer Kontrol Paneli","labDesc":"Tüm 14 haftanın kritik yasal sınırlarını tek ekranda anlık test edin"};
 
 const TOOLS = [
   {k:"lab", l:"Uygulama Lab", ic:"i-lab", c:"--t-lab", feat:1},
   {k:"case", l:"Vaka Oyunu", ic:"i-case", c:"--t-case", feat:1},
   {k:"match", l:"Eşleştirme", ic:"i-match", c:"--t-match", feat:1},
   {k:"quiz", l:"Sınav ("+DATA.quiz.length+" Soru)", ic:"i-quiz", c:"--t-quiz", feat:1},
-  {k:"audio", l:"Sesli Özet", ic:"i-audio", c:"--t-audio"},
+  {k:"video", l:"Video Özeti", ic:"i-video", c:"--t-slide", feat:1},
+  {k:"audio", l:"Sesli Anlatım", ic:"i-audio", c:"--t-audio"},
   {k:"slides", l:"Sunum ("+DATA.slides.length+")", ic:"i-slide", c:"--t-slide"},
   {k:"cards", l:"Bilgi Kartları", ic:"i-cards", c:"--t-cards"},
   {k:"map", l:"Zihin Haritası", ic:"i-map", c:"--t-map"},
@@ -312,7 +314,8 @@ const ITEMS = [
   {id:"case", k:"case", title:DATA.title + " · Vaka Simülasyonu", meta:DATA.caseStages.length + " aşamalı karar oyunu"},
   {id:"match", k:"match", title:"Kavram & Mevzuat Eşleştirme", meta:DATA.match.length + " eşleştirme alıştırması"},
   {id:"quiz", k:"quiz", title:"ISG 4003 · " + DATA.weekNum + ". Hafta Sınavı", meta:DATA.quiz.length + " soru · Çalışma / Sınav modu"},
-  {id:"audio", k:"audio", title:"Sesli Ders Özeti (Podcast)", meta:DATA.audio.length + " bölüm · Türkçe seslendirme"},
+  {id:"video", k:"video", title:"Sesli Video Özeti", meta:DATA.slides.length + " slayt · Doğal Türkçe MP3 senkronlu"},
+  {id:"audio", k:"audio", title:"Sesli Ders Anlatımı (MP3)", meta:DATA.audio.length + " bölüm · Doğal Türkçe nöral ses"},
   {id:"slides", k:"slides", title:"Haftalık Ders Sunumu", meta:DATA.slides.length + " slayt · Konuşmacı notlu"},
   {id:"cards", k:"cards", title:"Hızlı Tekrar Bilgi Kartları", meta:DATA.cards.length + " kart · Ustalık takipli"},
   {id:"map", k:"map", title:"Kavram & Mevzuat Haritası", meta:"Aranabilir etkileşimli zihin haritası"},
@@ -435,6 +438,7 @@ function renderChatIntro(){
       <div class="ov-stats">${DATA.kpis.map(k => `<div class="ov-stat"><b>${esc(k.v)}</b><span>${esc(k.l)}</span></div>`).join("")}</div>
       <div class="row" style="margin:10px 0 14px">
         <button class="btn accent sm" data-open="lab">${ic("i-lab")}Uygulama Lab</button>
+        <button class="btn sm" data-open="video">${ic("i-video")}Sesli Video Özeti</button>
         <button class="btn sm" data-open="case">${ic("i-case")}Vaka Oyunu</button>
         <button class="btn sm" data-open="quiz">${ic("i-quiz")}Sınavı Başlat (${DATA.quiz.length} Soru)</button>
         <button class="btn sm" data-open="slides">${ic("i-slide")}Sunum</button>
@@ -671,61 +675,260 @@ function openQuiz(){
   render();
 }
 
-/* Stüdyo 5: Sesli Özet (Podcast) */
+/* Stüdyo 5: Sesli Ders Anlatımı (Gerçek Doğal Türkçe MP3) */
 function openAudio(){
   markDone("audio");
-  let idx = 0, playing = false;
-  function speakCur(){
-    if(!window.speechSynthesis){ toast("Tarayıcınız sesli okumayı desteklemiyor."); return; }
-    speechSynthesis.cancel();
-    if(idx >= DATA.audio.length){ playing = false; render(); return; }
-    const u = new SpeechSynthesisUtterance(DATA.audio[idx].t);
-    u.lang = "tr-TR"; u.rate = 1.02;
-    u.onend = () => { if(playing){ idx++; if(idx < DATA.audio.length){ render(); speakCur(); } else { playing = false; render(); } } };
-    speechSynthesis.speak(u);
+  let idx = 0, rate = 1.0, audioEl = null;
+  const fmtTime = sec => {
+    if(!isFinite(sec) || sec < 0) return "00:00";
+    const m = Math.floor(sec / 60), s = Math.floor(sec % 60);
+    return String(m).padStart(2,"0") + ":" + String(s).padStart(2,"0");
+  };
+  function stopAudio(){
+    if(audioEl){ try{ audioEl.pause(); audioEl.src = ""; }catch(e){} audioEl = null; }
   }
-  onCloseViewer = () => { playing = false; if(window.speechSynthesis) speechSynthesis.cancel(); };
-  function render(){
+  onCloseViewer = () => stopAudio();
+
+  function loadAndPlay(autoPlay){
+    stopAudio();
+    const track = DATA.audio[idx];
+    if(!track) return;
+    audioEl = new Audio(track.mp3);
+    audioEl.playbackRate = rate;
+    const playBtn = $("#auToggle"), bar = $("#auRange"), curEl = $("#auCur"), durEl = $("#auDur"), statusEl = $("#auStatus");
+    const syncBtn = () => { if(playBtn) playBtn.textContent = (audioEl && !audioEl.paused) ? "⏸ Duraklat" : "▶ Dinle"; };
+    audioEl.addEventListener("loadedmetadata", () => {
+      if(durEl) durEl.textContent = fmtTime(audioEl.duration);
+      if(bar) bar.max = Math.floor(audioEl.duration || 100);
+    });
+    audioEl.addEventListener("timeupdate", () => {
+      if(curEl) curEl.textContent = fmtTime(audioEl.currentTime);
+      if(bar && isFinite(audioEl.duration) && audioEl.duration > 0){
+        bar.max = Math.floor(audioEl.duration);
+        bar.value = Math.floor(audioEl.currentTime);
+      }
+    });
+    audioEl.addEventListener("play", () => { syncBtn(); if(statusEl) statusEl.textContent = "Çalıyor · Doğal Türkçe Nöral Anlatım (MP3)"; });
+    audioEl.addEventListener("pause", () => { syncBtn(); if(statusEl) statusEl.textContent = "Duraklatıldı"; });
+    audioEl.addEventListener("ended", () => {
+      if(idx < DATA.audio.length - 1){ idx++; render(true); }
+      else { syncBtn(); if(statusEl) statusEl.textContent = "Tüm bölümler tamamlandı ✓"; }
+    });
+    audioEl.addEventListener("error", () => {
+      if(statusEl) statusEl.textContent = "Ses dosyası yüklenemedi (" + track.mp3 + ")";
+    });
+    if(autoPlay){ audioEl.play().catch(() => syncBtn()); }
+    syncBtn();
+  }
+
+  function render(autoPlay = false){
+    const curTrack = DATA.audio[idx];
     openViewer({
-      title:"Sesli Ders Özeti (Podcast)", icon:"i-audio", c:"--t-audio",
-      meta:`Bölüm ${Math.min(idx+1,DATA.audio.length)} / ${DATA.audio.length} · Türkçe Seslendirme`,
-      html:`<div style="max-width:740px;margin:0 auto;display:grid;gap:12px">
-        <div class="row" style="justify-content:center;padding:12px;background:var(--surface-2);border-radius:12px">
-          <button class="btn primary" id="auToggle">${playing ? "⏸ Duraklat" : "▶ Sesli Dinle"}</button>
-          <button class="btn sm" id="auReset">Baştan Başla</button>
+      title:"Sesli Ders Anlatımı (Nöral MP3)", icon:"i-audio", c:"--t-audio",
+      meta:`Bölüm ${idx+1} / ${DATA.audio.length} · ${esc(curTrack.s)} · Doğal Türkçe Öğretim Elemanı Sesi`,
+      html:`<div style="max-width:780px;margin:0 auto;display:grid;gap:14px">
+        <div style="padding:16px;background:var(--surface-2);border:1px solid var(--line);border-radius:14px;display:grid;gap:12px">
+          <div class="row" style="justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+            <div>
+              <span class="badge accent">${esc(curTrack.s)}</span>
+              <div id="auStatus" class="small muted" style="margin-top:4px">Dinlemek için oynat tuşuna basın · Doğal Türkçe MP3</div>
+            </div>
+            <div class="row" style="gap:6px">
+              <button class="btn sm" id="auPrev" ${idx===0?"disabled":""}>⏮ Önceki</button>
+              <button class="btn primary" id="auToggle">▶ Dinle</button>
+              <button class="btn sm" id="auNext" ${idx===DATA.audio.length-1?"disabled":""}>Sonraki ⏭</button>
+            </div>
+          </div>
+          <div class="row" style="gap:10px;align-items:center">
+            <span id="auCur" class="small" style="font-family:var(--f-mono);min-width:44px">00:00</span>
+            <input id="auRange" type="range" min="0" max="100" value="0" style="flex:1;accent-color:var(--accent)">
+            <span id="auDur" class="small" style="font-family:var(--f-mono);min-width:44px">${esc(curTrack.dur || "01:30")}</span>
+          </div>
+          <div class="row" style="justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+            <span class="small muted">Oynatma Hızı:</span>
+            <div class="row" style="gap:6px">
+              ${[0.85, 1.0, 1.15, 1.25].map(r => `<button class="btn sm ${rate===r?"primary":""}" data-rate="${r}">${r}×</button>`).join("")}
+            </div>
+          </div>
         </div>
-        <div style="display:grid;gap:8px">
-          ${DATA.audio.map((line,i) => `<div data-au="${i}" style="cursor:pointer;padding:11px 14px;border-radius:11px;border:1px solid ${i===idx?"var(--accent)":"var(--line)"};background:${i===idx?"var(--accent-soft)":"var(--surface-2)"}">
-            <b style="font-size:.82rem;color:var(--accent)">${esc(line.s)}</b>
-            <p style="margin:3px 0 0">${esc(line.t)}</p>
+        <div style="display:grid;gap:9px">
+          ${DATA.audio.map((line,i) => `<div data-au="${i}" style="cursor:pointer;padding:13px 16px;border-radius:12px;border:1px solid ${i===idx?"var(--accent)":"var(--line)"};background:${i===idx?"var(--accent-soft)":"var(--surface-2)"}">
+            <div class="row" style="justify-content:space-between;margin-bottom:4px">
+              <b style="font-size:.88rem;color:var(--accent)">${i===idx?"🔊 ":""}${esc(line.s)}</b>
+              <span class="small muted" style="font-family:var(--f-mono)">${esc(line.dur || "")}</span>
+            </div>
+            <p style="margin:0;line-height:1.6">${esc(line.t)}</p>
           </div>`).join("")}
         </div>
       </div>`
     });
+    loadAndPlay(autoPlay);
     $("#auToggle").onclick = () => {
-      if(playing){ playing = false; speechSynthesis.cancel(); render(); }
-      else { playing = true; render(); speakCur(); }
+      if(!audioEl) loadAndPlay(true);
+      else if(audioEl.paused) audioEl.play().catch(()=>{});
+      else audioEl.pause();
     };
-    $("#auReset").onclick = () => { idx = 0; playing = true; render(); speakCur(); };
-    $("#vBody").querySelectorAll("[data-au]").forEach(el => el.onclick = () => { idx = +el.dataset.au; playing = true; render(); speakCur(); });
+    $("#auPrev").onclick = () => { if(idx > 0){ idx--; render(true); } };
+    $("#auNext").onclick = () => { if(idx < DATA.audio.length - 1){ idx++; render(true); } };
+    $("#auRange").oninput = e => { if(audioEl && isFinite(audioEl.duration)) audioEl.currentTime = +e.target.value; };
+    $("#vBody").querySelectorAll("[data-rate]").forEach(b => b.onclick = () => {
+      rate = +b.dataset.rate;
+      if(audioEl) audioEl.playbackRate = rate;
+      $("#vBody").querySelectorAll("[data-rate]").forEach(x => x.classList.toggle("primary", +x.dataset.rate === rate));
+    });
+    $("#vBody").querySelectorAll("[data-au]").forEach(el => el.onclick = () => { idx = +el.dataset.au; render(true); });
   }
-  render();
+  render(false);
 }
 
-/* Stüdyo 6: Ders Sunumu */
+/* Stüdyo 5B: Sesli Video Özeti (Slayt + Gerçek MP3 Senkronlu Video Oynatıcı) */
+function openVideo(){
+  markDone("video");
+  let chIdx = 0, rate = 1.0, showSubs = true, vidAudio = null;
+  const fmt = sec => {
+    if(!isFinite(sec) || sec < 0) return "00:00";
+    return String(Math.floor(sec/60)).padStart(2,"0") + ":" + String(Math.floor(sec%60)).padStart(2,"0");
+  };
+  function stopVid(){
+    if(vidAudio){ try{ vidAudio.pause(); vidAudio.src = ""; }catch(e){} vidAudio = null; }
+  }
+  onCloseViewer = () => stopVid();
+
+  function slidesForChapter(cIdx){
+    const mp3 = DATA.audio[cIdx]?.mp3;
+    const matched = DATA.slides.filter(s => s.mp3 === mp3);
+    if(matched.length) return matched;
+    const per = Math.max(1, Math.ceil(DATA.slides.length / Math.max(1, DATA.audio.length)));
+    return DATA.slides.slice(cIdx * per, (cIdx + 1) * per).length ? DATA.slides.slice(cIdx * per, (cIdx + 1) * per) : [DATA.slides[0]];
+  }
+
+  function renderSlideVisual(sl, subText){
+    const stage = $("#vidStage");
+    if(!stage || !sl) return;
+    stage.innerHTML = `
+      <div style="display:grid;gap:10px;align-content:center;min-height:290px">
+        <span style="font:600 .78rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:#f5c22b">${esc(sl.kick || ("Bölüm " + (chIdx+1)))}</span>
+        <h2 style="font-size:clamp(1.35rem,2.4vw,1.95rem);color:#ffffff;margin:0;line-height:1.2">${esc(sl.title)}</h2>
+        ${sl.items ? `<ul style="margin:6px 0 0;padding-left:1.25rem;display:grid;gap:7px;color:#e2e8f0;font-size:.98rem;line-height:1.5">${sl.items.map(it => `<li>${esc(it)}</li>`).join("")}</ul>` : ""}
+      </div>
+      ${showSubs ? `<div style="margin-top:12px;padding:10px 14px;border-radius:10px;background:rgba(0,0,0,.58);border:1px solid rgba(255,255,255,.12);color:#f8fafc;font-size:.88rem;line-height:1.5">${esc(subText)}</div>` : ""}
+    `;
+  }
+
+  function loadChapter(autoPlay){
+    stopVid();
+    const tr = DATA.audio[chIdx];
+    const chSlides = slidesForChapter(chIdx);
+    const sentences = tr.t.split(/(?<=[.!?])\s+/).filter(Boolean);
+    let lastSubIdx = -1, lastSlIdx = -1;
+    renderSlideVisual(chSlides[0], sentences[0] || tr.t);
+
+    vidAudio = new Audio(tr.mp3);
+    vidAudio.playbackRate = rate;
+    const btn = $("#vidPlay"), bar = $("#vidBar"), cur = $("#vidCur"), dur = $("#vidDur");
+    const syncBtn = () => { if(btn) btn.textContent = (vidAudio && !vidAudio.paused) ? "⏸ Duraklat" : "▶ Videoyu Oynat"; };
+
+    vidAudio.addEventListener("loadedmetadata", () => {
+      if(dur) dur.textContent = fmt(vidAudio.duration);
+      if(bar) bar.max = Math.floor(vidAudio.duration || 100);
+    });
+    vidAudio.addEventListener("timeupdate", () => {
+      if(cur) cur.textContent = fmt(vidAudio.currentTime);
+      if(bar && isFinite(vidAudio.duration) && vidAudio.duration > 0){
+        bar.max = Math.floor(vidAudio.duration);
+        bar.value = Math.floor(vidAudio.currentTime);
+        const pct = vidAudio.currentTime / vidAudio.duration;
+        const slIdx = Math.min(chSlides.length - 1, Math.floor(pct * chSlides.length));
+        const subIdx = Math.min(sentences.length - 1, Math.floor(pct * sentences.length));
+        if(slIdx !== lastSlIdx || subIdx !== lastSubIdx){
+          lastSlIdx = slIdx; lastSubIdx = subIdx;
+          renderSlideVisual(chSlides[slIdx], sentences[subIdx] || tr.t);
+        }
+      }
+    });
+    vidAudio.addEventListener("play", syncBtn);
+    vidAudio.addEventListener("pause", syncBtn);
+    vidAudio.addEventListener("ended", () => {
+      if(chIdx < DATA.audio.length - 1){ chIdx++; render(true); }
+      else { syncBtn(); toast("Sesli Video Özeti tamamlandı ✓"); }
+    });
+    if(autoPlay) vidAudio.play().catch(() => syncBtn());
+    syncBtn();
+  }
+
+  function render(autoPlay = false){
+    const tr = DATA.audio[chIdx];
+    openViewer({
+      title:"Sesli Video Özeti", icon:"i-video", c:"--t-slide",
+      meta:`Bölüm ${chIdx+1} / ${DATA.audio.length} · ${esc(tr.s)} · Doğal Türkçe MP3`,
+      actions:`<button class="btn sm" id="vidSubBtn">${showSubs?"Altyazı: Açık":"Altyazı: Kapalı"}</button>`,
+      html:`<div style="max-width:860px;margin:0 auto;display:grid;gap:14px">
+        <div style="border-radius:16px;overflow:hidden;background:linear-gradient(135deg,#0f172a 0%,#1e293b 55%,#16243d 100%);border:1px solid #334155;box-shadow:0 12px 32px rgba(0,0,0,.28)">
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 18px;background:rgba(0,0,0,.35);border-bottom:1px solid rgba(255,255,255,.08);color:#cbd5e1;font-size:.82rem">
+            <span>🎬 ESTÜ · ${esc(MODULE_META.course)} · ${DATA.weekNum}. Hafta Video Özeti</span>
+            <span style="font-family:var(--f-mono)">Bölüm ${chIdx+1}/${DATA.audio.length}</span>
+          </div>
+          <div id="vidStage" style="padding:24px 28px;min-height:360px;display:flex;flex-direction:column;justify-content:space-between"></div>
+          <div style="padding:12px 18px;background:rgba(0,0,0,.5);border-top:1px solid rgba(255,255,255,.08);display:grid;gap:10px;color:#f8fafc">
+            <div class="row" style="gap:10px;align-items:center">
+              <span id="vidCur" class="small" style="font-family:var(--f-mono);min-width:44px">00:00</span>
+              <input id="vidBar" type="range" min="0" max="100" value="0" style="flex:1;accent-color:#f5c22b">
+              <span id="vidDur" class="small" style="font-family:var(--f-mono);min-width:44px">${esc(tr.dur||"01:25")}</span>
+            </div>
+            <div class="row" style="justify-content:space-between;flex-wrap:wrap;gap:8px">
+              <div class="row" style="gap:6px">
+                <button class="btn sm" id="vidPrev" ${chIdx===0?"disabled":""}>⏮ Önceki</button>
+                <button class="btn primary sm" id="vidPlay">▶ Videoyu Oynat</button>
+                <button class="btn sm" id="vidNext" ${chIdx===DATA.audio.length-1?"disabled":""}>Sonraki ⏭</button>
+              </div>
+              <div class="row" style="gap:5px">
+                ${[0.85,1.0,1.15,1.25].map(r=>`<button class="btn sm ${rate===r?"primary":""}" data-vrate="${r}">${r}×</button>`).join("")}
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row" style="flex-wrap:wrap;gap:6px">
+          ${DATA.audio.map((a,i)=>`<button class="btn sm ${i===chIdx?"primary":""}" data-vch="${i}">${i+1}. ${esc(a.s.replace(/^Bölüm \d+\s*·\s*/,""))}</button>`).join("")}
+        </div>
+      </div>`
+    });
+    loadChapter(autoPlay);
+    $("#vidPlay").onclick = () => {
+      if(!vidAudio) loadChapter(true);
+      else if(vidAudio.paused) vidAudio.play().catch(()=>{});
+      else vidAudio.pause();
+    };
+    $("#vidPrev").onclick = () => { if(chIdx > 0){ chIdx--; render(true); } };
+    $("#vidNext").onclick = () => { if(chIdx < DATA.audio.length - 1){ chIdx++; render(true); } };
+    $("#vidBar").oninput = e => { if(vidAudio && isFinite(vidAudio.duration)) vidAudio.currentTime = +e.target.value; };
+    $("#vidSubBtn").onclick = () => { showSubs = !showSubs; $("#vidSubBtn").textContent = showSubs ? "Altyazı: Açık" : "Altyazı: Kapalı"; loadChapter(vidAudio && !vidAudio.paused); };
+    $("#vBody").querySelectorAll("[data-vrate]").forEach(b => b.onclick = () => {
+      rate = +b.dataset.vrate; if(vidAudio) vidAudio.playbackRate = rate;
+      $("#vBody").querySelectorAll("[data-vrate]").forEach(x => x.classList.toggle("primary", +x.dataset.vrate === rate));
+    });
+    $("#vBody").querySelectorAll("[data-vch]").forEach(b => b.onclick = () => { chIdx = +b.dataset.vch; render(true); });
+  }
+  render(false);
+}
+
+/* Stüdyo 6: Ders Sunumu (12 Slayt + Bölüm Seslendirme Desteği) */
 function openSlides(){
   markDone("slides");
-  let idx = 0;
+  let idx = 0, slideAudio = null;
+  const stopSlideAudio = () => { if(slideAudio){ try{ slideAudio.pause(); slideAudio.src=""; }catch(e){} slideAudio = null; } };
+  onCloseViewer = () => stopSlideAudio();
   function render(){
+    stopSlideAudio();
     const s = DATA.slides[idx];
     openViewer({
       title:"Haftalık Ders Sunumu", icon:"i-slide", c:"--t-slide",
       meta:`Slayt ${idx+1} / ${DATA.slides.length}`, printable:true,
+      actions: s.mp3 ? `<button class="btn sm accent" id="slSpeak">🔊 Bu Bölümü Dinle</button>` : "",
       html:`<div style="max-width:820px;margin:0 auto;display:grid;gap:14px">
         <div class="slide-box ${idx===0?"cover":""}">
           <span class="kick">${esc(s.kick)}</span>
           <h2>${esc(s.title)}</h2>
-          ${s.items ? `<ul style="margin:6px 0 0;padding-left:1.3rem;display:grid;gap:7px;font-size:1.05rem">${s.items.map(it => `<li>${esc(it)}</li>`).join("")}</ul>` : ""}
+          ${s.items ? `<ul style="margin:8px 0 0;padding-left:1.3rem;display:grid;gap:8px;font-size:1.05rem;line-height:1.55">${s.items.map(it => `<li>${esc(it)}</li>`).join("")}</ul>` : ""}
         </div>
         ${s.note ? `<div class="lab-res small"><b>Konuşmacı Notu:</b> ${esc(s.note)}</div>` : ""}
         <div class="row" style="justify-content:space-between">
@@ -737,6 +940,14 @@ function openSlides(){
     });
     $("#slPrev").onclick = () => { idx--; render(); };
     $("#slNext").onclick = () => { idx++; render(); };
+    const spk = $("#slSpeak");
+    if(spk && s.mp3){
+      spk.onclick = () => {
+        if(slideAudio && !slideAudio.paused){ slideAudio.pause(); spk.textContent = "🔊 Bu Bölümü Dinle"; return; }
+        if(!slideAudio){ slideAudio = new Audio(s.mp3); slideAudio.onended = () => { spk.textContent = "🔊 Bu Bölümü Dinle"; }; }
+        slideAudio.play().then(() => { spk.textContent = "⏸ Sesi Durdur"; }).catch(() => toast("Ses oynatılamadı."));
+      };
+    }
   }
   render();
 }
@@ -995,7 +1206,7 @@ function openShareModal(){
 }
 
 /* Stüdyo Render & Olaylar */
-const OPEN = {lab:openLab, case:openCase, match:openMatch, quiz:openQuiz, audio:openAudio, slides:openSlides, cards:openCards, map:openMap, cheatsheet:openCheatSheet, stats:openStatsModal};
+const OPEN = {lab:openLab, case:openCase, match:openMatch, quiz:openQuiz, video:openVideo, audio:openAudio, slides:openSlides, cards:openCards, map:openMap, cheatsheet:openCheatSheet, stats:openStatsModal};
 function renderStudio(){
   $("#tiles").innerHTML = TOOLS.map(t => `<button class="tile ${t.feat?"feat":""}" data-open="${t.k}" style="--c:var(${t.c})">${ic(t.ic)}<span>${esc(t.l)}</span></button>`).join("");
   $("#items").innerHTML = ITEMS.map(i => {

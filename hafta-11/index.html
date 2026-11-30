@@ -193,6 +193,7 @@ table.tbl td{padding:8px 11px;border-bottom:1px solid var(--line)}
   <symbol id="i-match" viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5"/><rect x="3" y="13" width="7" height="7" rx="1.5"/><rect x="14" y="13" width="7" height="7" rx="1.5"/></symbol>
   <symbol id="i-quiz" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14M12 17.5v.01"/></symbol>
   <symbol id="i-audio" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></symbol>
   <symbol id="i-slide" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
   <symbol id="i-cards" viewBox="0 0 24 24"><rect x="7" y="3" width="13" height="15" rx="2"/><path d="M4 7v12a2 2 0 0 0 2 2h10"/></symbol>
   <symbol id="i-map" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M7 12h10M7 12c5 0 5-7 10-7M7 12c5 0 5 7 10 7"/></symbol>
@@ -292,14 +293,15 @@ table.tbl td{padding:8px 11px;border-bottom:1px solid var(--line)}
 
 <script>
 const MODULE_META = {"key":"isg4003_h11","classCode":"ESTU-ISG4003-H11","localNs":"isg4003_w11.","course":"ISG 4003","week":"11. Hafta","title":"Biyolojik Riskler","hasMatch":true,"matchTotal":8,"hasCase":true};
-const DATA = {"weekNum":11,"title":"Biyolojik Riskler","subtitle":"Grup 1–4 biyolojik etken sınıflandırması, bulaşma yolları, BSL 1–4, aşılama ve bildirimler","kpis":[{"v":"Grup 1 – 4","l":"Biyolojik Risk Sınıfları"},{"v":"30 Gün Önce","l":"Grup 2–4 Bakanlık Bildirimi"},{"v":"BSL 1 – 4","l":"Biyogüvenlik Düzeyleri"},{"v":"15 / 40 Yıl","l":"Maruziyet Kayıt Saklama"}],"overview":"Biyolojik risk etmenleri; sağlık, laboratuvar, tarım, hayvancılık, gıda ve atık yönetimi sektörlerinde enfeksiyon, alerji veya toksisiteye yol açan mikroorganizmalardır. Bu haftada Biyolojik Etkenlere Maruziyet Risklerinin Önlenmesi Hakkında Yönetmelik kapsamındaki 4 Risk Grubunu, bulaşma yollarını, biyogüvenlik düzeylerini (BSL 1–4), 30 gün öncesi Bakanlık bildirimini ve aşılama/kayıt yükümlülüklerini inceliyoruz.","sources":[{"id":1,"kind":"law","title":"Biyolojik Etkenlere Maruziyet Risklerinin Önlenmesi Hakkında Yönetmelik","text":["Grup 1: İnsanda hastalığa yol açma ihtimali bulunmayan etkenler. Grup 2: İnsanda hastalığa neden olabilen, çalışanlara zarar verebilecek ancak topluma yayılma olasılığı olmayan, genellikle etkili korunma veya tedavi imkânı bulunan etkenler.","Grup 3: İnsanda ağır hastalıklara neden olan, çalışanlar için ciddi tehlike oluşturan, topluma yayılma riski bulunabilen ancak genellikle etkili korunma veya tedavi imkânı olan etkenler (ör. tüberküloz, şarbon, Hepatit B/C, HIV).","Grup 4: İnsanda ağır hastalıklara neden olan, çalışanlar için ciddi tehlike oluşturan, topluma yayılma riski yüksek olan ve etkili korunma veya tedavi yöntemi bulunmayan etkenler (ör. Ebola, Kırım-Kongo Kanamalı Ateşi, Marburg)."]},{"id":2,"kind":"law","title":"Bakanlık Bildirimi, Aşılama, Kayıt ve Biyogüvenlik","text":["Grup 2, Grup 3 ve Grup 4 biyolojik etkenlerin ilk kez kullanımında işin başlamasından en az 30 gün önce Çalışma ve Sosyal Güvenlik Bakanlığı'na (ilgili birime) ön bildirim yapılır.","Grup 3 ve Grup 4 biyolojik etkenlere maruz kalan çalışanların listesi maruziyetin sona ermesinden sonra en az 15 yıl; kalıcı/gizli enfeksiyon veya uzun kuluçka süreli hastalıklarda (ör. Hepatit B/C) en az 40 yıl saklanır.","İşveren, bağışıklığı olmayan çalışanlara etkili aşısı bulunan etkenler (Hepatit B, tetanoz vb.) için ücretsiz aşılama imkânı sunmakla yükümlüdür. Kesici-delici alet yaralanmalarında iğne kapağı asla geri kapatılmaz, sarı/tıbbi delici atık kutusuna atılır."]}],"kb":[{"q":"Grup 3 ve Grup 4 biyolojik etkenler arasındaki temel fark nedir?","a":"Her ikisi de ağır hastalık ve ciddi tehlike oluşturur; ancak Grup 3'te genellikle etkili korunma veya tedavi vardır, Grup 4'te (ör. Ebola) etkili korunma veya tedavi yöntemi yoktur ve topluma yayılma riski yüksektir [1]."},{"q":"Grup 2, 3 ve 4 biyolojik etkenlerin ilk kullanımında Bakanlığa kaç gün önce bildirim yapılır?","a":"İşin başlamasından en az 30 gün önce ön bildirim yapılması zorunludur [2]."},{"q":"Biyolojik etken maruziyet kayıtları kaç yıl saklanır?","a":"Grup 3 ve 4 maruziyet kayıtları en az 15 yıl; kalıcı, gizli veya uzun kuluçka dönemli enfeksiyonlara yol açabilenlerde en az 40 yıl saklanır [2]."},{"q":"Çalışanlara yapılan Hepatit B ve tetanoz aşılarının maliyeti kime aittir?","a":"6331 ve Biyolojik Etkenler Yönetmeliği uyarınca tüm aşılama ve sağlık gözetimi maliyeti işverene aittir; çalışana yansıtılamaz [2]."}],"audio":[{"s":"Prof. Dr. Yasin Dursun SARI","t":"On birinci haftada işyerlerindeki biyolojik risk etmenlerini inceliyoruz. Bakteriler, virüsler, mantarlar ve parazitler enfeksiyon riskine göre 4 risk grubuna ayrılır."},{"s":"4 Risk Grubu","t":"Grup 1 insanda hastalık yapmaz. Grup 2 hastalık yapar ama topluma yayılmaz ve tedavisi vardır. Grup 3 ağır hastalık yapar, topluma yayılabilir ama tedavisi veya aşısı vardır. Grup 4'te ise etkili tedavi veya korunma yoktur."},{"s":"Bildirim ve Kayıt","t":"Grup 2, 3 ve 4 ilk kullanımından en az 30 gün önce Bakanlığa bildirilir. Grup 3 ve 4 kayıtları en az 15 yıl, gizli/uzun kuluçkalı enfeksiyonlarda 40 yıl saklanır."}],"slides":[{"kick":"ISG 4003 · 11. Hafta","title":"Biyolojik Etken Risk Grupları (1–4)","items":["Grup 1: İnsanda hastalık ihtimali yok","Grup 2: Hastalık yapar, topluma yayılmaz, tedavi/korunma var","Grup 3: Ağır hastalık, yayılma riski var, etkili tedavi/korunma var (TBC, HBV, Şarbon)","Grup 4: Ağır hastalık, yüksek yayılma, etkili tedavi/korunma YOK (Ebola, KKKA)"],"note":"Risk grubu yükseldikçe biyogüvenlik düzeyi (BSL 1 → BSL 4) ve negatif basınç artar."},{"kick":"Yükümlülükler","title":"Ön Bildirim, Aşılama, Atık ve Kayıt Saklama","items":["Grup 2–4 ilk kullanımında en az 30 gün önce Bakanlık bildirimi","Etkili aşısı varsa (Hepatit B, Tetanoz) işveren ücretsiz sağlamak zorunda","Grup 3–4 kayıtları: En az 15 yıl · Kalıcı/gizli enfeksiyon: 40 yıl","Kesici-delici alet: İğne kapağı kapatılmaz, delinmez tıbbi atık kutusuna atılır"],"note":"Biyolojik risk levhası sarı zemin üzerine siyah biyotehlike işaretidir."}],"map":{"t":"Biyolojik Riskler","c":[{"t":"Risk Grupları","c":[{"t":"Grup 1: Hastalık yok"},{"t":"Grup 2: Yayılmaz, tedavi var"},{"t":"Grup 3: Ağır, tedavi var (TBC, HBV)"},{"t":"Grup 4: Ağır, tedavi YOK (Ebola)"}]},{"t":"Yasal Süreler","c":[{"t":"Ön bildirim: 30 gün önce"},{"t":"Kayıt: 15 yıl / 40 yıl"},{"t":"Ücretsiz aşılama (İşveren)"}]},{"t":"Korunma","c":[{"t":"BSL 1–4 · HEPA · Negatif basınç"},{"t":"Delici atık kutusu · El hijyeni"},{"t":"Biyotehlike uyarı işareti"}]}]},"cards":[{"f":"Etkili korunma veya tedavisi bulunmayan en tehlikeli biyolojik risk grubu hangisidir?","b":"Grup 4 (ör. Ebola, Marburg, KKKA)."},{"f":"Grup 2, 3 ve 4 biyolojik etkenlerin ilk kullanımında bildirim süresi nedir?","b":"İşin başlamasından en az 30 gün önce."},{"f":"Grup 3 ve 4 maruziyet kayıtları standart olarak kaç yıl saklanır?","b":"En az 15 yıl (kalıcı/gizli enfeksiyonlarda 40 yıl)."},{"f":"Şarbon, Tüberküloz ve Hepatit B hangi risk grubundadır?","b":"Grup 3."},{"f":"Kullanılmış enjektör iğnesine neden kapağı geri takılmamalıdır?","b":"İğne batmasıyla kan yoluyla bulaşan enfeksiyon (HBV, HCV, HIV) riski en çok kapak kapatırken oluşur."},{"f":"Havalandırma sistemlerinde mikroorganizmaları tutan yüksek verimli filtre nedir?","b":"HEPA filtre."}],"match":[{"l":"Hastalık yapma ihtimali yok","r":"Grup 1"},{"l":"Topluma yayılmaz, tedavi var","r":"Grup 2"},{"l":"Ağır hastalık, tedavi/aşı var","r":"Grup 3 (HBV, TBC)"},{"l":"Ağır hastalık, tedavi YOK","r":"Grup 4 (Ebola, KKKA)"},{"l":"Bakanlık ön bildirim süresi","r":"En az 30 gün önce"},{"l":"Standart Grup 3–4 kayıt süresi","r":"En az 15 yıl"},{"l":"Gizli/kalıcı enfeksiyon kaydı","r":"En az 40 yıl"},{"l":"Hava filtrasyonu","r":"HEPA filtre + Negatif basınç"}],"caseStages":[{"title":"Mikrobiyoloji Laboratuvarı Açılışı","desc":"Yeni kurulan laboratuvarda Grup 3 biyolojik etkenlerle tanı çalışması başlatılacaktır.","opts":[{"t":"İşe başlamadan en az 30 gün önce Bakanlığa bildirim yapılır; BSL-3 negatif basınç, HEPA filtre ve aşılama sağlanır.","pts":10,"fb":"Doğru! Yönetmelik gereği Grup 2–4 ilk kullanımında 30 gün ön bildirim ve uygun BSL şarttır."},{"t":"Çalışmaya başlanıp 6 ay sonra bildirim yapılabilir.","pts":0,"fb":"Hatalı: Bildirim işin başlamasından en az 30 gün ÖNCE yapılmalıdır."},{"t":"Sadece eldiven takmak BSL-3 için yeterlidir.","pts":0,"fb":"Hatalı: Grup 3'te biyogüvenlik kabini ve kontrollü havalandırma zorunludur."}]},{"title":"Sağlık Çalışanında İğne Batması","desc":"Bir hemşire kan aldıktan sonra iğnenin kapağını iki eliyle kapatmaya çalışırken eline iğne batmıştır.","opts":[{"t":"Bölge su ve sabunla yıkanır (sıkmadan), işyeri hekimine/enfeksiyon kontrolüne hemen bildirilip Hepatit B/C/HIV maruziyet sonrası profilaksi ve takip başlatılır.","pts":10,"fb":"Doğru! Ayrıca kapağı geri kapatma alışkanlığı yasaklanıp delici atık kutusu başucunda bulundurulmalıdır."},{"t":"Küçük bir batma olduğu için bildirmeye gerek yoktur.","pts":0,"fb":"Çok tehlikeli! Kan yoluyla bulaşan patojenlerde ilk saatlerdeki profilaksi hayat kurtarır."},{"t":"Yara çamaşır suyuyla ovulup kanatılmalıdır.","pts":0,"fb":"Hatalı: Aşındırıcı kimyasal doku hasarını ve bulaşma riskini artırır."}]},{"title":"Atık Su ve Hayvancılık Sektörü","desc":"Atık su arıtma tesisinde çalışan işçilerde tetanoz ve Hepatit A/B riski belirlenmiştir.","opts":[{"t":"Bağışıklığı olmayan çalışanlara işveren tarafından ücretsiz aşılama sunulmalı, yıkanma/duş ve iş kıyafeti ayrımı sağlanmalıdır.","pts":10,"fb":"Doğru! Biyolojik risklerde aşılama ve hijyen tesisleri işverenin yasal sorumluluğudur."},{"t":"Aşı ücretleri çalışanların maaşından kesilir.","pts":0,"fb":"Hatalı: 6331 gereği hiçbir İSG/aşılama maliyeti çalışana yansıtılamaz."},{"t":"İş kıyafetleri çalışanların evlerinde diğer çamaşırlarla yıkanır.","pts":0,"fb":"Hatalı: Kontamine iş kıyafetleri eve götürülmemeli, işyerinde ayrı temizlenmelidir."}]}],"quiz":[{"q":"İnsanda ağır hastalıklara yol açan, topluma yayılma riski yüksek olan ve etkili korunma veya tedavisi BULUNMAYAN etkenler hangi gruptadır?","o":["Grup 1","Grup 2","Grup 3","Grup 4","Grup 5"],"a":3,"w":"Etkili korunma/tedavisi olmayan yüksek riskli etkenler Grup 4'tür."},{"q":"Grup 2, Grup 3 ve Grup 4 biyolojik etkenlerin ilk kez kullanımında Bakanlığa en az kaç gün önce ön bildirim yapılır?","o":["3 gün","7 gün","15 gün","30 gün","60 gün"],"a":3,"w":"İşin başlamasından en az 30 gün önce ön bildirim yapılır."},{"q":"Grup 3 ve 4 biyolojik etkenlere maruz kalan çalışanların listesi standart olarak en az kaç yıl saklanır?","o":["2 yıl","5 yıl","10 yıl","15 yıl","50 yıl"],"a":3,"w":"Standart saklama süresi en az 15 yıl; kalıcı/gizli enfeksiyonlarda 40 yıldır."},{"q":"Aşağıdakilerden hangisi Grup 3 biyolojik etkenlere örnektir?","o":["Ebola virüsü","Tüberküloz (Mycobacterium tuberculosis) ve Hepatit B","Ekmek mayası","Kırım-Kongo Kanamalı Ateşi","Marburg virüsü"],"a":1,"w":"Tüberküloz ve Hepatit B etkili korunma/tedavisi olan ağır Grup 3 etkenlerdir."},{"q":"Sağlık çalışanlarında kesici-delici alet yaralanmasını önlemek için en doğru kural hangisidir?","o":["Kullanılmış iğnenin kapağını iki elle kapatmak","İğneyi kapağını kapatmadan doğrudan delinmez tıbbi atık kutusuna atmak","İğneyi normal çöp poşetine atmak","İğneyi elle büküp kırmak","İğneyi yıkayıp tekrar kullanmak"],"a":1,"w":"İğne kapağı asla geri kapatılmaz."},{"q":"Biyolojik etkenlere maruziyet riskinde etkili aşısı bulunan hastalıklarda aşılama maliyeti kime aittir?","o":["Çalışana","İşverene","Sendikaya","Belediyeye","Yarı yarıya paylaşılır"],"a":1,"w":"Tüm İSG ve aşılama maliyeti işverene aittir."},{"q":"Biyogüvenlik laboratuvarlarında mikroorganizma içeren aerosollerin dış ortama kaçışını engellemek için hangi basınç ve filtre uygulanır?","o":["Pozitif basınç + kaba filtre","Negatif basınç + HEPA filtre","Sadece açık pencere","Yüksek sıcaklık","Ses bariyeri"],"a":1,"w":"Negatif basınç dışarı sızıntıyı önler, HEPA filtre mikroorganizmaları tutar."},{"q":"Kalıcı veya gizli enfeksiyona neden olabilen biyolojik etken maruziyet kayıtları en az kaç yıl saklanmalıdır?","o":["5 yıl","10 yıl","15 yıl","25 yıl","40 yıl"],"a":4,"w":"Uzun kuluçka/gizli enfeksiyonlarda kayıtlar en az 40 yıl saklanır."},{"q":"İnsanda hastalığa yol açma ihtimali bulunmayan biyolojik etkenler hangi gruptadır?","o":["Grup 1","Grup 2","Grup 3","Grup 4","Grup 0"],"a":0,"w":"Grup 1 insanda hastalık yapma ihtimali olmayan etkenlerdir."},{"q":"Aşağıdakilerden hangisi biyolojik etkenlerin başlıca bulaşma yollarından biridir?","o":["Yalnızca gürültü","Solunum (aerosol), kan/vücut sıvısı (parenteral), temas ve sindirim","Yalnızca titreşim","Yalnızca aydınlatma","Yalnızca manyetik alan"],"a":1,"w":"Biyolojik etkenler solunum, kan/parenteral, deri/mukoza teması ve sindirimle bulaşır."}],"cheatsheet":[["Grup 1 / 2","Grup 1: Hastalık yapmaz · Grup 2: Hastalık yapar, topluma yayılmaz, tedavi var"],["Grup 3 / 4","Grup 3: Ağır, tedavi var (HBV, TBC, Şarbon) · Grup 4: Ağır, tedavi YOK (Ebola, KKKA)"],["Bildirim & Kayıt","Grup 2–4 ilk kullanım: 30 gün önce bildirim · Kayıtlar: 15 yıl (gizli/kalıcı: 40 yıl)"],["Korunma","BSL 1–4 · HEPA · Negatif basınç · Ücretsiz aşılama · İğne kapağı kapatılmaz"]],"labTitle":"Biyolojik Risk Grubu & BSL Karar Laboratuvarı","labDesc":"Patojen özelliklerine göre Risk Grubu (1–4), BSL düzeyi, bildirim ve kayıt süresi belirleyici"};
+const DATA = {"weekNum":11,"title":"Biyolojik Riskler","subtitle":"Grup 1–4 biyolojik etken sınıflandırması, bulaşma yolları, BSL 1–4, aşılama ve bildirimler","kpis":[{"v":"Grup 1 – 4","l":"Biyolojik Risk Sınıfları"},{"v":"30 Gün Önce","l":"Grup 2–4 Bakanlık Bildirimi"},{"v":"BSL 1 – 4","l":"Biyogüvenlik Düzeyleri"},{"v":"15 / 40 Yıl","l":"Maruziyet Kayıt Saklama"}],"overview":"Biyolojik risk etmenleri; sağlık, laboratuvar, tarım, hayvancılık, gıda ve atık yönetimi sektörlerinde enfeksiyon, alerji veya toksisiteye yol açan mikroorganizmalardır. Bu haftada Biyolojik Etkenlere Maruziyet Risklerinin Önlenmesi Hakkında Yönetmelik kapsamındaki 4 Risk Grubunu, bulaşma yollarını, biyogüvenlik düzeylerini (BSL 1–4), 30 gün öncesi Bakanlık bildirimini ve aşılama/kayıt yükümlülüklerini inceliyoruz.","sources":[{"id":1,"kind":"law","title":"Biyolojik Etkenlere Maruziyet Risklerinin Önlenmesi Hakkında Yönetmelik","text":["Grup 1: İnsanda hastalığa yol açma ihtimali bulunmayan etkenler. Grup 2: İnsanda hastalığa neden olabilen, çalışanlara zarar verebilecek ancak topluma yayılma olasılığı olmayan, genellikle etkili korunma veya tedavi imkânı bulunan etkenler.","Grup 3: İnsanda ağır hastalıklara neden olan, çalışanlar için ciddi tehlike oluşturan, topluma yayılma riski bulunabilen ancak genellikle etkili korunma veya tedavi imkânı olan etkenler (ör. tüberküloz, şarbon, Hepatit B/C, HIV).","Grup 4: İnsanda ağır hastalıklara neden olan, çalışanlar için ciddi tehlike oluşturan, topluma yayılma riski yüksek olan ve etkili korunma veya tedavi yöntemi bulunmayan etkenler (ör. Ebola, Kırım-Kongo Kanamalı Ateşi, Marburg)."]},{"id":2,"kind":"law","title":"Bakanlık Bildirimi, Aşılama, Kayıt ve Biyogüvenlik","text":["Grup 2, Grup 3 ve Grup 4 biyolojik etkenlerin ilk kez kullanımında işin başlamasından en az 30 gün önce Çalışma ve Sosyal Güvenlik Bakanlığı'na (ilgili birime) ön bildirim yapılır.","Grup 3 ve Grup 4 biyolojik etkenlere maruz kalan çalışanların listesi maruziyetin sona ermesinden sonra en az 15 yıl; kalıcı/gizli enfeksiyon veya uzun kuluçka süreli hastalıklarda (ör. Hepatit B/C) en az 40 yıl saklanır.","İşveren, bağışıklığı olmayan çalışanlara etkili aşısı bulunan etkenler (Hepatit B, tetanoz vb.) için ücretsiz aşılama imkânı sunmakla yükümlüdür. Kesici-delici alet yaralanmalarında iğne kapağı asla geri kapatılmaz, sarı/tıbbi delici atık kutusuna atılır."]}],"kb":[{"q":"Grup 3 ve Grup 4 biyolojik etkenler arasındaki temel fark nedir?","a":"Her ikisi de ağır hastalık ve ciddi tehlike oluşturur; ancak Grup 3'te genellikle etkili korunma veya tedavi vardır, Grup 4'te (ör. Ebola) etkili korunma veya tedavi yöntemi yoktur ve topluma yayılma riski yüksektir [1]."},{"q":"Grup 2, 3 ve 4 biyolojik etkenlerin ilk kullanımında Bakanlığa kaç gün önce bildirim yapılır?","a":"İşin başlamasından en az 30 gün önce ön bildirim yapılması zorunludur [2]."},{"q":"Biyolojik etken maruziyet kayıtları kaç yıl saklanır?","a":"Grup 3 ve 4 maruziyet kayıtları en az 15 yıl; kalıcı, gizli veya uzun kuluçka dönemli enfeksiyonlara yol açabilenlerde en az 40 yıl saklanır [2]."},{"q":"Çalışanlara yapılan Hepatit B ve tetanoz aşılarının maliyeti kime aittir?","a":"6331 ve Biyolojik Etkenler Yönetmeliği uyarınca tüm aşılama ve sağlık gözetimi maliyeti işverene aittir; çalışana yansıtılamaz [2]."}],"audio":[{"s":"Bölüm 1 · Biyolojik Etkenlerin Tanımı ve 4 Risk Grubu","dur":"01:30","mp3":"ses/S00.mp3","t":"Merhaba arkadaşlar, on birinci haftamıza hoş geldiniz. Bu hafta mikroorganizmalar, hücre kültürleri ve insan endoparazitlerini kapsayan biyolojik risk etmenlerini inceliyoruz. Biyolojik Etkenlere Maruziyet Risklerinin Önlenmesi Hakkında Yönetmelik, enfeksiyon risk düzeyine göre dört grup tanımlar. Grup bir insanda hastalık olasılığı olmayan etkenlerdir. Grup iki hastalık yapabilir ancak yayılma riski düşüktür ve tedavisi vardır. Grup üç ağır hastalık yapar ama genellikle etkili korunma veya tedavisi bulunur. Grup dört ise Ebola ve Kırım Kongo gibi ağır hastalığa yol açan, hızla yayılan ve etkili korunma ya da tedavisi olmayan en tehlikeli gruptur."},{"s":"Bölüm 2 · Biyogüvenlik Düzeyleri (BSL 1–4) ve Mühendislik","dur":"01:25","mp3":"ses/S01.mp3","t":"Laboratuvar ve sağlık tesislerinde biyolojik risk grubuna paralel olarak dört biyogüvenlik düzeyi yani BSL uygulanır. Özellikle BSL üç ve BSL dört laboratuvarlarında kritik bir mühendislik kuralı vardır: çalışma alanı çevreye göre negatif basınç altında tutulur, böylece hava içeriden dışarıya sızmaz ve egzoz havası HEPA filtrelerden geçirilerek dışarı verilir. BSL dörtte bunlara ek olarak çift kapılı otoklav ve pozitif basınçlı tam koruyucu giysiler zorunludur."},{"s":"Bölüm 3 · Sağlık Çalışanlarında Kesici-Delici Alet Güvenliği","dur":"01:20","mp3":"ses/S02.mp3","t":"Sağlık sektöründe Hepatit B, Hepatit C ve HIV bulaşmasının en sık yolu kontamine enjektör iğnesi batmasıdır. Burada altın kural şudur: kullanılmış enjektör iğnelerinin plastik kapağı kesinlikle elle yeniden kapatılmaz, bükülmez veya kırılmaz. İğneler kullanıldıktan hemen sonra çalışma noktasındaki delinmeye dayanıklı, sarı renkli kesici-delici tıbbi atık kutusuna atılır."},{"s":"Bölüm 4 · Bakanlığa 30 Gün Önceden Bildirim Yükümlülüğü","dur":"01:15","mp3":"ses/S03.mp3","t":"Yönetmelik ciddi biyolojik etkenlerle çalışmaya başlamadan önce devlet gözetimini zorunlu kılar. İşveren; Grup iki, Grup üç veya Grup dört biyolojik etkenlerin ilk kez kullanımında, işe başlamadan en az otuz gün önce Çalışma ve İş Kurumu İl Müdürlüğü'ne ön bildirimde bulunmak zorundadır. Ayrıca her yeni Grup dört etkenin kullanımında bu bildirim tekrarlanır."},{"s":"Bölüm 5 · Ücretsiz Aşılama ve Hijyen Kuralları","dur":"01:20","mp3":"ses/S04.mp3","t":"Etkili aşısı bulunan bir biyolojik etkene maruziyet riski varsa işveren, bağışıklığı bulunmayan çalışanlara aşıyı ücretsiz olarak temin etmek ve aşılanmanın yararları ile sakıncaları hakkında bilgilendirme yapmak zorundadır. Çalışma alanlarında yeme, içme ve sigara kesinlikle yasaktır; koruyucu giysiler normal kıyafetlerden ayrı yerlerde saklanır ve dekontamine edilir."},{"s":"Bölüm 6 · Maruziyet Listesi ve 15–40 Yıl Kayıt Saklama","dur":"01:20","mp3":"ses/S05.mp3","t":"İşveren, Grup üç ve Grup dört biyolojik etkenlere maruz kalan çalışanların listesini, yapılan işin türünü ve maruziyet kayıtlarını tutmak zorundadır. Bu kayıtlar maruziyet sona erdikten sonra en az on beş yıl saklanır. Ancak kalıcı veya gizli enfeksiyona, uzun kuluçka süresine veya kansere yol açabilen etkenlerde bu saklama süresi kırk yıla kadar uzar."}],"slides":[{"kick":"ISG 4003 · 11. Hafta","title":"Biyolojik Etken Risk Grupları (1–4)","items":["Grup 1: İnsanda hastalık ihtimali yok","Grup 2: Hastalık yapar, topluma yayılmaz, tedavi/korunma var","Grup 3: Ağır hastalık, yayılma riski var, etkili tedavi/korunma var (TBC, HBV, Şarbon)","Grup 4: Ağır hastalık, yüksek yayılma, etkili tedavi/korunma YOK (Ebola, KKKA)"],"note":"Risk grubu yükseldikçe biyogüvenlik düzeyi (BSL 1 → BSL 4) ve negatif basınç artar.","mp3":"ses/S00.mp3"},{"kick":"Yükümlülükler","title":"Ön Bildirim, Aşılama, Atık ve Kayıt Saklama","items":["Grup 2–4 ilk kullanımında en az 30 gün önce Bakanlık bildirimi","Etkili aşısı varsa (Hepatit B, Tetanoz) işveren ücretsiz sağlamak zorunda","Grup 3–4 kayıtları: En az 15 yıl · Kalıcı/gizli enfeksiyon: 40 yıl","Kesici-delici alet: İğne kapağı kapatılmaz, delinmez tıbbi atık kutusuna atılır"],"note":"Biyolojik risk levhası sarı zemin üzerine siyah biyotehlike işaretidir.","mp3":"ses/S03.mp3"}],"map":{"t":"Biyolojik Riskler","c":[{"t":"Risk Grupları","c":[{"t":"Grup 1: Hastalık yok"},{"t":"Grup 2: Yayılmaz, tedavi var"},{"t":"Grup 3: Ağır, tedavi var (TBC, HBV)"},{"t":"Grup 4: Ağır, tedavi YOK (Ebola)"}]},{"t":"Yasal Süreler","c":[{"t":"Ön bildirim: 30 gün önce"},{"t":"Kayıt: 15 yıl / 40 yıl"},{"t":"Ücretsiz aşılama (İşveren)"}]},{"t":"Korunma","c":[{"t":"BSL 1–4 · HEPA · Negatif basınç"},{"t":"Delici atık kutusu · El hijyeni"},{"t":"Biyotehlike uyarı işareti"}]}]},"cards":[{"f":"Etkili korunma veya tedavisi bulunmayan en tehlikeli biyolojik risk grubu hangisidir?","b":"Grup 4 (ör. Ebola, Marburg, KKKA)."},{"f":"Grup 2, 3 ve 4 biyolojik etkenlerin ilk kullanımında bildirim süresi nedir?","b":"İşin başlamasından en az 30 gün önce."},{"f":"Grup 3 ve 4 maruziyet kayıtları standart olarak kaç yıl saklanır?","b":"En az 15 yıl (kalıcı/gizli enfeksiyonlarda 40 yıl)."},{"f":"Şarbon, Tüberküloz ve Hepatit B hangi risk grubundadır?","b":"Grup 3."},{"f":"Kullanılmış enjektör iğnesine neden kapağı geri takılmamalıdır?","b":"İğne batmasıyla kan yoluyla bulaşan enfeksiyon (HBV, HCV, HIV) riski en çok kapak kapatırken oluşur."},{"f":"Havalandırma sistemlerinde mikroorganizmaları tutan yüksek verimli filtre nedir?","b":"HEPA filtre."}],"match":[{"l":"Hastalık yapma ihtimali yok","r":"Grup 1"},{"l":"Topluma yayılmaz, tedavi var","r":"Grup 2"},{"l":"Ağır hastalık, tedavi/aşı var","r":"Grup 3 (HBV, TBC)"},{"l":"Ağır hastalık, tedavi YOK","r":"Grup 4 (Ebola, KKKA)"},{"l":"Bakanlık ön bildirim süresi","r":"En az 30 gün önce"},{"l":"Standart Grup 3–4 kayıt süresi","r":"En az 15 yıl"},{"l":"Gizli/kalıcı enfeksiyon kaydı","r":"En az 40 yıl"},{"l":"Hava filtrasyonu","r":"HEPA filtre + Negatif basınç"}],"caseStages":[{"title":"Mikrobiyoloji Laboratuvarı Açılışı","desc":"Yeni kurulan laboratuvarda Grup 3 biyolojik etkenlerle tanı çalışması başlatılacaktır.","opts":[{"t":"İşe başlamadan en az 30 gün önce Bakanlığa bildirim yapılır; BSL-3 negatif basınç, HEPA filtre ve aşılama sağlanır.","pts":10,"fb":"Doğru! Yönetmelik gereği Grup 2–4 ilk kullanımında 30 gün ön bildirim ve uygun BSL şarttır."},{"t":"Çalışmaya başlanıp 6 ay sonra bildirim yapılabilir.","pts":0,"fb":"Hatalı: Bildirim işin başlamasından en az 30 gün ÖNCE yapılmalıdır."},{"t":"Sadece eldiven takmak BSL-3 için yeterlidir.","pts":0,"fb":"Hatalı: Grup 3'te biyogüvenlik kabini ve kontrollü havalandırma zorunludur."}]},{"title":"Sağlık Çalışanında İğne Batması","desc":"Bir hemşire kan aldıktan sonra iğnenin kapağını iki eliyle kapatmaya çalışırken eline iğne batmıştır.","opts":[{"t":"Bölge su ve sabunla yıkanır (sıkmadan), işyeri hekimine/enfeksiyon kontrolüne hemen bildirilip Hepatit B/C/HIV maruziyet sonrası profilaksi ve takip başlatılır.","pts":10,"fb":"Doğru! Ayrıca kapağı geri kapatma alışkanlığı yasaklanıp delici atık kutusu başucunda bulundurulmalıdır."},{"t":"Küçük bir batma olduğu için bildirmeye gerek yoktur.","pts":0,"fb":"Çok tehlikeli! Kan yoluyla bulaşan patojenlerde ilk saatlerdeki profilaksi hayat kurtarır."},{"t":"Yara çamaşır suyuyla ovulup kanatılmalıdır.","pts":0,"fb":"Hatalı: Aşındırıcı kimyasal doku hasarını ve bulaşma riskini artırır."}]},{"title":"Atık Su ve Hayvancılık Sektörü","desc":"Atık su arıtma tesisinde çalışan işçilerde tetanoz ve Hepatit A/B riski belirlenmiştir.","opts":[{"t":"Bağışıklığı olmayan çalışanlara işveren tarafından ücretsiz aşılama sunulmalı, yıkanma/duş ve iş kıyafeti ayrımı sağlanmalıdır.","pts":10,"fb":"Doğru! Biyolojik risklerde aşılama ve hijyen tesisleri işverenin yasal sorumluluğudur."},{"t":"Aşı ücretleri çalışanların maaşından kesilir.","pts":0,"fb":"Hatalı: 6331 gereği hiçbir İSG/aşılama maliyeti çalışana yansıtılamaz."},{"t":"İş kıyafetleri çalışanların evlerinde diğer çamaşırlarla yıkanır.","pts":0,"fb":"Hatalı: Kontamine iş kıyafetleri eve götürülmemeli, işyerinde ayrı temizlenmelidir."}]}],"quiz":[{"q":"İnsanda ağır hastalıklara yol açan, topluma yayılma riski yüksek olan ve etkili korunma veya tedavisi BULUNMAYAN etkenler hangi gruptadır?","o":["Grup 1","Grup 2","Grup 3","Grup 4","Grup 5"],"a":3,"w":"Etkili korunma/tedavisi olmayan yüksek riskli etkenler Grup 4'tür."},{"q":"Grup 2, Grup 3 ve Grup 4 biyolojik etkenlerin ilk kez kullanımında Bakanlığa en az kaç gün önce ön bildirim yapılır?","o":["3 gün","7 gün","15 gün","30 gün","60 gün"],"a":3,"w":"İşin başlamasından en az 30 gün önce ön bildirim yapılır."},{"q":"Grup 3 ve 4 biyolojik etkenlere maruz kalan çalışanların listesi standart olarak en az kaç yıl saklanır?","o":["2 yıl","5 yıl","10 yıl","15 yıl","50 yıl"],"a":3,"w":"Standart saklama süresi en az 15 yıl; kalıcı/gizli enfeksiyonlarda 40 yıldır."},{"q":"Aşağıdakilerden hangisi Grup 3 biyolojik etkenlere örnektir?","o":["Ebola virüsü","Tüberküloz (Mycobacterium tuberculosis) ve Hepatit B","Ekmek mayası","Kırım-Kongo Kanamalı Ateşi","Marburg virüsü"],"a":1,"w":"Tüberküloz ve Hepatit B etkili korunma/tedavisi olan ağır Grup 3 etkenlerdir."},{"q":"Sağlık çalışanlarında kesici-delici alet yaralanmasını önlemek için en doğru kural hangisidir?","o":["Kullanılmış iğnenin kapağını iki elle kapatmak","İğneyi kapağını kapatmadan doğrudan delinmez tıbbi atık kutusuna atmak","İğneyi normal çöp poşetine atmak","İğneyi elle büküp kırmak","İğneyi yıkayıp tekrar kullanmak"],"a":1,"w":"İğne kapağı asla geri kapatılmaz."},{"q":"Biyolojik etkenlere maruziyet riskinde etkili aşısı bulunan hastalıklarda aşılama maliyeti kime aittir?","o":["Çalışana","İşverene","Sendikaya","Belediyeye","Yarı yarıya paylaşılır"],"a":1,"w":"Tüm İSG ve aşılama maliyeti işverene aittir."},{"q":"Biyogüvenlik laboratuvarlarında mikroorganizma içeren aerosollerin dış ortama kaçışını engellemek için hangi basınç ve filtre uygulanır?","o":["Pozitif basınç + kaba filtre","Negatif basınç + HEPA filtre","Sadece açık pencere","Yüksek sıcaklık","Ses bariyeri"],"a":1,"w":"Negatif basınç dışarı sızıntıyı önler, HEPA filtre mikroorganizmaları tutar."},{"q":"Kalıcı veya gizli enfeksiyona neden olabilen biyolojik etken maruziyet kayıtları en az kaç yıl saklanmalıdır?","o":["5 yıl","10 yıl","15 yıl","25 yıl","40 yıl"],"a":4,"w":"Uzun kuluçka/gizli enfeksiyonlarda kayıtlar en az 40 yıl saklanır."},{"q":"İnsanda hastalığa yol açma ihtimali bulunmayan biyolojik etkenler hangi gruptadır?","o":["Grup 1","Grup 2","Grup 3","Grup 4","Grup 0"],"a":0,"w":"Grup 1 insanda hastalık yapma ihtimali olmayan etkenlerdir."},{"q":"Aşağıdakilerden hangisi biyolojik etkenlerin başlıca bulaşma yollarından biridir?","o":["Yalnızca gürültü","Solunum (aerosol), kan/vücut sıvısı (parenteral), temas ve sindirim","Yalnızca titreşim","Yalnızca aydınlatma","Yalnızca manyetik alan"],"a":1,"w":"Biyolojik etkenler solunum, kan/parenteral, deri/mukoza teması ve sindirimle bulaşır."}],"cheatsheet":[["Grup 1 / 2","Grup 1: Hastalık yapmaz · Grup 2: Hastalık yapar, topluma yayılmaz, tedavi var"],["Grup 3 / 4","Grup 3: Ağır, tedavi var (HBV, TBC, Şarbon) · Grup 4: Ağır, tedavi YOK (Ebola, KKKA)"],["Bildirim & Kayıt","Grup 2–4 ilk kullanım: 30 gün önce bildirim · Kayıtlar: 15 yıl (gizli/kalıcı: 40 yıl)"],["Korunma","BSL 1–4 · HEPA · Negatif basınç · Ücretsiz aşılama · İğne kapağı kapatılmaz"]],"labTitle":"Biyolojik Risk Grubu & BSL Karar Laboratuvarı","labDesc":"Patojen özelliklerine göre Risk Grubu (1–4), BSL düzeyi, bildirim ve kayıt süresi belirleyici"};
 
 const TOOLS = [
   {k:"lab", l:"Uygulama Lab", ic:"i-lab", c:"--t-lab", feat:1},
   {k:"case", l:"Vaka Oyunu", ic:"i-case", c:"--t-case", feat:1},
   {k:"match", l:"Eşleştirme", ic:"i-match", c:"--t-match", feat:1},
   {k:"quiz", l:"Sınav ("+DATA.quiz.length+" Soru)", ic:"i-quiz", c:"--t-quiz", feat:1},
-  {k:"audio", l:"Sesli Özet", ic:"i-audio", c:"--t-audio"},
+  {k:"video", l:"Video Özeti", ic:"i-video", c:"--t-slide", feat:1},
+  {k:"audio", l:"Sesli Anlatım", ic:"i-audio", c:"--t-audio"},
   {k:"slides", l:"Sunum ("+DATA.slides.length+")", ic:"i-slide", c:"--t-slide"},
   {k:"cards", l:"Bilgi Kartları", ic:"i-cards", c:"--t-cards"},
   {k:"map", l:"Zihin Haritası", ic:"i-map", c:"--t-map"},
@@ -312,7 +314,8 @@ const ITEMS = [
   {id:"case", k:"case", title:DATA.title + " · Vaka Simülasyonu", meta:DATA.caseStages.length + " aşamalı karar oyunu"},
   {id:"match", k:"match", title:"Kavram & Mevzuat Eşleştirme", meta:DATA.match.length + " eşleştirme alıştırması"},
   {id:"quiz", k:"quiz", title:"ISG 4003 · " + DATA.weekNum + ". Hafta Sınavı", meta:DATA.quiz.length + " soru · Çalışma / Sınav modu"},
-  {id:"audio", k:"audio", title:"Sesli Ders Özeti (Podcast)", meta:DATA.audio.length + " bölüm · Türkçe seslendirme"},
+  {id:"video", k:"video", title:"Sesli Video Özeti", meta:DATA.slides.length + " slayt · Doğal Türkçe MP3 senkronlu"},
+  {id:"audio", k:"audio", title:"Sesli Ders Anlatımı (MP3)", meta:DATA.audio.length + " bölüm · Doğal Türkçe nöral ses"},
   {id:"slides", k:"slides", title:"Haftalık Ders Sunumu", meta:DATA.slides.length + " slayt · Konuşmacı notlu"},
   {id:"cards", k:"cards", title:"Hızlı Tekrar Bilgi Kartları", meta:DATA.cards.length + " kart · Ustalık takipli"},
   {id:"map", k:"map", title:"Kavram & Mevzuat Haritası", meta:"Aranabilir etkileşimli zihin haritası"},
@@ -435,6 +438,7 @@ function renderChatIntro(){
       <div class="ov-stats">${DATA.kpis.map(k => `<div class="ov-stat"><b>${esc(k.v)}</b><span>${esc(k.l)}</span></div>`).join("")}</div>
       <div class="row" style="margin:10px 0 14px">
         <button class="btn accent sm" data-open="lab">${ic("i-lab")}Uygulama Lab</button>
+        <button class="btn sm" data-open="video">${ic("i-video")}Sesli Video Özeti</button>
         <button class="btn sm" data-open="case">${ic("i-case")}Vaka Oyunu</button>
         <button class="btn sm" data-open="quiz">${ic("i-quiz")}Sınavı Başlat (${DATA.quiz.length} Soru)</button>
         <button class="btn sm" data-open="slides">${ic("i-slide")}Sunum</button>
@@ -672,61 +676,260 @@ function openQuiz(){
   render();
 }
 
-/* Stüdyo 5: Sesli Özet (Podcast) */
+/* Stüdyo 5: Sesli Ders Anlatımı (Gerçek Doğal Türkçe MP3) */
 function openAudio(){
   markDone("audio");
-  let idx = 0, playing = false;
-  function speakCur(){
-    if(!window.speechSynthesis){ toast("Tarayıcınız sesli okumayı desteklemiyor."); return; }
-    speechSynthesis.cancel();
-    if(idx >= DATA.audio.length){ playing = false; render(); return; }
-    const u = new SpeechSynthesisUtterance(DATA.audio[idx].t);
-    u.lang = "tr-TR"; u.rate = 1.02;
-    u.onend = () => { if(playing){ idx++; if(idx < DATA.audio.length){ render(); speakCur(); } else { playing = false; render(); } } };
-    speechSynthesis.speak(u);
+  let idx = 0, rate = 1.0, audioEl = null;
+  const fmtTime = sec => {
+    if(!isFinite(sec) || sec < 0) return "00:00";
+    const m = Math.floor(sec / 60), s = Math.floor(sec % 60);
+    return String(m).padStart(2,"0") + ":" + String(s).padStart(2,"0");
+  };
+  function stopAudio(){
+    if(audioEl){ try{ audioEl.pause(); audioEl.src = ""; }catch(e){} audioEl = null; }
   }
-  onCloseViewer = () => { playing = false; if(window.speechSynthesis) speechSynthesis.cancel(); };
-  function render(){
+  onCloseViewer = () => stopAudio();
+
+  function loadAndPlay(autoPlay){
+    stopAudio();
+    const track = DATA.audio[idx];
+    if(!track) return;
+    audioEl = new Audio(track.mp3);
+    audioEl.playbackRate = rate;
+    const playBtn = $("#auToggle"), bar = $("#auRange"), curEl = $("#auCur"), durEl = $("#auDur"), statusEl = $("#auStatus");
+    const syncBtn = () => { if(playBtn) playBtn.textContent = (audioEl && !audioEl.paused) ? "⏸ Duraklat" : "▶ Dinle"; };
+    audioEl.addEventListener("loadedmetadata", () => {
+      if(durEl) durEl.textContent = fmtTime(audioEl.duration);
+      if(bar) bar.max = Math.floor(audioEl.duration || 100);
+    });
+    audioEl.addEventListener("timeupdate", () => {
+      if(curEl) curEl.textContent = fmtTime(audioEl.currentTime);
+      if(bar && isFinite(audioEl.duration) && audioEl.duration > 0){
+        bar.max = Math.floor(audioEl.duration);
+        bar.value = Math.floor(audioEl.currentTime);
+      }
+    });
+    audioEl.addEventListener("play", () => { syncBtn(); if(statusEl) statusEl.textContent = "Çalıyor · Doğal Türkçe Nöral Anlatım (MP3)"; });
+    audioEl.addEventListener("pause", () => { syncBtn(); if(statusEl) statusEl.textContent = "Duraklatıldı"; });
+    audioEl.addEventListener("ended", () => {
+      if(idx < DATA.audio.length - 1){ idx++; render(true); }
+      else { syncBtn(); if(statusEl) statusEl.textContent = "Tüm bölümler tamamlandı ✓"; }
+    });
+    audioEl.addEventListener("error", () => {
+      if(statusEl) statusEl.textContent = "Ses dosyası yüklenemedi (" + track.mp3 + ")";
+    });
+    if(autoPlay){ audioEl.play().catch(() => syncBtn()); }
+    syncBtn();
+  }
+
+  function render(autoPlay = false){
+    const curTrack = DATA.audio[idx];
     openViewer({
-      title:"Sesli Ders Özeti (Podcast)", icon:"i-audio", c:"--t-audio",
-      meta:`Bölüm ${Math.min(idx+1,DATA.audio.length)} / ${DATA.audio.length} · Türkçe Seslendirme`,
-      html:`<div style="max-width:740px;margin:0 auto;display:grid;gap:12px">
-        <div class="row" style="justify-content:center;padding:12px;background:var(--surface-2);border-radius:12px">
-          <button class="btn primary" id="auToggle">${playing ? "⏸ Duraklat" : "▶ Sesli Dinle"}</button>
-          <button class="btn sm" id="auReset">Baştan Başla</button>
+      title:"Sesli Ders Anlatımı (Nöral MP3)", icon:"i-audio", c:"--t-audio",
+      meta:`Bölüm ${idx+1} / ${DATA.audio.length} · ${esc(curTrack.s)} · Doğal Türkçe Öğretim Elemanı Sesi`,
+      html:`<div style="max-width:780px;margin:0 auto;display:grid;gap:14px">
+        <div style="padding:16px;background:var(--surface-2);border:1px solid var(--line);border-radius:14px;display:grid;gap:12px">
+          <div class="row" style="justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+            <div>
+              <span class="badge accent">${esc(curTrack.s)}</span>
+              <div id="auStatus" class="small muted" style="margin-top:4px">Dinlemek için oynat tuşuna basın · Doğal Türkçe MP3</div>
+            </div>
+            <div class="row" style="gap:6px">
+              <button class="btn sm" id="auPrev" ${idx===0?"disabled":""}>⏮ Önceki</button>
+              <button class="btn primary" id="auToggle">▶ Dinle</button>
+              <button class="btn sm" id="auNext" ${idx===DATA.audio.length-1?"disabled":""}>Sonraki ⏭</button>
+            </div>
+          </div>
+          <div class="row" style="gap:10px;align-items:center">
+            <span id="auCur" class="small" style="font-family:var(--f-mono);min-width:44px">00:00</span>
+            <input id="auRange" type="range" min="0" max="100" value="0" style="flex:1;accent-color:var(--accent)">
+            <span id="auDur" class="small" style="font-family:var(--f-mono);min-width:44px">${esc(curTrack.dur || "01:30")}</span>
+          </div>
+          <div class="row" style="justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+            <span class="small muted">Oynatma Hızı:</span>
+            <div class="row" style="gap:6px">
+              ${[0.85, 1.0, 1.15, 1.25].map(r => `<button class="btn sm ${rate===r?"primary":""}" data-rate="${r}">${r}×</button>`).join("")}
+            </div>
+          </div>
         </div>
-        <div style="display:grid;gap:8px">
-          ${DATA.audio.map((line,i) => `<div data-au="${i}" style="cursor:pointer;padding:11px 14px;border-radius:11px;border:1px solid ${i===idx?"var(--accent)":"var(--line)"};background:${i===idx?"var(--accent-soft)":"var(--surface-2)"}">
-            <b style="font-size:.82rem;color:var(--accent)">${esc(line.s)}</b>
-            <p style="margin:3px 0 0">${esc(line.t)}</p>
+        <div style="display:grid;gap:9px">
+          ${DATA.audio.map((line,i) => `<div data-au="${i}" style="cursor:pointer;padding:13px 16px;border-radius:12px;border:1px solid ${i===idx?"var(--accent)":"var(--line)"};background:${i===idx?"var(--accent-soft)":"var(--surface-2)"}">
+            <div class="row" style="justify-content:space-between;margin-bottom:4px">
+              <b style="font-size:.88rem;color:var(--accent)">${i===idx?"🔊 ":""}${esc(line.s)}</b>
+              <span class="small muted" style="font-family:var(--f-mono)">${esc(line.dur || "")}</span>
+            </div>
+            <p style="margin:0;line-height:1.6">${esc(line.t)}</p>
           </div>`).join("")}
         </div>
       </div>`
     });
+    loadAndPlay(autoPlay);
     $("#auToggle").onclick = () => {
-      if(playing){ playing = false; speechSynthesis.cancel(); render(); }
-      else { playing = true; render(); speakCur(); }
+      if(!audioEl) loadAndPlay(true);
+      else if(audioEl.paused) audioEl.play().catch(()=>{});
+      else audioEl.pause();
     };
-    $("#auReset").onclick = () => { idx = 0; playing = true; render(); speakCur(); };
-    $("#vBody").querySelectorAll("[data-au]").forEach(el => el.onclick = () => { idx = +el.dataset.au; playing = true; render(); speakCur(); });
+    $("#auPrev").onclick = () => { if(idx > 0){ idx--; render(true); } };
+    $("#auNext").onclick = () => { if(idx < DATA.audio.length - 1){ idx++; render(true); } };
+    $("#auRange").oninput = e => { if(audioEl && isFinite(audioEl.duration)) audioEl.currentTime = +e.target.value; };
+    $("#vBody").querySelectorAll("[data-rate]").forEach(b => b.onclick = () => {
+      rate = +b.dataset.rate;
+      if(audioEl) audioEl.playbackRate = rate;
+      $("#vBody").querySelectorAll("[data-rate]").forEach(x => x.classList.toggle("primary", +x.dataset.rate === rate));
+    });
+    $("#vBody").querySelectorAll("[data-au]").forEach(el => el.onclick = () => { idx = +el.dataset.au; render(true); });
   }
-  render();
+  render(false);
 }
 
-/* Stüdyo 6: Ders Sunumu */
+/* Stüdyo 5B: Sesli Video Özeti (Slayt + Gerçek MP3 Senkronlu Video Oynatıcı) */
+function openVideo(){
+  markDone("video");
+  let chIdx = 0, rate = 1.0, showSubs = true, vidAudio = null;
+  const fmt = sec => {
+    if(!isFinite(sec) || sec < 0) return "00:00";
+    return String(Math.floor(sec/60)).padStart(2,"0") + ":" + String(Math.floor(sec%60)).padStart(2,"0");
+  };
+  function stopVid(){
+    if(vidAudio){ try{ vidAudio.pause(); vidAudio.src = ""; }catch(e){} vidAudio = null; }
+  }
+  onCloseViewer = () => stopVid();
+
+  function slidesForChapter(cIdx){
+    const mp3 = DATA.audio[cIdx]?.mp3;
+    const matched = DATA.slides.filter(s => s.mp3 === mp3);
+    if(matched.length) return matched;
+    const per = Math.max(1, Math.ceil(DATA.slides.length / Math.max(1, DATA.audio.length)));
+    return DATA.slides.slice(cIdx * per, (cIdx + 1) * per).length ? DATA.slides.slice(cIdx * per, (cIdx + 1) * per) : [DATA.slides[0]];
+  }
+
+  function renderSlideVisual(sl, subText){
+    const stage = $("#vidStage");
+    if(!stage || !sl) return;
+    stage.innerHTML = `
+      <div style="display:grid;gap:10px;align-content:center;min-height:290px">
+        <span style="font:600 .78rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:#f5c22b">${esc(sl.kick || ("Bölüm " + (chIdx+1)))}</span>
+        <h2 style="font-size:clamp(1.35rem,2.4vw,1.95rem);color:#ffffff;margin:0;line-height:1.2">${esc(sl.title)}</h2>
+        ${sl.items ? `<ul style="margin:6px 0 0;padding-left:1.25rem;display:grid;gap:7px;color:#e2e8f0;font-size:.98rem;line-height:1.5">${sl.items.map(it => `<li>${esc(it)}</li>`).join("")}</ul>` : ""}
+      </div>
+      ${showSubs ? `<div style="margin-top:12px;padding:10px 14px;border-radius:10px;background:rgba(0,0,0,.58);border:1px solid rgba(255,255,255,.12);color:#f8fafc;font-size:.88rem;line-height:1.5">${esc(subText)}</div>` : ""}
+    `;
+  }
+
+  function loadChapter(autoPlay){
+    stopVid();
+    const tr = DATA.audio[chIdx];
+    const chSlides = slidesForChapter(chIdx);
+    const sentences = tr.t.split(/(?<=[.!?])\s+/).filter(Boolean);
+    let lastSubIdx = -1, lastSlIdx = -1;
+    renderSlideVisual(chSlides[0], sentences[0] || tr.t);
+
+    vidAudio = new Audio(tr.mp3);
+    vidAudio.playbackRate = rate;
+    const btn = $("#vidPlay"), bar = $("#vidBar"), cur = $("#vidCur"), dur = $("#vidDur");
+    const syncBtn = () => { if(btn) btn.textContent = (vidAudio && !vidAudio.paused) ? "⏸ Duraklat" : "▶ Videoyu Oynat"; };
+
+    vidAudio.addEventListener("loadedmetadata", () => {
+      if(dur) dur.textContent = fmt(vidAudio.duration);
+      if(bar) bar.max = Math.floor(vidAudio.duration || 100);
+    });
+    vidAudio.addEventListener("timeupdate", () => {
+      if(cur) cur.textContent = fmt(vidAudio.currentTime);
+      if(bar && isFinite(vidAudio.duration) && vidAudio.duration > 0){
+        bar.max = Math.floor(vidAudio.duration);
+        bar.value = Math.floor(vidAudio.currentTime);
+        const pct = vidAudio.currentTime / vidAudio.duration;
+        const slIdx = Math.min(chSlides.length - 1, Math.floor(pct * chSlides.length));
+        const subIdx = Math.min(sentences.length - 1, Math.floor(pct * sentences.length));
+        if(slIdx !== lastSlIdx || subIdx !== lastSubIdx){
+          lastSlIdx = slIdx; lastSubIdx = subIdx;
+          renderSlideVisual(chSlides[slIdx], sentences[subIdx] || tr.t);
+        }
+      }
+    });
+    vidAudio.addEventListener("play", syncBtn);
+    vidAudio.addEventListener("pause", syncBtn);
+    vidAudio.addEventListener("ended", () => {
+      if(chIdx < DATA.audio.length - 1){ chIdx++; render(true); }
+      else { syncBtn(); toast("Sesli Video Özeti tamamlandı ✓"); }
+    });
+    if(autoPlay) vidAudio.play().catch(() => syncBtn());
+    syncBtn();
+  }
+
+  function render(autoPlay = false){
+    const tr = DATA.audio[chIdx];
+    openViewer({
+      title:"Sesli Video Özeti", icon:"i-video", c:"--t-slide",
+      meta:`Bölüm ${chIdx+1} / ${DATA.audio.length} · ${esc(tr.s)} · Doğal Türkçe MP3`,
+      actions:`<button class="btn sm" id="vidSubBtn">${showSubs?"Altyazı: Açık":"Altyazı: Kapalı"}</button>`,
+      html:`<div style="max-width:860px;margin:0 auto;display:grid;gap:14px">
+        <div style="border-radius:16px;overflow:hidden;background:linear-gradient(135deg,#0f172a 0%,#1e293b 55%,#16243d 100%);border:1px solid #334155;box-shadow:0 12px 32px rgba(0,0,0,.28)">
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 18px;background:rgba(0,0,0,.35);border-bottom:1px solid rgba(255,255,255,.08);color:#cbd5e1;font-size:.82rem">
+            <span>🎬 ESTÜ · ${esc(MODULE_META.course)} · ${DATA.weekNum}. Hafta Video Özeti</span>
+            <span style="font-family:var(--f-mono)">Bölüm ${chIdx+1}/${DATA.audio.length}</span>
+          </div>
+          <div id="vidStage" style="padding:24px 28px;min-height:360px;display:flex;flex-direction:column;justify-content:space-between"></div>
+          <div style="padding:12px 18px;background:rgba(0,0,0,.5);border-top:1px solid rgba(255,255,255,.08);display:grid;gap:10px;color:#f8fafc">
+            <div class="row" style="gap:10px;align-items:center">
+              <span id="vidCur" class="small" style="font-family:var(--f-mono);min-width:44px">00:00</span>
+              <input id="vidBar" type="range" min="0" max="100" value="0" style="flex:1;accent-color:#f5c22b">
+              <span id="vidDur" class="small" style="font-family:var(--f-mono);min-width:44px">${esc(tr.dur||"01:25")}</span>
+            </div>
+            <div class="row" style="justify-content:space-between;flex-wrap:wrap;gap:8px">
+              <div class="row" style="gap:6px">
+                <button class="btn sm" id="vidPrev" ${chIdx===0?"disabled":""}>⏮ Önceki</button>
+                <button class="btn primary sm" id="vidPlay">▶ Videoyu Oynat</button>
+                <button class="btn sm" id="vidNext" ${chIdx===DATA.audio.length-1?"disabled":""}>Sonraki ⏭</button>
+              </div>
+              <div class="row" style="gap:5px">
+                ${[0.85,1.0,1.15,1.25].map(r=>`<button class="btn sm ${rate===r?"primary":""}" data-vrate="${r}">${r}×</button>`).join("")}
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row" style="flex-wrap:wrap;gap:6px">
+          ${DATA.audio.map((a,i)=>`<button class="btn sm ${i===chIdx?"primary":""}" data-vch="${i}">${i+1}. ${esc(a.s.replace(/^Bölüm \d+\s*·\s*/,""))}</button>`).join("")}
+        </div>
+      </div>`
+    });
+    loadChapter(autoPlay);
+    $("#vidPlay").onclick = () => {
+      if(!vidAudio) loadChapter(true);
+      else if(vidAudio.paused) vidAudio.play().catch(()=>{});
+      else vidAudio.pause();
+    };
+    $("#vidPrev").onclick = () => { if(chIdx > 0){ chIdx--; render(true); } };
+    $("#vidNext").onclick = () => { if(chIdx < DATA.audio.length - 1){ chIdx++; render(true); } };
+    $("#vidBar").oninput = e => { if(vidAudio && isFinite(vidAudio.duration)) vidAudio.currentTime = +e.target.value; };
+    $("#vidSubBtn").onclick = () => { showSubs = !showSubs; $("#vidSubBtn").textContent = showSubs ? "Altyazı: Açık" : "Altyazı: Kapalı"; loadChapter(vidAudio && !vidAudio.paused); };
+    $("#vBody").querySelectorAll("[data-vrate]").forEach(b => b.onclick = () => {
+      rate = +b.dataset.vrate; if(vidAudio) vidAudio.playbackRate = rate;
+      $("#vBody").querySelectorAll("[data-vrate]").forEach(x => x.classList.toggle("primary", +x.dataset.vrate === rate));
+    });
+    $("#vBody").querySelectorAll("[data-vch]").forEach(b => b.onclick = () => { chIdx = +b.dataset.vch; render(true); });
+  }
+  render(false);
+}
+
+/* Stüdyo 6: Ders Sunumu (12 Slayt + Bölüm Seslendirme Desteği) */
 function openSlides(){
   markDone("slides");
-  let idx = 0;
+  let idx = 0, slideAudio = null;
+  const stopSlideAudio = () => { if(slideAudio){ try{ slideAudio.pause(); slideAudio.src=""; }catch(e){} slideAudio = null; } };
+  onCloseViewer = () => stopSlideAudio();
   function render(){
+    stopSlideAudio();
     const s = DATA.slides[idx];
     openViewer({
       title:"Haftalık Ders Sunumu", icon:"i-slide", c:"--t-slide",
       meta:`Slayt ${idx+1} / ${DATA.slides.length}`, printable:true,
+      actions: s.mp3 ? `<button class="btn sm accent" id="slSpeak">🔊 Bu Bölümü Dinle</button>` : "",
       html:`<div style="max-width:820px;margin:0 auto;display:grid;gap:14px">
         <div class="slide-box ${idx===0?"cover":""}">
           <span class="kick">${esc(s.kick)}</span>
           <h2>${esc(s.title)}</h2>
-          ${s.items ? `<ul style="margin:6px 0 0;padding-left:1.3rem;display:grid;gap:7px;font-size:1.05rem">${s.items.map(it => `<li>${esc(it)}</li>`).join("")}</ul>` : ""}
+          ${s.items ? `<ul style="margin:8px 0 0;padding-left:1.3rem;display:grid;gap:8px;font-size:1.05rem;line-height:1.55">${s.items.map(it => `<li>${esc(it)}</li>`).join("")}</ul>` : ""}
         </div>
         ${s.note ? `<div class="lab-res small"><b>Konuşmacı Notu:</b> ${esc(s.note)}</div>` : ""}
         <div class="row" style="justify-content:space-between">
@@ -738,6 +941,14 @@ function openSlides(){
     });
     $("#slPrev").onclick = () => { idx--; render(); };
     $("#slNext").onclick = () => { idx++; render(); };
+    const spk = $("#slSpeak");
+    if(spk && s.mp3){
+      spk.onclick = () => {
+        if(slideAudio && !slideAudio.paused){ slideAudio.pause(); spk.textContent = "🔊 Bu Bölümü Dinle"; return; }
+        if(!slideAudio){ slideAudio = new Audio(s.mp3); slideAudio.onended = () => { spk.textContent = "🔊 Bu Bölümü Dinle"; }; }
+        slideAudio.play().then(() => { spk.textContent = "⏸ Sesi Durdur"; }).catch(() => toast("Ses oynatılamadı."));
+      };
+    }
   }
   render();
 }
@@ -996,7 +1207,7 @@ function openShareModal(){
 }
 
 /* Stüdyo Render & Olaylar */
-const OPEN = {lab:openLab, case:openCase, match:openMatch, quiz:openQuiz, audio:openAudio, slides:openSlides, cards:openCards, map:openMap, cheatsheet:openCheatSheet, stats:openStatsModal};
+const OPEN = {lab:openLab, case:openCase, match:openMatch, quiz:openQuiz, video:openVideo, audio:openAudio, slides:openSlides, cards:openCards, map:openMap, cheatsheet:openCheatSheet, stats:openStatsModal};
 function renderStudio(){
   $("#tiles").innerHTML = TOOLS.map(t => `<button class="tile ${t.feat?"feat":""}" data-open="${t.k}" style="--c:var(${t.c})">${ic(t.ic)}<span>${esc(t.l)}</span></button>`).join("");
   $("#items").innerHTML = ITEMS.map(i => {

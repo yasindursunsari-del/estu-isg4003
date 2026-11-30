@@ -193,6 +193,7 @@ table.tbl td{padding:8px 11px;border-bottom:1px solid var(--line)}
   <symbol id="i-match" viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5"/><rect x="3" y="13" width="7" height="7" rx="1.5"/><rect x="14" y="13" width="7" height="7" rx="1.5"/></symbol>
   <symbol id="i-quiz" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14M12 17.5v.01"/></symbol>
   <symbol id="i-audio" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></symbol>
   <symbol id="i-slide" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
   <symbol id="i-cards" viewBox="0 0 24 24"><rect x="7" y="3" width="13" height="15" rx="2"/><path d="M4 7v12a2 2 0 0 0 2 2h10"/></symbol>
   <symbol id="i-map" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M7 12h10M7 12c5 0 5-7 10-7M7 12c5 0 5 7 10 7"/></symbol>
@@ -292,14 +293,15 @@ table.tbl td{padding:8px 11px;border-bottom:1px solid var(--line)}
 
 <script>
 const MODULE_META = {"key":"isg4003_h5","classCode":"ESTU-ISG4003-H5","localNs":"isg4003_w5.","course":"ISG 4003","week":"5. Hafta","title":"İş Hijyeni Ölçüm ve Analizleri","hasMatch":true,"matchTotal":8,"hasCase":true};
-const DATA = {"weekNum":5,"title":"İş Hijyeni Ölçüm ve Analizleri","subtitle":"Kişisel/alan örnekleme, siklon, gravimetri, GC, AAS, XRD, PCM, PID ve TS EN 689","kpis":[{"v":"ISO/IEC 17025","l":"Laboratuvar Akreditasyonu"},{"v":"TS EN 689","l":"Kimyasal Ölçüm Stratejisi"},{"v":"Önce & Sonra","l":"Pompa Kalibrasyonu"},{"v":"ppm ↔ mg/m³","l":"24,45 (25 °C, 1 atm)"}],"overview":"Doğru değerlendirme ancak doğru ölçümle mümkündür. Bu haftada kişisel solunum bölgesi örneklemesi, aktif ve pasif örnekleme, pompa kalibrasyonu, gravimetrik toz hesabı, siklon ayırıcı, aktif kömür + Gaz Kromatografisi (GC), metaller için AAS, kristal silika için XRD, asbest için PCM, TS EN ISO/IEC 17025 akreditasyonu ve TS EN 689 ölçüm stratejisini ele alıyoruz.","sources":[{"id":1,"kind":"doc","title":"Örnekleme Türleri, Kalibrasyon ve Şahit (Blank) Örnek","text":["Kişisel örneklemede örnekleme başlığı çalışanın solunum bölgesine (yaka hizasına) yerleştirilir. Sabit noktadaki ölçüm ortam (alan) örneklemesidir. Pompa kullanılmadan difüzyonla toplama pasif örneklemedir.","Örnekleme pompaları örneklemeden ÖNCE ve SONRA kalibre edilmelidir. Örnekleme yapılmadan sahaya taşınıp analiz edilen kontrol örneği şahit (blank) örnektir. Kan, idrar veya soluk havası analizi biyolojik izlemedir.","8 saatlik TWA için örnekleme vardiyanın tamamını veya büyük bölümünü temsil etmelidir. Benzer iş ve süreçteki çalışan grubu 'Benzer Maruziyet Grubu (SEG)' olarak adlandırılır (TS EN 689)."]},{"id":2,"kind":"doc","title":"Toplama Ortamları ve Laboratuvar Analiz Yöntemleri","text":["Solunabilir tozda büyük partikülleri ayırmak için siklon kullanılır; filtre tartımı gravimetrik yöntemdir. Konsantrasyon: C (mg/m³) = Kütle (mg) / [Debi (L/dk) × Süre (dk) / 1000].","Organik çözücü buharları aktif kömür tüpünde toplanır ve Gaz Kromatografisi (GC) ile analiz edilir. Kurşun, krom, kadmiyum gibi metaller Atomik Absorpsiyon Spektrometresi (AAS) ile, kristal silika (kuvars) X-ışını kırınımı (XRD) ile, asbest lifleri Faz Kontrast Mikroskobu (PCM) ile analiz edilir.","25 °C ve 1 atm'de dönüşüm: mg/m³ = (ppm × MA) / 24,45. Örn. Benzen (MA=78 g/mol) 1 ppm ≈ 3,19 mg/m³."]},{"id":3,"kind":"doc","title":"Doğrudan Okumalı Cihazlar ve Akreditasyon","text":["Doğrudan okumalı cihazlar: Uçucu organik bileşikler (VOC) → Fotoiyonizasyon dedektörü (PID); renk değiştiren cam tüpler → Kolorimetrik dedektör tüpü; elektrokimyasal sensörler; yanıcı gazlar (%LEL) → Eksplozimetre; aydınlatma → Lüksmetre; hava akım hızı → Anemometre; ısı stresi → WBGT; gürültü dozu → Kişisel gürültü dozimetresi (kalibrasyon: akustik kalibratör).","İş hijyeni ölçüm, test ve analiz laboratuvarlarının akreditasyonunda TS EN ISO/IEC 17025 standardı esas alınır."]}],"kb":[{"q":"Hangi kirletici hangi laboratuvar cihazıyla analiz edilir?","a":"Organik çözücü: Aktif kömür + GC · Metaller (Pb, Cr, Cd): AAS · Kristal silika (kuvars): XRD · Asbest lifi: Faz Kontrast Mikroskobu (PCM) · Toplam/solunabilir toz: Gravimetri [2]."},{"q":"2 L/dk debiyle 250 dk çalışıp 1,5 mg toz toplanırsa konsantrasyon kaç mg/m³ olur?","a":"Toplam hacim = 2 × 250 = 500 L = 0,5 m³. C = 1,5 mg / 0,5 m³ = 3 mg/m³ bulunur [2]."},{"q":"ppm değerini 25 °C ve 1 atm'de mg/m³'e nasıl çeviririz?","a":"mg/m³ = (ppm × Molekül Ağırlığı) / 24,45 formülü kullanılır. Benzen (MA=78) için 1 ppm ≈ 78 / 24,45 = 3,19 mg/m³'tür [2]."},{"q":"Şahit (blank) örnek ve pompa kalibrasyonu ne için yapılır?","a":"Pompa kalibrasyonu örneklemeden önce ve sonra debi sapmasını kontrol etmek için, şahit örnek ise taşıma/analiz sırasında olası kontaminasyonu belirlemek için kullanılır [1]."}],"audio":[{"s":"Prof. Dr. Yasin Dursun SARI","t":"Beşinci haftamızda iş hijyeni ölçüm, örnekleme ve laboratuvar analiz yöntemlerini inceliyoruz. Laboratuvarların akreditasyon standardı TS EN ISO/IEC 17025'tir."},{"s":"Örnekleme Kuralları","t":"Kişisel örnekleme mutlaka çalışanın solunum bölgesinden yani yaka hizasından yapılır. Pompalar ölçümden önce ve sonra kalibre edilir, kontaminasyonu anlamak için sahaya şahit örnek götürülür."},{"s":"Analiz Eşleştirmeleri","t":"Sınavda altın tablo: Solunabilir toz için siklon ve gravimetri, organik çözücüler için aktif kömür ve gaz kromatografisi, ağır metaller için AAS, kristal kuvars için XRD, asbest lifleri için faz kontrast mikroskobu kullanılır."},{"s":"Doğrudan Okuma","t":"Anlık ölçümlerde VOC için PID, kapalı alan yanıcı gaz için eksplozimetre, aydınlatma için lüksmetre, hava hızı için anemometre, ısı stresi için WBGT kullanılır."}],"slides":[{"kick":"ISG 4003 · 5. Hafta","title":"İş Hijyeni Ölçüm ve Analiz Stratejisi","items":["Kişisel örnekleme: Solunum bölgesi (yaka hizası)","Aktif (pompalı) vs Pasif (difüzyon) örnekleme","Pompa kalibrasyonu: Örneklemeden ÖNCE ve SONRA","TS EN 689 (Benzer Maruziyet Grubu) & TS EN ISO/IEC 17025"],"note":"Şahit (blank) örnek kontaminasyon kontrolü sağlar."},{"kick":"Analiz Yöntemleri","title":"Kirletici – Toplama – Laboratuvar Analiz Tablosu","items":["Solunabilir toz: Siklon + Membran filtre → Gravimetri","Organik çözücü buharı: Aktif kömür tüpü → Gaz Kromatografisi (GC)","Metaller (Pb, Cr, Cd): Filtre → Atomik Absorpsiyon (AAS)","Kristal silika: XRD | Asbest lifi: Faz Kontrast Mikroskobu (PCM)"],"note":"Formüller: C = m / V(m³) ve mg/m³ = (ppm × MA) / 24,45."},{"kick":"Anlık Cihazlar","title":"Doğrudan Okumalı Saha Ölçüm Cihazları","items":["VOC anlık ölçüm: PID (Fotoiyonizasyon dedektörü)","Kapalı alan %LEL: Eksplozimetre · Renk değişimi: Kolorimetrik tüp","Aydınlatma: Lüksmetre · Hava hızı: Anemometre · Isı stresi: WBGT","Gürültü dozu: Kişisel dozimetre (Akustik kalibratör ile kontrol)"],"note":"Gravimetrik toz örneklemesi anlık değildir, laboratuvar tartımı gerektirir."}],"map":{"t":"İş Hijyeni Ölçümleri","c":[{"t":"Örnekleme","c":[{"t":"Kişisel (Solunum bölgesi)"},{"t":"Alan / Pasif / Biyolojik"},{"t":"Kalibrasyon: Önce & Sonra"},{"t":"Şahit (Blank) Örnek"}]},{"t":"Laboratuvar Analizi","c":[{"t":"Toz → Siklon + Gravimetri"},{"t":"Çözücü → Aktif kömür + GC"},{"t":"Metal → AAS · Silika → XRD"},{"t":"Asbest → PCM"}]},{"t":"Doğrudan Okumalı","c":[{"t":"PID (VOC) · Eksplozimetre (LEL)"},{"t":"Lüksmetre · Anemometre · WBGT"},{"t":"Dozimetre + Akustik Kalibratör"}]},{"t":"Standartlar","c":[{"t":"TS EN ISO/IEC 17025"},{"t":"TS EN 689 (SEG)"}]}]},"cards":[{"f":"Kişisel örneklemede başlık nereye takılır?","b":"Çalışanın solunum bölgesine (yaka hizasına)."},{"f":"Solunabilir tozda büyük partikülleri ayıran düzenek nedir?","b":"Siklon."},{"f":"Organik çözücü buharları neyle toplanır ve neyle analiz edilir?","b":"Aktif kömür tüpü ile toplanır, Gaz Kromatografisi (GC) ile analiz edilir."},{"f":"Kristal silika (kuvars) analizinde hangi yöntem kullanılır?","b":"X-ışını kırınımı (XRD)."},{"f":"Asbest liflerinin sayımında hangi mikroskop kullanılır?","b":"Faz kontrast mikroskobu (PCM)."},{"f":"İş hijyeni laboratuvarlarının akreditasyon standardı nedir?","b":"TS EN ISO/IEC 17025."},{"f":"Uçucu organik bileşikleri (VOC) anlık ölçen cihaz hangisidir?","b":"Fotoiyonizasyon dedektörü (PID)."},{"f":"Kimyasal maruziyet uygunluk test stratejisi standardı hangisidir?","b":"TS EN 689."}],"match":[{"l":"Solunabilir toz ayrımı","r":"Siklon"},{"l":"Organik çözücü analizi","r":"Aktif kömür + GC"},{"l":"Kurşun / Krom / Kadmiyum","r":"Atomik Absorpsiyon (AAS)"},{"l":"Kristal silika (kuvars)","r":"X-ışını kırınımı (XRD)"},{"l":"Asbest lif sayımı","r":"Faz kontrast mikroskobu"},{"l":"VOC anlık ölçüm","r":"PID dedektörü"},{"l":"Hava akım hızı","r":"Anemometre"},{"l":"Laboratuvar akreditasyonu","r":"TS EN ISO/IEC 17025"}],"caseStages":[{"title":"Dökümhanede Silika Ölçümü","desc":"Dökümhane kumlama bölümünde solunabilir kristal silika maruziyeti değerlendirilecektir.","opts":[{"t":"Çalışanın yaka hizasına siklonlu kişisel örnekleyici takılır, önce-sonra kalibrasyon yapılır ve XRD ile analiz edilir.","pts":10,"fb":"Doğru! Solunabilir fraksiyon için siklon, kuvars analizi için XRD ve kişisel yaka örneklemesi şarttır."},{"t":"Tavana sabit bir aktif kömür tüpü asılıp GC ile analiz edilir.","pts":0,"fb":"Hatalı: Aktif kömür + GC organik buhar içindir; silika tozdur."},{"t":"Sadece lüksmetre ile ortam ölçümü yapılır.","pts":0,"fb":"Hatalı: Lüksmetre aydınlatma cihazıdır."}]},{"title":"Kapalı Tank Giriş Kontrolü","desc":"Yanıcı solvent depolanan bir tanka bakım için girmeden önce atmosfer testi yapılacaktır.","opts":[{"t":"Eksplozimetre ile %LEL, oksijen ve toksik gaz ölçümü (PID/elektrokimyasal) doğrudan okumalı cihazla giriş öncesi yapılır.","pts":10,"fb":"Doğru! Kapalı alana girmeden önce anlık %LEL ve oksijen ölçümü hayat kurtarır."},{"t":"Aktif kömür tüpüyle 8 saat örnek alıp laboratuvar sonucunu beklerken içeri girilir.","pts":0,"fb":"Ölümcül hata! Giriş öncesi anlık doğrudan okumalı cihaz şarttır."},{"t":"Şahit örnek yeterli olur.","pts":0,"fb":"Hatalı: Şahit örnek yalnızca laboratuvar kontaminasyon kontrolüdür."}]},{"title":"Pompa Kalibrasyonu ve Debi","desc":"2 L/dk debiyle 250 dakika çalışan kişisel toz pompasında filtrede 1,5 mg toz birikmiştir.","opts":[{"t":"Toplam hacim 0,5 m³ olduğundan konsantrasyon 3,0 mg/m³ olarak hesaplanır ve ölçüm sonrası pompa tekrar kalibre edilir.","pts":10,"fb":"Doğru! 2×250 = 500 L = 0,5 m³; 1,5 / 0,5 = 3,0 mg/m³."},{"t":"Konsantrasyon 0,75 mg/m³'tür, ölçüm sonrası kalibrasyon gerekmez.","pts":0,"fb":"Hatalı: Hem hesap yanlıştır hem de kalibrasyon önce ve sonra yapılmalıdır."},{"t":"Konsantrasyon 1,5 mg/m³'tür.","pts":2,"fb":"Hatalı: Hava hacmi 1 m³ değil 0,5 m³'tür."}]}],"quiz":[{"num":116,"q":"İş hijyeni ölçümlerinde kişisel örnekleme yapılırken örnekleme başlığı aşağıdaki bölgelerden hangisine yerleştirilmelidir?","o":["Çalışanın bel hizasına","Çalışma tezgâhının üzerine","Ortamın tavanına","Çalışanın ayak bileğine","Çalışanın solunum bölgesine (yaka hizasına)"],"a":4},{"num":117,"q":"İş hijyeni ölçümlerinde, toz örneklemesinde filtrenin örnekleme öncesi ve sonrası tartılarak toz kütlesinin belirlendiği analiz yöntemine ne ad verilir?","o":["Kolorimetrik yöntem","Kromatografik yöntem","Gravimetrik yöntem","Spektroskopik yöntem","Titrimetrik yöntem"],"a":2},{"num":118,"q":"İş hijyeni ölçümlerinde, solunabilir (respirabl) toz fraksiyonunun örneklenmesinde filtreden önce kullanılan ve büyük partikülleri ayıran düzenek aşağıdakilerden hangisidir?","o":["Pitot tüpü","Siklon","Dedektör tüpü","Rotametre","Psikrometre"],"a":1},{"num":119,"q":"İş hijyeni ölçümlerinde, ortam havasındaki organik çözücü buharlarının aktif örneklemesinde en yaygın kullanılan toplama ortamı aşağıdakilerden hangisidir?","o":["Aktif kömür tüpü","Membran filtre","Siklon","Saf su içeren impinger","Cam elyaf filtre"],"a":0},{"num":120,"q":"İş hijyeni ölçümlerinde, aktif kömür tüplerinde toplanan organik çözücülerin laboratuvarda analizinde en yaygın kullanılan yöntem aşağıdakilerden hangisidir?","o":["Atomik absorpsiyon spektrometresi","Faz kontrast mikroskobu","X-ışını kırınımı","Gaz kromatografisi","Gravimetri"],"a":3},{"num":121,"q":"İş hijyeni ölçümlerinde, filtre üzerinde toplanan kurşun, krom ve kadmiyum gibi metallerin analizinde kullanılan yöntem aşağıdakilerden hangisidir?","o":["Atomik absorpsiyon spektrometresi","Gaz kromatografisi","Faz kontrast mikroskobu","Fotoiyonizasyon dedektörü","Ses seviyesi ölçer"],"a":0},{"num":122,"q":"İş hijyeni ölçümlerinde, havadaki asbest liflerinin sayımında yaygın olarak kullanılan yöntem aşağıdakilerden hangisidir?","o":["Gaz kromatografisi","Gravimetri","Faz kontrast mikroskobu","Atomik absorpsiyon spektrometresi","Kolorimetri"],"a":2},{"num":123,"q":"İş hijyeni ölçümlerinde, pompa kullanılmadan kirleticinin difüzyon yoluyla toplayıcı yüzeye ulaşması esasına dayanan örnekleme yöntemine ne ad verilir?","o":["Aktif örnekleme","Anlık örnekleme","İzokinetik örnekleme","Pasif örnekleme","Gravimetrik örnekleme"],"a":3},{"num":124,"q":"İş hijyeni ölçümünde 2 L/dk debiyle çalışan bir pompa ile 250 dakika boyunca toz örneklemesi yapılmıştır. Filtre üzerinde toplanan toz miktarı 1,5 mg olduğuna göre ortamdaki toz konsantrasyonu kaç mg/m³'tür?","o":["0,75","1,5","2","2,5","3"],"a":4},{"num":125,"q":"İş hijyeni ölçümlerinde kullanılan örnekleme pompalarının kalibrasyonu ile ilgili aşağıdaki ifadelerden hangisi doğrudur?","o":["Yılda bir kez yapılması yeterlidir.","Örneklemeden önce ve sonra yapılmalıdır.","Örneklemeden sonra yapılması yeterlidir.","Pasif örnekleyicilerle birlikte yapılmalıdır.","Kalibrasyon yapılması gerekmez."],"a":1},{"num":126,"q":"İş hijyeni ölçümlerinde, belirli bir gaz veya buharla reaksiyona girerek renk değiştiren kimyasal madde içeren ve doğrudan okuma sağlayan cam tüplere ne ad verilir?","o":["Sorbent tüp","Kolorimetrik dedektör tüpü","Pitot tüpü","Siklon","İmpinger"],"a":1},{"num":127,"q":"İş hijyeni ölçümlerinde, 25 °C ve 1 atm koşullarında molekül ağırlığı 78 g/mol olan benzenin 1 ppm konsantrasyonunun yaklaşık mg/m³ karşılığı aşağıdakilerden hangisidir?","o":["0,31","1,00","1,91","2,45","3,19"],"a":4},{"num":128,"q":"İş hijyeni ölçümlerinde, örnekleme cihazının sabit bir noktaya yerleştirilerek ortamdaki genel kirlilik düzeyinin belirlendiği örnekleme türüne ne ad verilir?","o":["Ortam (alan) örneklemesi","Kişisel örnekleme","Biyolojik örnekleme","Yüzey örneklemesi","Kaynak emisyon örneklemesi"],"a":0},{"num":129,"q":"İş hijyeni ölçümlerinde, örnekleme yapılmadan saha koşullarına aynı şekilde taşınan ve analiz sırasında olası kontaminasyonun belirlenmesinde kullanılan örneğe ne ad verilir?","o":["Kalibrasyon örneği","Kişisel örnek","Kompozit örnek","Şahit (blank) örnek","Anlık örnek"],"a":3},{"num":130,"q":"İş hijyeni ölçümlerinde, çalışanın kan, idrar veya soluk havasında kimyasal maddenin kendisinin ya da metabolitlerinin ölçülerek maruziyetin değerlendirilmesine ne ad verilir?","o":["Ortam izlemesi","Kişisel örnekleme","Biyolojik izleme","Sağlık taraması","Emisyon ölçümü"],"a":2},{"num":131,"q":"İş hijyeni ölçüm, test ve analizlerini yapan laboratuvarların akreditasyonunda esas alınan standart aşağıdakilerden hangisidir?","o":["ISO 9001","ISO 14001","ISO 45001","ISO 50001","TS EN ISO/IEC 17025"],"a":4},{"num":132,"q":"İş hijyeni ölçümlerinde, uçucu organik bileşiklerin ortamda anlık olarak belirlenmesinde kullanılan doğrudan okumalı cihaz aşağıdakilerden hangisidir?","o":["Lüksmetre","Fotoiyonizasyon dedektörü (PID)","Gürültü dozimetresi","Anemometre","İvmeölçer"],"a":1},{"num":133,"q":"İş hijyeni ölçümlerinde, işyerindeki aydınlatma şiddetinin ölçülmesinde kullanılan cihaz aşağıdakilerden hangisidir?","o":["Lüksmetre","Anemometre","Sonometre","Higrometre","Termometre"],"a":0},{"num":134,"q":"İş hijyeni ölçümlerinde, termal konfor değerlendirmesi kapsamında hava akım hızının ölçülmesinde kullanılan cihaz aşağıdakilerden hangisidir?","o":["Lüksmetre","Dozimetre","Anemometre","Barometre","Spektrofotometre"],"a":2},{"num":135,"q":"İş hijyeni ölçümlerinde, sıcak ortamlarda ısı stresinin değerlendirilmesinde yaygın olarak kullanılan indeks aşağıdakilerden hangisidir?","o":["dB(A)","Lüks","TWA","WBGT (Islak termometre küre sıcaklığı)","SNR"],"a":3},{"num":136,"q":"İş hijyeni ölçümlerinde, soluma yoluyla kimyasal maddelere maruziyetin ölçülmesi ve mesleki maruziyet sınır değerleri ile uygunluğun test edilmesine yönelik stratejiyi belirleyen standart aşağıdakilerden hangisidir?","o":["TS EN ISO 9612","TS EN ISO 5349","TS EN 689","TS ISO 2631","TS EN 458"],"a":2},{"num":137,"q":"İş hijyeni ölçümlerinde, yaptıkları iş, kullandıkları malzeme ve süreçler bakımından benzer maruziyet profiline sahip olduğu kabul edilen çalışan grubuna ne ad verilir?","o":["Benzer maruziyet grubu","Risk grubu","Kontrol grubu","Hassas grup","Vardiya grubu"],"a":0},{"num":138,"q":"İş hijyeni ölçümlerinde, solunabilir toz içindeki kristal silika (kuvars) miktarının belirlenmesinde kullanılan analiz yöntemi aşağıdakilerden hangisidir?","o":["Gaz kromatografisi","Faz kontrast mikroskobu","Atomik absorpsiyon spektrometresi","Fotoiyonizasyon","X-ışını kırınımı (XRD)"],"a":4},{"num":139,"q":"İş hijyeni ölçümlerinde, çalışanın üzerine takılarak vardiya boyunca maruz kaldığı gürültü dozunu kaydeden cihaz aşağıdakilerden hangisidir?","o":["Lüksmetre","Kişisel gürültü dozimetresi","Anemometre","İvmeölçer","Psikrometre"],"a":1},{"num":140,"q":"I. Gravimetrik toz örneklemesi / II. Elektrokimyasal sensörlü gaz dedektörüI / II. Kolorimetrik dedektör tüpü — İş hijyeni ölçümlerinde yukarıda verilen yöntem ve cihazlardan hangileri doğrudan okumalı (anlık sonuç veren) ölçüm araçları arasında yer alır?","o":["Yalnız I","Yalnız II","I ve II","II ve III","I, II ve III"],"a":3},{"num":141,"q":"İş hijyeni ölçümlerinde, ses seviyesi ölçerin ölçüm öncesi ve sonrası doğruluğunu kontrol etmek için kullanılan cihaz aşağıdakilerden hangisidir?","o":["Pitot tüpü","Akustik kalibratör","Rotametre","Lüksmetre","Sabun köpüğü metresi"],"a":1},{"num":142,"q":"İş hijyeni ölçümlerinde, kapalı alanlara girişten önce yanıcı gazların patlama alt sınırına (LEL) göre yüzdesinin belirlenmesinde kullanılan cihaz aşağıdakilerden hangisidir?","o":["Lüksmetre","Sonometre","Siklon","Yanıcı gaz dedektörü (eksplozimetre)","Gravimetrik örnekleyici"],"a":3},{"num":143,"q":"İş hijyeni ölçümlerinde, 8 saatlik zaman ağırlıklı ortalama (TWA) maruziyetin belirlenmesi amacıyla yapılan örneklemede en uygun örnekleme süresi aşağıdakilerden hangisidir?","o":["1 dakika","15 dakika","Vardiyanın tamamını veya büyük bölümünü temsil eden süre","Öğle arası süresi","30 saniye"],"a":2}],"cheatsheet":[["Toz Konsantrasyonu","C (mg/m³) = Kütle (mg) / [Debi (L/dk) × Süre (dk) / 1000]"],["Gaz Birim Dönüşümü","mg/m³ = (ppm × MA) / 24,45 (25 °C, 1 atm) · Benzen 1 ppm ≈ 3,19 mg/m³"],["Analiz Yöntemleri","Toz: Gravimetri · Çözücü: GC · Metal: AAS · Silika: XRD · Asbest: PCM"],["Doğrudan Okuma","VOC: PID · %LEL: Eksplozimetre · Işık: Lüksmetre · Hava hızı: Anemometre · Isı: WBGT"],["Kalite & Standart","Akreditasyon: TS EN ISO/IEC 17025 · Strateji: TS EN 689 (SEG) · Pompa: Önce & Sonra kalibrasyon"]],"labTitle":"Gravimetrik Toz & ppm ↔ mg/m³ Dönüşüm Laboratuvarı","labDesc":"Pompa debisi/süresinden toz konsantrasyonu (mg/m³) ve 25 °C gaz birim dönüştürücü"};
+const DATA = {"weekNum":5,"title":"İş Hijyeni Ölçüm ve Analizleri","subtitle":"Kişisel/alan örnekleme, siklon, gravimetri, GC, AAS, XRD, PCM, PID ve TS EN 689","kpis":[{"v":"ISO/IEC 17025","l":"Laboratuvar Akreditasyonu"},{"v":"TS EN 689","l":"Kimyasal Ölçüm Stratejisi"},{"v":"Önce & Sonra","l":"Pompa Kalibrasyonu"},{"v":"ppm ↔ mg/m³","l":"24,45 (25 °C, 1 atm)"}],"overview":"Doğru değerlendirme ancak doğru ölçümle mümkündür. Bu haftada kişisel solunum bölgesi örneklemesi, aktif ve pasif örnekleme, pompa kalibrasyonu, gravimetrik toz hesabı, siklon ayırıcı, aktif kömür + Gaz Kromatografisi (GC), metaller için AAS, kristal silika için XRD, asbest için PCM, TS EN ISO/IEC 17025 akreditasyonu ve TS EN 689 ölçüm stratejisini ele alıyoruz.","sources":[{"id":1,"kind":"doc","title":"Örnekleme Türleri, Kalibrasyon ve Şahit (Blank) Örnek","text":["Kişisel örneklemede örnekleme başlığı çalışanın solunum bölgesine (yaka hizasına) yerleştirilir. Sabit noktadaki ölçüm ortam (alan) örneklemesidir. Pompa kullanılmadan difüzyonla toplama pasif örneklemedir.","Örnekleme pompaları örneklemeden ÖNCE ve SONRA kalibre edilmelidir. Örnekleme yapılmadan sahaya taşınıp analiz edilen kontrol örneği şahit (blank) örnektir. Kan, idrar veya soluk havası analizi biyolojik izlemedir.","8 saatlik TWA için örnekleme vardiyanın tamamını veya büyük bölümünü temsil etmelidir. Benzer iş ve süreçteki çalışan grubu 'Benzer Maruziyet Grubu (SEG)' olarak adlandırılır (TS EN 689)."]},{"id":2,"kind":"doc","title":"Toplama Ortamları ve Laboratuvar Analiz Yöntemleri","text":["Solunabilir tozda büyük partikülleri ayırmak için siklon kullanılır; filtre tartımı gravimetrik yöntemdir. Konsantrasyon: C (mg/m³) = Kütle (mg) / [Debi (L/dk) × Süre (dk) / 1000].","Organik çözücü buharları aktif kömür tüpünde toplanır ve Gaz Kromatografisi (GC) ile analiz edilir. Kurşun, krom, kadmiyum gibi metaller Atomik Absorpsiyon Spektrometresi (AAS) ile, kristal silika (kuvars) X-ışını kırınımı (XRD) ile, asbest lifleri Faz Kontrast Mikroskobu (PCM) ile analiz edilir.","25 °C ve 1 atm'de dönüşüm: mg/m³ = (ppm × MA) / 24,45. Örn. Benzen (MA=78 g/mol) 1 ppm ≈ 3,19 mg/m³."]},{"id":3,"kind":"doc","title":"Doğrudan Okumalı Cihazlar ve Akreditasyon","text":["Doğrudan okumalı cihazlar: Uçucu organik bileşikler (VOC) → Fotoiyonizasyon dedektörü (PID); renk değiştiren cam tüpler → Kolorimetrik dedektör tüpü; elektrokimyasal sensörler; yanıcı gazlar (%LEL) → Eksplozimetre; aydınlatma → Lüksmetre; hava akım hızı → Anemometre; ısı stresi → WBGT; gürültü dozu → Kişisel gürültü dozimetresi (kalibrasyon: akustik kalibratör).","İş hijyeni ölçüm, test ve analiz laboratuvarlarının akreditasyonunda TS EN ISO/IEC 17025 standardı esas alınır."]}],"kb":[{"q":"Hangi kirletici hangi laboratuvar cihazıyla analiz edilir?","a":"Organik çözücü: Aktif kömür + GC · Metaller (Pb, Cr, Cd): AAS · Kristal silika (kuvars): XRD · Asbest lifi: Faz Kontrast Mikroskobu (PCM) · Toplam/solunabilir toz: Gravimetri [2]."},{"q":"2 L/dk debiyle 250 dk çalışıp 1,5 mg toz toplanırsa konsantrasyon kaç mg/m³ olur?","a":"Toplam hacim = 2 × 250 = 500 L = 0,5 m³. C = 1,5 mg / 0,5 m³ = 3 mg/m³ bulunur [2]."},{"q":"ppm değerini 25 °C ve 1 atm'de mg/m³'e nasıl çeviririz?","a":"mg/m³ = (ppm × Molekül Ağırlığı) / 24,45 formülü kullanılır. Benzen (MA=78) için 1 ppm ≈ 78 / 24,45 = 3,19 mg/m³'tür [2]."},{"q":"Şahit (blank) örnek ve pompa kalibrasyonu ne için yapılır?","a":"Pompa kalibrasyonu örneklemeden önce ve sonra debi sapmasını kontrol etmek için, şahit örnek ise taşıma/analiz sırasında olası kontaminasyonu belirlemek için kullanılır [1]."}],"audio":[{"s":"Bölüm 1 · Kişisel Örnekleme ve Alan Örneklemesi Farkı","dur":"01:25","mp3":"ses/S00.mp3","t":"Merhaba arkadaşlar, beşinci haftamıza hoş geldiniz. Bu hafta iş hijyeninin ölçüm ve analiz tekniklerini inceliyoruz. Çalışma ortamında iki temel ölçüm stratejisi vardır: kişisel maruziyet örneklemesi ve ortam yani alan örneklemesi. Çalışanın gerçekte ne kadar kimyasala veya toza maruz kaldığını belirlemek için kişisel örnekleme esastır; örnekleme başlığı çalışanın yaka bölgesine, yani ağız ve burundan yaklaşık otuz santimetre yarıçaplı solunum zonuna takılır. Alan örneklemesi ise makine veya havalandırma performansını kontrol etmek için sabit noktalardan alınır."},{"s":"Bölüm 2 · Toz Örneklemesi, Siklon ve Gravimetrik Analiz","dur":"01:20","mp3":"ses/S01.mp3","t":"Akciğer alveollerine kadar ulaşabilen solunabilir tozları ölçmek için örnekleme pompasına siklon adı verilen ayırıcı başlık takılır. Siklon, iri partikülleri merkezkaç kuvvetiyle ayırıp alt hazneye düşürürken, yalnızca solunabilir boyuttaki ince tozların filtre üzerinde toplanmasını sağlar. Ardından filtre, ölçüm öncesi ve sonrası hassas terazide tartılarak gravimetrik analiz yapılır ve havadaki toz konsantrasyonu miligram bölü metreküp cinsinden hesaplanır."},{"s":"Bölüm 3 · İleri Laboratuvar Analiz Yöntemleri: GC, AAS, XRD, PCM","dur":"01:30","mp3":"ses/S02.mp3","t":"Toplanan örneklerin kimyasal yapısına göre farklı analitik cihazlar kullanılır. Uçucu organik çözücüler —örneğin benzen, toluen, ksilen— aktif karbon tüplerinde tutulup Gaz Kromatografisi yani GC ile analiz edilir. Kurşun, kadmiyum, krom gibi ağır metaller Atomik Absorpsiyon Spektroskopisi yani AAS veya ICP ile ölçülür. Kristal silis analizi için X ışını kırınımı yani XRD kullanılır. Asbest liflerinin sayımında ise Faz Kontrast Mikroskobu yani PCM veya elektron mikroskobu standart yöntemdir."},{"s":"Bölüm 4 · Doğrudan Okuma Cihazları: PID ve Eksplozimetre","dur":"01:20","mp3":"ses/S03.mp3","t":"Acil durumlarda, kapalı alan girişlerinde veya hızlı saha taramalarında laboratuvar sonucu beklenemez; bu nedenle anlık doğrudan okuma cihazları kullanılır. Fotoiyonizasyon dedektörü yani PID, uçucu organik bileşikleri ppm ve ppb düzeyinde anında ölçer. Eksplozimetre yani yanıcı gaz dedektörü ise ortamdaki patlayıcı gaz konsantrasyonunu alt patlama sınırının yüzdesi olarak gösterir; ayrıca çoklu gaz dedektörleri oksijen, karbonmonoksit ve hidrojen sülfürü eş zamanlı izler."},{"s":"Bölüm 5 · Pompa Kalibrasyonu ve TS EN ISO/IEC 17025 Akreditasyonu","dur":"01:20","mp3":"ses/S04.mp3","t":"Doğru bir iş hijyeni ölçümünün olmazsa olmazı kalibrasyon ve akreditasyondur. Kişisel örnekleme pompalarının akış debisi ölçüm öncesinde ve ölçüm sonrasında birincil akış kalibratörü ile doğrulanır; aradaki sapma genellikle yüzde beşi geçmemelidir. Türkiye'de yasal geçerliliği olan tüm iş hijyeni ölçüm, test ve analizleri, TÜRKAK tarafından TS EN ISO/IEC on yedi bin yirmi beş standardına göre akredite edilmiş ve Bakanlıkça yetkilendirilmiş laboratuvarlarca yapılmalıdır."},{"s":"Bölüm 6 · TS EN 689 ve Benzer Maruziyet Grupları (SEG)","dur":"01:25","mp3":"ses/S05.mp3","t":"Yüzlerce çalışanın olduğu bir fabrikada her gün herkesi ölçmek mümkün değildir. İşte TS EN altı yüz seksen dokuz standardı bu sorunu Benzer Maruziyet Grupları yani SEG yaklaşımıyla çözer: aynı işi, aynı makinede ve aynı ortamda yapan çalışanlar gruplanır ve istatistiksel örnekleme yapılır. İlk üç ölçümün tamamı maruziyet sınır değerinin yüzde onunun altındaysa uyum kanıtlanır; yüksek sonuçlarda ise düzenli periyodik izleme ve teknik iyileştirme zorunlu hale gelir."}],"slides":[{"kick":"ISG 4003 · 5. Hafta","title":"İş Hijyeni Ölçüm ve Analiz Stratejisi","items":["Kişisel örnekleme: Solunum bölgesi (yaka hizası)","Aktif (pompalı) vs Pasif (difüzyon) örnekleme","Pompa kalibrasyonu: Örneklemeden ÖNCE ve SONRA","TS EN 689 (Benzer Maruziyet Grubu) & TS EN ISO/IEC 17025"],"note":"Şahit (blank) örnek kontaminasyon kontrolü sağlar.","mp3":"ses/S00.mp3"},{"kick":"Analiz Yöntemleri","title":"Kirletici – Toplama – Laboratuvar Analiz Tablosu","items":["Solunabilir toz: Siklon + Membran filtre → Gravimetri","Organik çözücü buharı: Aktif kömür tüpü → Gaz Kromatografisi (GC)","Metaller (Pb, Cr, Cd): Filtre → Atomik Absorpsiyon (AAS)","Kristal silika: XRD | Asbest lifi: Faz Kontrast Mikroskobu (PCM)"],"note":"Formüller: C = m / V(m³) ve mg/m³ = (ppm × MA) / 24,45.","mp3":"ses/S02.mp3"},{"kick":"Anlık Cihazlar","title":"Doğrudan Okumalı Saha Ölçüm Cihazları","items":["VOC anlık ölçüm: PID (Fotoiyonizasyon dedektörü)","Kapalı alan %LEL: Eksplozimetre · Renk değişimi: Kolorimetrik tüp","Aydınlatma: Lüksmetre · Hava hızı: Anemometre · Isı stresi: WBGT","Gürültü dozu: Kişisel dozimetre (Akustik kalibratör ile kontrol)"],"note":"Gravimetrik toz örneklemesi anlık değildir, laboratuvar tartımı gerektirir.","mp3":"ses/S04.mp3"}],"map":{"t":"İş Hijyeni Ölçümleri","c":[{"t":"Örnekleme","c":[{"t":"Kişisel (Solunum bölgesi)"},{"t":"Alan / Pasif / Biyolojik"},{"t":"Kalibrasyon: Önce & Sonra"},{"t":"Şahit (Blank) Örnek"}]},{"t":"Laboratuvar Analizi","c":[{"t":"Toz → Siklon + Gravimetri"},{"t":"Çözücü → Aktif kömür + GC"},{"t":"Metal → AAS · Silika → XRD"},{"t":"Asbest → PCM"}]},{"t":"Doğrudan Okumalı","c":[{"t":"PID (VOC) · Eksplozimetre (LEL)"},{"t":"Lüksmetre · Anemometre · WBGT"},{"t":"Dozimetre + Akustik Kalibratör"}]},{"t":"Standartlar","c":[{"t":"TS EN ISO/IEC 17025"},{"t":"TS EN 689 (SEG)"}]}]},"cards":[{"f":"Kişisel örneklemede başlık nereye takılır?","b":"Çalışanın solunum bölgesine (yaka hizasına)."},{"f":"Solunabilir tozda büyük partikülleri ayıran düzenek nedir?","b":"Siklon."},{"f":"Organik çözücü buharları neyle toplanır ve neyle analiz edilir?","b":"Aktif kömür tüpü ile toplanır, Gaz Kromatografisi (GC) ile analiz edilir."},{"f":"Kristal silika (kuvars) analizinde hangi yöntem kullanılır?","b":"X-ışını kırınımı (XRD)."},{"f":"Asbest liflerinin sayımında hangi mikroskop kullanılır?","b":"Faz kontrast mikroskobu (PCM)."},{"f":"İş hijyeni laboratuvarlarının akreditasyon standardı nedir?","b":"TS EN ISO/IEC 17025."},{"f":"Uçucu organik bileşikleri (VOC) anlık ölçen cihaz hangisidir?","b":"Fotoiyonizasyon dedektörü (PID)."},{"f":"Kimyasal maruziyet uygunluk test stratejisi standardı hangisidir?","b":"TS EN 689."}],"match":[{"l":"Solunabilir toz ayrımı","r":"Siklon"},{"l":"Organik çözücü analizi","r":"Aktif kömür + GC"},{"l":"Kurşun / Krom / Kadmiyum","r":"Atomik Absorpsiyon (AAS)"},{"l":"Kristal silika (kuvars)","r":"X-ışını kırınımı (XRD)"},{"l":"Asbest lif sayımı","r":"Faz kontrast mikroskobu"},{"l":"VOC anlık ölçüm","r":"PID dedektörü"},{"l":"Hava akım hızı","r":"Anemometre"},{"l":"Laboratuvar akreditasyonu","r":"TS EN ISO/IEC 17025"}],"caseStages":[{"title":"Dökümhanede Silika Ölçümü","desc":"Dökümhane kumlama bölümünde solunabilir kristal silika maruziyeti değerlendirilecektir.","opts":[{"t":"Çalışanın yaka hizasına siklonlu kişisel örnekleyici takılır, önce-sonra kalibrasyon yapılır ve XRD ile analiz edilir.","pts":10,"fb":"Doğru! Solunabilir fraksiyon için siklon, kuvars analizi için XRD ve kişisel yaka örneklemesi şarttır."},{"t":"Tavana sabit bir aktif kömür tüpü asılıp GC ile analiz edilir.","pts":0,"fb":"Hatalı: Aktif kömür + GC organik buhar içindir; silika tozdur."},{"t":"Sadece lüksmetre ile ortam ölçümü yapılır.","pts":0,"fb":"Hatalı: Lüksmetre aydınlatma cihazıdır."}]},{"title":"Kapalı Tank Giriş Kontrolü","desc":"Yanıcı solvent depolanan bir tanka bakım için girmeden önce atmosfer testi yapılacaktır.","opts":[{"t":"Eksplozimetre ile %LEL, oksijen ve toksik gaz ölçümü (PID/elektrokimyasal) doğrudan okumalı cihazla giriş öncesi yapılır.","pts":10,"fb":"Doğru! Kapalı alana girmeden önce anlık %LEL ve oksijen ölçümü hayat kurtarır."},{"t":"Aktif kömür tüpüyle 8 saat örnek alıp laboratuvar sonucunu beklerken içeri girilir.","pts":0,"fb":"Ölümcül hata! Giriş öncesi anlık doğrudan okumalı cihaz şarttır."},{"t":"Şahit örnek yeterli olur.","pts":0,"fb":"Hatalı: Şahit örnek yalnızca laboratuvar kontaminasyon kontrolüdür."}]},{"title":"Pompa Kalibrasyonu ve Debi","desc":"2 L/dk debiyle 250 dakika çalışan kişisel toz pompasında filtrede 1,5 mg toz birikmiştir.","opts":[{"t":"Toplam hacim 0,5 m³ olduğundan konsantrasyon 3,0 mg/m³ olarak hesaplanır ve ölçüm sonrası pompa tekrar kalibre edilir.","pts":10,"fb":"Doğru! 2×250 = 500 L = 0,5 m³; 1,5 / 0,5 = 3,0 mg/m³."},{"t":"Konsantrasyon 0,75 mg/m³'tür, ölçüm sonrası kalibrasyon gerekmez.","pts":0,"fb":"Hatalı: Hem hesap yanlıştır hem de kalibrasyon önce ve sonra yapılmalıdır."},{"t":"Konsantrasyon 1,5 mg/m³'tür.","pts":2,"fb":"Hatalı: Hava hacmi 1 m³ değil 0,5 m³'tür."}]}],"quiz":[{"num":116,"q":"İş hijyeni ölçümlerinde kişisel örnekleme yapılırken örnekleme başlığı aşağıdaki bölgelerden hangisine yerleştirilmelidir?","o":["Çalışanın bel hizasına","Çalışma tezgâhının üzerine","Ortamın tavanına","Çalışanın ayak bileğine","Çalışanın solunum bölgesine (yaka hizasına)"],"a":4},{"num":117,"q":"İş hijyeni ölçümlerinde, toz örneklemesinde filtrenin örnekleme öncesi ve sonrası tartılarak toz kütlesinin belirlendiği analiz yöntemine ne ad verilir?","o":["Kolorimetrik yöntem","Kromatografik yöntem","Gravimetrik yöntem","Spektroskopik yöntem","Titrimetrik yöntem"],"a":2},{"num":118,"q":"İş hijyeni ölçümlerinde, solunabilir (respirabl) toz fraksiyonunun örneklenmesinde filtreden önce kullanılan ve büyük partikülleri ayıran düzenek aşağıdakilerden hangisidir?","o":["Pitot tüpü","Siklon","Dedektör tüpü","Rotametre","Psikrometre"],"a":1},{"num":119,"q":"İş hijyeni ölçümlerinde, ortam havasındaki organik çözücü buharlarının aktif örneklemesinde en yaygın kullanılan toplama ortamı aşağıdakilerden hangisidir?","o":["Aktif kömür tüpü","Membran filtre","Siklon","Saf su içeren impinger","Cam elyaf filtre"],"a":0},{"num":120,"q":"İş hijyeni ölçümlerinde, aktif kömür tüplerinde toplanan organik çözücülerin laboratuvarda analizinde en yaygın kullanılan yöntem aşağıdakilerden hangisidir?","o":["Atomik absorpsiyon spektrometresi","Faz kontrast mikroskobu","X-ışını kırınımı","Gaz kromatografisi","Gravimetri"],"a":3},{"num":121,"q":"İş hijyeni ölçümlerinde, filtre üzerinde toplanan kurşun, krom ve kadmiyum gibi metallerin analizinde kullanılan yöntem aşağıdakilerden hangisidir?","o":["Atomik absorpsiyon spektrometresi","Gaz kromatografisi","Faz kontrast mikroskobu","Fotoiyonizasyon dedektörü","Ses seviyesi ölçer"],"a":0},{"num":122,"q":"İş hijyeni ölçümlerinde, havadaki asbest liflerinin sayımında yaygın olarak kullanılan yöntem aşağıdakilerden hangisidir?","o":["Gaz kromatografisi","Gravimetri","Faz kontrast mikroskobu","Atomik absorpsiyon spektrometresi","Kolorimetri"],"a":2},{"num":123,"q":"İş hijyeni ölçümlerinde, pompa kullanılmadan kirleticinin difüzyon yoluyla toplayıcı yüzeye ulaşması esasına dayanan örnekleme yöntemine ne ad verilir?","o":["Aktif örnekleme","Anlık örnekleme","İzokinetik örnekleme","Pasif örnekleme","Gravimetrik örnekleme"],"a":3},{"num":124,"q":"İş hijyeni ölçümünde 2 L/dk debiyle çalışan bir pompa ile 250 dakika boyunca toz örneklemesi yapılmıştır. Filtre üzerinde toplanan toz miktarı 1,5 mg olduğuna göre ortamdaki toz konsantrasyonu kaç mg/m³'tür?","o":["0,75","1,5","2","2,5","3"],"a":4},{"num":125,"q":"İş hijyeni ölçümlerinde kullanılan örnekleme pompalarının kalibrasyonu ile ilgili aşağıdaki ifadelerden hangisi doğrudur?","o":["Yılda bir kez yapılması yeterlidir.","Örneklemeden önce ve sonra yapılmalıdır.","Örneklemeden sonra yapılması yeterlidir.","Pasif örnekleyicilerle birlikte yapılmalıdır.","Kalibrasyon yapılması gerekmez."],"a":1},{"num":126,"q":"İş hijyeni ölçümlerinde, belirli bir gaz veya buharla reaksiyona girerek renk değiştiren kimyasal madde içeren ve doğrudan okuma sağlayan cam tüplere ne ad verilir?","o":["Sorbent tüp","Kolorimetrik dedektör tüpü","Pitot tüpü","Siklon","İmpinger"],"a":1},{"num":127,"q":"İş hijyeni ölçümlerinde, 25 °C ve 1 atm koşullarında molekül ağırlığı 78 g/mol olan benzenin 1 ppm konsantrasyonunun yaklaşık mg/m³ karşılığı aşağıdakilerden hangisidir?","o":["0,31","1,00","1,91","2,45","3,19"],"a":4},{"num":128,"q":"İş hijyeni ölçümlerinde, örnekleme cihazının sabit bir noktaya yerleştirilerek ortamdaki genel kirlilik düzeyinin belirlendiği örnekleme türüne ne ad verilir?","o":["Ortam (alan) örneklemesi","Kişisel örnekleme","Biyolojik örnekleme","Yüzey örneklemesi","Kaynak emisyon örneklemesi"],"a":0},{"num":129,"q":"İş hijyeni ölçümlerinde, örnekleme yapılmadan saha koşullarına aynı şekilde taşınan ve analiz sırasında olası kontaminasyonun belirlenmesinde kullanılan örneğe ne ad verilir?","o":["Kalibrasyon örneği","Kişisel örnek","Kompozit örnek","Şahit (blank) örnek","Anlık örnek"],"a":3},{"num":130,"q":"İş hijyeni ölçümlerinde, çalışanın kan, idrar veya soluk havasında kimyasal maddenin kendisinin ya da metabolitlerinin ölçülerek maruziyetin değerlendirilmesine ne ad verilir?","o":["Ortam izlemesi","Kişisel örnekleme","Biyolojik izleme","Sağlık taraması","Emisyon ölçümü"],"a":2},{"num":131,"q":"İş hijyeni ölçüm, test ve analizlerini yapan laboratuvarların akreditasyonunda esas alınan standart aşağıdakilerden hangisidir?","o":["ISO 9001","ISO 14001","ISO 45001","ISO 50001","TS EN ISO/IEC 17025"],"a":4},{"num":132,"q":"İş hijyeni ölçümlerinde, uçucu organik bileşiklerin ortamda anlık olarak belirlenmesinde kullanılan doğrudan okumalı cihaz aşağıdakilerden hangisidir?","o":["Lüksmetre","Fotoiyonizasyon dedektörü (PID)","Gürültü dozimetresi","Anemometre","İvmeölçer"],"a":1},{"num":133,"q":"İş hijyeni ölçümlerinde, işyerindeki aydınlatma şiddetinin ölçülmesinde kullanılan cihaz aşağıdakilerden hangisidir?","o":["Lüksmetre","Anemometre","Sonometre","Higrometre","Termometre"],"a":0},{"num":134,"q":"İş hijyeni ölçümlerinde, termal konfor değerlendirmesi kapsamında hava akım hızının ölçülmesinde kullanılan cihaz aşağıdakilerden hangisidir?","o":["Lüksmetre","Dozimetre","Anemometre","Barometre","Spektrofotometre"],"a":2},{"num":135,"q":"İş hijyeni ölçümlerinde, sıcak ortamlarda ısı stresinin değerlendirilmesinde yaygın olarak kullanılan indeks aşağıdakilerden hangisidir?","o":["dB(A)","Lüks","TWA","WBGT (Islak termometre küre sıcaklığı)","SNR"],"a":3},{"num":136,"q":"İş hijyeni ölçümlerinde, soluma yoluyla kimyasal maddelere maruziyetin ölçülmesi ve mesleki maruziyet sınır değerleri ile uygunluğun test edilmesine yönelik stratejiyi belirleyen standart aşağıdakilerden hangisidir?","o":["TS EN ISO 9612","TS EN ISO 5349","TS EN 689","TS ISO 2631","TS EN 458"],"a":2},{"num":137,"q":"İş hijyeni ölçümlerinde, yaptıkları iş, kullandıkları malzeme ve süreçler bakımından benzer maruziyet profiline sahip olduğu kabul edilen çalışan grubuna ne ad verilir?","o":["Benzer maruziyet grubu","Risk grubu","Kontrol grubu","Hassas grup","Vardiya grubu"],"a":0},{"num":138,"q":"İş hijyeni ölçümlerinde, solunabilir toz içindeki kristal silika (kuvars) miktarının belirlenmesinde kullanılan analiz yöntemi aşağıdakilerden hangisidir?","o":["Gaz kromatografisi","Faz kontrast mikroskobu","Atomik absorpsiyon spektrometresi","Fotoiyonizasyon","X-ışını kırınımı (XRD)"],"a":4},{"num":139,"q":"İş hijyeni ölçümlerinde, çalışanın üzerine takılarak vardiya boyunca maruz kaldığı gürültü dozunu kaydeden cihaz aşağıdakilerden hangisidir?","o":["Lüksmetre","Kişisel gürültü dozimetresi","Anemometre","İvmeölçer","Psikrometre"],"a":1},{"num":140,"q":"I. Gravimetrik toz örneklemesi / II. Elektrokimyasal sensörlü gaz dedektörüI / II. Kolorimetrik dedektör tüpü — İş hijyeni ölçümlerinde yukarıda verilen yöntem ve cihazlardan hangileri doğrudan okumalı (anlık sonuç veren) ölçüm araçları arasında yer alır?","o":["Yalnız I","Yalnız II","I ve II","II ve III","I, II ve III"],"a":3},{"num":141,"q":"İş hijyeni ölçümlerinde, ses seviyesi ölçerin ölçüm öncesi ve sonrası doğruluğunu kontrol etmek için kullanılan cihaz aşağıdakilerden hangisidir?","o":["Pitot tüpü","Akustik kalibratör","Rotametre","Lüksmetre","Sabun köpüğü metresi"],"a":1},{"num":142,"q":"İş hijyeni ölçümlerinde, kapalı alanlara girişten önce yanıcı gazların patlama alt sınırına (LEL) göre yüzdesinin belirlenmesinde kullanılan cihaz aşağıdakilerden hangisidir?","o":["Lüksmetre","Sonometre","Siklon","Yanıcı gaz dedektörü (eksplozimetre)","Gravimetrik örnekleyici"],"a":3},{"num":143,"q":"İş hijyeni ölçümlerinde, 8 saatlik zaman ağırlıklı ortalama (TWA) maruziyetin belirlenmesi amacıyla yapılan örneklemede en uygun örnekleme süresi aşağıdakilerden hangisidir?","o":["1 dakika","15 dakika","Vardiyanın tamamını veya büyük bölümünü temsil eden süre","Öğle arası süresi","30 saniye"],"a":2}],"cheatsheet":[["Toz Konsantrasyonu","C (mg/m³) = Kütle (mg) / [Debi (L/dk) × Süre (dk) / 1000]"],["Gaz Birim Dönüşümü","mg/m³ = (ppm × MA) / 24,45 (25 °C, 1 atm) · Benzen 1 ppm ≈ 3,19 mg/m³"],["Analiz Yöntemleri","Toz: Gravimetri · Çözücü: GC · Metal: AAS · Silika: XRD · Asbest: PCM"],["Doğrudan Okuma","VOC: PID · %LEL: Eksplozimetre · Işık: Lüksmetre · Hava hızı: Anemometre · Isı: WBGT"],["Kalite & Standart","Akreditasyon: TS EN ISO/IEC 17025 · Strateji: TS EN 689 (SEG) · Pompa: Önce & Sonra kalibrasyon"]],"labTitle":"Gravimetrik Toz & ppm ↔ mg/m³ Dönüşüm Laboratuvarı","labDesc":"Pompa debisi/süresinden toz konsantrasyonu (mg/m³) ve 25 °C gaz birim dönüştürücü"};
 
 const TOOLS = [
   {k:"lab", l:"Uygulama Lab", ic:"i-lab", c:"--t-lab", feat:1},
   {k:"case", l:"Vaka Oyunu", ic:"i-case", c:"--t-case", feat:1},
   {k:"match", l:"Eşleştirme", ic:"i-match", c:"--t-match", feat:1},
   {k:"quiz", l:"Sınav ("+DATA.quiz.length+" Soru)", ic:"i-quiz", c:"--t-quiz", feat:1},
-  {k:"audio", l:"Sesli Özet", ic:"i-audio", c:"--t-audio"},
+  {k:"video", l:"Video Özeti", ic:"i-video", c:"--t-slide", feat:1},
+  {k:"audio", l:"Sesli Anlatım", ic:"i-audio", c:"--t-audio"},
   {k:"slides", l:"Sunum ("+DATA.slides.length+")", ic:"i-slide", c:"--t-slide"},
   {k:"cards", l:"Bilgi Kartları", ic:"i-cards", c:"--t-cards"},
   {k:"map", l:"Zihin Haritası", ic:"i-map", c:"--t-map"},
@@ -312,7 +314,8 @@ const ITEMS = [
   {id:"case", k:"case", title:DATA.title + " · Vaka Simülasyonu", meta:DATA.caseStages.length + " aşamalı karar oyunu"},
   {id:"match", k:"match", title:"Kavram & Mevzuat Eşleştirme", meta:DATA.match.length + " eşleştirme alıştırması"},
   {id:"quiz", k:"quiz", title:"ISG 4003 · " + DATA.weekNum + ". Hafta Sınavı", meta:DATA.quiz.length + " soru · Çalışma / Sınav modu"},
-  {id:"audio", k:"audio", title:"Sesli Ders Özeti (Podcast)", meta:DATA.audio.length + " bölüm · Türkçe seslendirme"},
+  {id:"video", k:"video", title:"Sesli Video Özeti", meta:DATA.slides.length + " slayt · Doğal Türkçe MP3 senkronlu"},
+  {id:"audio", k:"audio", title:"Sesli Ders Anlatımı (MP3)", meta:DATA.audio.length + " bölüm · Doğal Türkçe nöral ses"},
   {id:"slides", k:"slides", title:"Haftalık Ders Sunumu", meta:DATA.slides.length + " slayt · Konuşmacı notlu"},
   {id:"cards", k:"cards", title:"Hızlı Tekrar Bilgi Kartları", meta:DATA.cards.length + " kart · Ustalık takipli"},
   {id:"map", k:"map", title:"Kavram & Mevzuat Haritası", meta:"Aranabilir etkileşimli zihin haritası"},
@@ -435,6 +438,7 @@ function renderChatIntro(){
       <div class="ov-stats">${DATA.kpis.map(k => `<div class="ov-stat"><b>${esc(k.v)}</b><span>${esc(k.l)}</span></div>`).join("")}</div>
       <div class="row" style="margin:10px 0 14px">
         <button class="btn accent sm" data-open="lab">${ic("i-lab")}Uygulama Lab</button>
+        <button class="btn sm" data-open="video">${ic("i-video")}Sesli Video Özeti</button>
         <button class="btn sm" data-open="case">${ic("i-case")}Vaka Oyunu</button>
         <button class="btn sm" data-open="quiz">${ic("i-quiz")}Sınavı Başlat (${DATA.quiz.length} Soru)</button>
         <button class="btn sm" data-open="slides">${ic("i-slide")}Sunum</button>
@@ -670,61 +674,260 @@ function openQuiz(){
   render();
 }
 
-/* Stüdyo 5: Sesli Özet (Podcast) */
+/* Stüdyo 5: Sesli Ders Anlatımı (Gerçek Doğal Türkçe MP3) */
 function openAudio(){
   markDone("audio");
-  let idx = 0, playing = false;
-  function speakCur(){
-    if(!window.speechSynthesis){ toast("Tarayıcınız sesli okumayı desteklemiyor."); return; }
-    speechSynthesis.cancel();
-    if(idx >= DATA.audio.length){ playing = false; render(); return; }
-    const u = new SpeechSynthesisUtterance(DATA.audio[idx].t);
-    u.lang = "tr-TR"; u.rate = 1.02;
-    u.onend = () => { if(playing){ idx++; if(idx < DATA.audio.length){ render(); speakCur(); } else { playing = false; render(); } } };
-    speechSynthesis.speak(u);
+  let idx = 0, rate = 1.0, audioEl = null;
+  const fmtTime = sec => {
+    if(!isFinite(sec) || sec < 0) return "00:00";
+    const m = Math.floor(sec / 60), s = Math.floor(sec % 60);
+    return String(m).padStart(2,"0") + ":" + String(s).padStart(2,"0");
+  };
+  function stopAudio(){
+    if(audioEl){ try{ audioEl.pause(); audioEl.src = ""; }catch(e){} audioEl = null; }
   }
-  onCloseViewer = () => { playing = false; if(window.speechSynthesis) speechSynthesis.cancel(); };
-  function render(){
+  onCloseViewer = () => stopAudio();
+
+  function loadAndPlay(autoPlay){
+    stopAudio();
+    const track = DATA.audio[idx];
+    if(!track) return;
+    audioEl = new Audio(track.mp3);
+    audioEl.playbackRate = rate;
+    const playBtn = $("#auToggle"), bar = $("#auRange"), curEl = $("#auCur"), durEl = $("#auDur"), statusEl = $("#auStatus");
+    const syncBtn = () => { if(playBtn) playBtn.textContent = (audioEl && !audioEl.paused) ? "⏸ Duraklat" : "▶ Dinle"; };
+    audioEl.addEventListener("loadedmetadata", () => {
+      if(durEl) durEl.textContent = fmtTime(audioEl.duration);
+      if(bar) bar.max = Math.floor(audioEl.duration || 100);
+    });
+    audioEl.addEventListener("timeupdate", () => {
+      if(curEl) curEl.textContent = fmtTime(audioEl.currentTime);
+      if(bar && isFinite(audioEl.duration) && audioEl.duration > 0){
+        bar.max = Math.floor(audioEl.duration);
+        bar.value = Math.floor(audioEl.currentTime);
+      }
+    });
+    audioEl.addEventListener("play", () => { syncBtn(); if(statusEl) statusEl.textContent = "Çalıyor · Doğal Türkçe Nöral Anlatım (MP3)"; });
+    audioEl.addEventListener("pause", () => { syncBtn(); if(statusEl) statusEl.textContent = "Duraklatıldı"; });
+    audioEl.addEventListener("ended", () => {
+      if(idx < DATA.audio.length - 1){ idx++; render(true); }
+      else { syncBtn(); if(statusEl) statusEl.textContent = "Tüm bölümler tamamlandı ✓"; }
+    });
+    audioEl.addEventListener("error", () => {
+      if(statusEl) statusEl.textContent = "Ses dosyası yüklenemedi (" + track.mp3 + ")";
+    });
+    if(autoPlay){ audioEl.play().catch(() => syncBtn()); }
+    syncBtn();
+  }
+
+  function render(autoPlay = false){
+    const curTrack = DATA.audio[idx];
     openViewer({
-      title:"Sesli Ders Özeti (Podcast)", icon:"i-audio", c:"--t-audio",
-      meta:`Bölüm ${Math.min(idx+1,DATA.audio.length)} / ${DATA.audio.length} · Türkçe Seslendirme`,
-      html:`<div style="max-width:740px;margin:0 auto;display:grid;gap:12px">
-        <div class="row" style="justify-content:center;padding:12px;background:var(--surface-2);border-radius:12px">
-          <button class="btn primary" id="auToggle">${playing ? "⏸ Duraklat" : "▶ Sesli Dinle"}</button>
-          <button class="btn sm" id="auReset">Baştan Başla</button>
+      title:"Sesli Ders Anlatımı (Nöral MP3)", icon:"i-audio", c:"--t-audio",
+      meta:`Bölüm ${idx+1} / ${DATA.audio.length} · ${esc(curTrack.s)} · Doğal Türkçe Öğretim Elemanı Sesi`,
+      html:`<div style="max-width:780px;margin:0 auto;display:grid;gap:14px">
+        <div style="padding:16px;background:var(--surface-2);border:1px solid var(--line);border-radius:14px;display:grid;gap:12px">
+          <div class="row" style="justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+            <div>
+              <span class="badge accent">${esc(curTrack.s)}</span>
+              <div id="auStatus" class="small muted" style="margin-top:4px">Dinlemek için oynat tuşuna basın · Doğal Türkçe MP3</div>
+            </div>
+            <div class="row" style="gap:6px">
+              <button class="btn sm" id="auPrev" ${idx===0?"disabled":""}>⏮ Önceki</button>
+              <button class="btn primary" id="auToggle">▶ Dinle</button>
+              <button class="btn sm" id="auNext" ${idx===DATA.audio.length-1?"disabled":""}>Sonraki ⏭</button>
+            </div>
+          </div>
+          <div class="row" style="gap:10px;align-items:center">
+            <span id="auCur" class="small" style="font-family:var(--f-mono);min-width:44px">00:00</span>
+            <input id="auRange" type="range" min="0" max="100" value="0" style="flex:1;accent-color:var(--accent)">
+            <span id="auDur" class="small" style="font-family:var(--f-mono);min-width:44px">${esc(curTrack.dur || "01:30")}</span>
+          </div>
+          <div class="row" style="justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+            <span class="small muted">Oynatma Hızı:</span>
+            <div class="row" style="gap:6px">
+              ${[0.85, 1.0, 1.15, 1.25].map(r => `<button class="btn sm ${rate===r?"primary":""}" data-rate="${r}">${r}×</button>`).join("")}
+            </div>
+          </div>
         </div>
-        <div style="display:grid;gap:8px">
-          ${DATA.audio.map((line,i) => `<div data-au="${i}" style="cursor:pointer;padding:11px 14px;border-radius:11px;border:1px solid ${i===idx?"var(--accent)":"var(--line)"};background:${i===idx?"var(--accent-soft)":"var(--surface-2)"}">
-            <b style="font-size:.82rem;color:var(--accent)">${esc(line.s)}</b>
-            <p style="margin:3px 0 0">${esc(line.t)}</p>
+        <div style="display:grid;gap:9px">
+          ${DATA.audio.map((line,i) => `<div data-au="${i}" style="cursor:pointer;padding:13px 16px;border-radius:12px;border:1px solid ${i===idx?"var(--accent)":"var(--line)"};background:${i===idx?"var(--accent-soft)":"var(--surface-2)"}">
+            <div class="row" style="justify-content:space-between;margin-bottom:4px">
+              <b style="font-size:.88rem;color:var(--accent)">${i===idx?"🔊 ":""}${esc(line.s)}</b>
+              <span class="small muted" style="font-family:var(--f-mono)">${esc(line.dur || "")}</span>
+            </div>
+            <p style="margin:0;line-height:1.6">${esc(line.t)}</p>
           </div>`).join("")}
         </div>
       </div>`
     });
+    loadAndPlay(autoPlay);
     $("#auToggle").onclick = () => {
-      if(playing){ playing = false; speechSynthesis.cancel(); render(); }
-      else { playing = true; render(); speakCur(); }
+      if(!audioEl) loadAndPlay(true);
+      else if(audioEl.paused) audioEl.play().catch(()=>{});
+      else audioEl.pause();
     };
-    $("#auReset").onclick = () => { idx = 0; playing = true; render(); speakCur(); };
-    $("#vBody").querySelectorAll("[data-au]").forEach(el => el.onclick = () => { idx = +el.dataset.au; playing = true; render(); speakCur(); });
+    $("#auPrev").onclick = () => { if(idx > 0){ idx--; render(true); } };
+    $("#auNext").onclick = () => { if(idx < DATA.audio.length - 1){ idx++; render(true); } };
+    $("#auRange").oninput = e => { if(audioEl && isFinite(audioEl.duration)) audioEl.currentTime = +e.target.value; };
+    $("#vBody").querySelectorAll("[data-rate]").forEach(b => b.onclick = () => {
+      rate = +b.dataset.rate;
+      if(audioEl) audioEl.playbackRate = rate;
+      $("#vBody").querySelectorAll("[data-rate]").forEach(x => x.classList.toggle("primary", +x.dataset.rate === rate));
+    });
+    $("#vBody").querySelectorAll("[data-au]").forEach(el => el.onclick = () => { idx = +el.dataset.au; render(true); });
   }
-  render();
+  render(false);
 }
 
-/* Stüdyo 6: Ders Sunumu */
+/* Stüdyo 5B: Sesli Video Özeti (Slayt + Gerçek MP3 Senkronlu Video Oynatıcı) */
+function openVideo(){
+  markDone("video");
+  let chIdx = 0, rate = 1.0, showSubs = true, vidAudio = null;
+  const fmt = sec => {
+    if(!isFinite(sec) || sec < 0) return "00:00";
+    return String(Math.floor(sec/60)).padStart(2,"0") + ":" + String(Math.floor(sec%60)).padStart(2,"0");
+  };
+  function stopVid(){
+    if(vidAudio){ try{ vidAudio.pause(); vidAudio.src = ""; }catch(e){} vidAudio = null; }
+  }
+  onCloseViewer = () => stopVid();
+
+  function slidesForChapter(cIdx){
+    const mp3 = DATA.audio[cIdx]?.mp3;
+    const matched = DATA.slides.filter(s => s.mp3 === mp3);
+    if(matched.length) return matched;
+    const per = Math.max(1, Math.ceil(DATA.slides.length / Math.max(1, DATA.audio.length)));
+    return DATA.slides.slice(cIdx * per, (cIdx + 1) * per).length ? DATA.slides.slice(cIdx * per, (cIdx + 1) * per) : [DATA.slides[0]];
+  }
+
+  function renderSlideVisual(sl, subText){
+    const stage = $("#vidStage");
+    if(!stage || !sl) return;
+    stage.innerHTML = `
+      <div style="display:grid;gap:10px;align-content:center;min-height:290px">
+        <span style="font:600 .78rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:#f5c22b">${esc(sl.kick || ("Bölüm " + (chIdx+1)))}</span>
+        <h2 style="font-size:clamp(1.35rem,2.4vw,1.95rem);color:#ffffff;margin:0;line-height:1.2">${esc(sl.title)}</h2>
+        ${sl.items ? `<ul style="margin:6px 0 0;padding-left:1.25rem;display:grid;gap:7px;color:#e2e8f0;font-size:.98rem;line-height:1.5">${sl.items.map(it => `<li>${esc(it)}</li>`).join("")}</ul>` : ""}
+      </div>
+      ${showSubs ? `<div style="margin-top:12px;padding:10px 14px;border-radius:10px;background:rgba(0,0,0,.58);border:1px solid rgba(255,255,255,.12);color:#f8fafc;font-size:.88rem;line-height:1.5">${esc(subText)}</div>` : ""}
+    `;
+  }
+
+  function loadChapter(autoPlay){
+    stopVid();
+    const tr = DATA.audio[chIdx];
+    const chSlides = slidesForChapter(chIdx);
+    const sentences = tr.t.split(/(?<=[.!?])\s+/).filter(Boolean);
+    let lastSubIdx = -1, lastSlIdx = -1;
+    renderSlideVisual(chSlides[0], sentences[0] || tr.t);
+
+    vidAudio = new Audio(tr.mp3);
+    vidAudio.playbackRate = rate;
+    const btn = $("#vidPlay"), bar = $("#vidBar"), cur = $("#vidCur"), dur = $("#vidDur");
+    const syncBtn = () => { if(btn) btn.textContent = (vidAudio && !vidAudio.paused) ? "⏸ Duraklat" : "▶ Videoyu Oynat"; };
+
+    vidAudio.addEventListener("loadedmetadata", () => {
+      if(dur) dur.textContent = fmt(vidAudio.duration);
+      if(bar) bar.max = Math.floor(vidAudio.duration || 100);
+    });
+    vidAudio.addEventListener("timeupdate", () => {
+      if(cur) cur.textContent = fmt(vidAudio.currentTime);
+      if(bar && isFinite(vidAudio.duration) && vidAudio.duration > 0){
+        bar.max = Math.floor(vidAudio.duration);
+        bar.value = Math.floor(vidAudio.currentTime);
+        const pct = vidAudio.currentTime / vidAudio.duration;
+        const slIdx = Math.min(chSlides.length - 1, Math.floor(pct * chSlides.length));
+        const subIdx = Math.min(sentences.length - 1, Math.floor(pct * sentences.length));
+        if(slIdx !== lastSlIdx || subIdx !== lastSubIdx){
+          lastSlIdx = slIdx; lastSubIdx = subIdx;
+          renderSlideVisual(chSlides[slIdx], sentences[subIdx] || tr.t);
+        }
+      }
+    });
+    vidAudio.addEventListener("play", syncBtn);
+    vidAudio.addEventListener("pause", syncBtn);
+    vidAudio.addEventListener("ended", () => {
+      if(chIdx < DATA.audio.length - 1){ chIdx++; render(true); }
+      else { syncBtn(); toast("Sesli Video Özeti tamamlandı ✓"); }
+    });
+    if(autoPlay) vidAudio.play().catch(() => syncBtn());
+    syncBtn();
+  }
+
+  function render(autoPlay = false){
+    const tr = DATA.audio[chIdx];
+    openViewer({
+      title:"Sesli Video Özeti", icon:"i-video", c:"--t-slide",
+      meta:`Bölüm ${chIdx+1} / ${DATA.audio.length} · ${esc(tr.s)} · Doğal Türkçe MP3`,
+      actions:`<button class="btn sm" id="vidSubBtn">${showSubs?"Altyazı: Açık":"Altyazı: Kapalı"}</button>`,
+      html:`<div style="max-width:860px;margin:0 auto;display:grid;gap:14px">
+        <div style="border-radius:16px;overflow:hidden;background:linear-gradient(135deg,#0f172a 0%,#1e293b 55%,#16243d 100%);border:1px solid #334155;box-shadow:0 12px 32px rgba(0,0,0,.28)">
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 18px;background:rgba(0,0,0,.35);border-bottom:1px solid rgba(255,255,255,.08);color:#cbd5e1;font-size:.82rem">
+            <span>🎬 ESTÜ · ${esc(MODULE_META.course)} · ${DATA.weekNum}. Hafta Video Özeti</span>
+            <span style="font-family:var(--f-mono)">Bölüm ${chIdx+1}/${DATA.audio.length}</span>
+          </div>
+          <div id="vidStage" style="padding:24px 28px;min-height:360px;display:flex;flex-direction:column;justify-content:space-between"></div>
+          <div style="padding:12px 18px;background:rgba(0,0,0,.5);border-top:1px solid rgba(255,255,255,.08);display:grid;gap:10px;color:#f8fafc">
+            <div class="row" style="gap:10px;align-items:center">
+              <span id="vidCur" class="small" style="font-family:var(--f-mono);min-width:44px">00:00</span>
+              <input id="vidBar" type="range" min="0" max="100" value="0" style="flex:1;accent-color:#f5c22b">
+              <span id="vidDur" class="small" style="font-family:var(--f-mono);min-width:44px">${esc(tr.dur||"01:25")}</span>
+            </div>
+            <div class="row" style="justify-content:space-between;flex-wrap:wrap;gap:8px">
+              <div class="row" style="gap:6px">
+                <button class="btn sm" id="vidPrev" ${chIdx===0?"disabled":""}>⏮ Önceki</button>
+                <button class="btn primary sm" id="vidPlay">▶ Videoyu Oynat</button>
+                <button class="btn sm" id="vidNext" ${chIdx===DATA.audio.length-1?"disabled":""}>Sonraki ⏭</button>
+              </div>
+              <div class="row" style="gap:5px">
+                ${[0.85,1.0,1.15,1.25].map(r=>`<button class="btn sm ${rate===r?"primary":""}" data-vrate="${r}">${r}×</button>`).join("")}
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row" style="flex-wrap:wrap;gap:6px">
+          ${DATA.audio.map((a,i)=>`<button class="btn sm ${i===chIdx?"primary":""}" data-vch="${i}">${i+1}. ${esc(a.s.replace(/^Bölüm \d+\s*·\s*/,""))}</button>`).join("")}
+        </div>
+      </div>`
+    });
+    loadChapter(autoPlay);
+    $("#vidPlay").onclick = () => {
+      if(!vidAudio) loadChapter(true);
+      else if(vidAudio.paused) vidAudio.play().catch(()=>{});
+      else vidAudio.pause();
+    };
+    $("#vidPrev").onclick = () => { if(chIdx > 0){ chIdx--; render(true); } };
+    $("#vidNext").onclick = () => { if(chIdx < DATA.audio.length - 1){ chIdx++; render(true); } };
+    $("#vidBar").oninput = e => { if(vidAudio && isFinite(vidAudio.duration)) vidAudio.currentTime = +e.target.value; };
+    $("#vidSubBtn").onclick = () => { showSubs = !showSubs; $("#vidSubBtn").textContent = showSubs ? "Altyazı: Açık" : "Altyazı: Kapalı"; loadChapter(vidAudio && !vidAudio.paused); };
+    $("#vBody").querySelectorAll("[data-vrate]").forEach(b => b.onclick = () => {
+      rate = +b.dataset.vrate; if(vidAudio) vidAudio.playbackRate = rate;
+      $("#vBody").querySelectorAll("[data-vrate]").forEach(x => x.classList.toggle("primary", +x.dataset.vrate === rate));
+    });
+    $("#vBody").querySelectorAll("[data-vch]").forEach(b => b.onclick = () => { chIdx = +b.dataset.vch; render(true); });
+  }
+  render(false);
+}
+
+/* Stüdyo 6: Ders Sunumu (12 Slayt + Bölüm Seslendirme Desteği) */
 function openSlides(){
   markDone("slides");
-  let idx = 0;
+  let idx = 0, slideAudio = null;
+  const stopSlideAudio = () => { if(slideAudio){ try{ slideAudio.pause(); slideAudio.src=""; }catch(e){} slideAudio = null; } };
+  onCloseViewer = () => stopSlideAudio();
   function render(){
+    stopSlideAudio();
     const s = DATA.slides[idx];
     openViewer({
       title:"Haftalık Ders Sunumu", icon:"i-slide", c:"--t-slide",
       meta:`Slayt ${idx+1} / ${DATA.slides.length}`, printable:true,
+      actions: s.mp3 ? `<button class="btn sm accent" id="slSpeak">🔊 Bu Bölümü Dinle</button>` : "",
       html:`<div style="max-width:820px;margin:0 auto;display:grid;gap:14px">
         <div class="slide-box ${idx===0?"cover":""}">
           <span class="kick">${esc(s.kick)}</span>
           <h2>${esc(s.title)}</h2>
-          ${s.items ? `<ul style="margin:6px 0 0;padding-left:1.3rem;display:grid;gap:7px;font-size:1.05rem">${s.items.map(it => `<li>${esc(it)}</li>`).join("")}</ul>` : ""}
+          ${s.items ? `<ul style="margin:8px 0 0;padding-left:1.3rem;display:grid;gap:8px;font-size:1.05rem;line-height:1.55">${s.items.map(it => `<li>${esc(it)}</li>`).join("")}</ul>` : ""}
         </div>
         ${s.note ? `<div class="lab-res small"><b>Konuşmacı Notu:</b> ${esc(s.note)}</div>` : ""}
         <div class="row" style="justify-content:space-between">
@@ -736,6 +939,14 @@ function openSlides(){
     });
     $("#slPrev").onclick = () => { idx--; render(); };
     $("#slNext").onclick = () => { idx++; render(); };
+    const spk = $("#slSpeak");
+    if(spk && s.mp3){
+      spk.onclick = () => {
+        if(slideAudio && !slideAudio.paused){ slideAudio.pause(); spk.textContent = "🔊 Bu Bölümü Dinle"; return; }
+        if(!slideAudio){ slideAudio = new Audio(s.mp3); slideAudio.onended = () => { spk.textContent = "🔊 Bu Bölümü Dinle"; }; }
+        slideAudio.play().then(() => { spk.textContent = "⏸ Sesi Durdur"; }).catch(() => toast("Ses oynatılamadı."));
+      };
+    }
   }
   render();
 }
@@ -994,7 +1205,7 @@ function openShareModal(){
 }
 
 /* Stüdyo Render & Olaylar */
-const OPEN = {lab:openLab, case:openCase, match:openMatch, quiz:openQuiz, audio:openAudio, slides:openSlides, cards:openCards, map:openMap, cheatsheet:openCheatSheet, stats:openStatsModal};
+const OPEN = {lab:openLab, case:openCase, match:openMatch, quiz:openQuiz, video:openVideo, audio:openAudio, slides:openSlides, cards:openCards, map:openMap, cheatsheet:openCheatSheet, stats:openStatsModal};
 function renderStudio(){
   $("#tiles").innerHTML = TOOLS.map(t => `<button class="tile ${t.feat?"feat":""}" data-open="${t.k}" style="--c:var(${t.c})">${ic(t.ic)}<span>${esc(t.l)}</span></button>`).join("");
   $("#items").innerHTML = ITEMS.map(i => {

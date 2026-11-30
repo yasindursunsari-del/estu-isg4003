@@ -193,6 +193,7 @@ table.tbl td{padding:8px 11px;border-bottom:1px solid var(--line)}
   <symbol id="i-match" viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5"/><rect x="3" y="13" width="7" height="7" rx="1.5"/><rect x="14" y="13" width="7" height="7" rx="1.5"/></symbol>
   <symbol id="i-quiz" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14M12 17.5v.01"/></symbol>
   <symbol id="i-audio" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></symbol>
   <symbol id="i-slide" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
   <symbol id="i-cards" viewBox="0 0 24 24"><rect x="7" y="3" width="13" height="15" rx="2"/><path d="M4 7v12a2 2 0 0 0 2 2h10"/></symbol>
   <symbol id="i-map" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M7 12h10M7 12c5 0 5-7 10-7M7 12c5 0 5 7 10 7"/></symbol>
@@ -292,14 +293,15 @@ table.tbl td{padding:8px 11px;border-bottom:1px solid var(--line)}
 
 <script>
 const MODULE_META = {"key":"isg4003_h1","classCode":"ESTU-ISG4003-H1","localNs":"isg4003_w1.","course":"ISG 4003","week":"1. Hafta","title":"4857 Sayılı İş Kanunu (Genel Çerçeve)","hasMatch":true,"matchTotal":8,"hasCase":true};
-const DATA = {"weekNum":1,"title":"4857 Sayılı İş Kanunu (Genel Çerçeve)","subtitle":"İş ilişkisi, sözleşme türleri, fesih, iş güvencesi ve temel çalışma ilkeleri","kpis":[{"v":"2003","l":"4857 Yürürlük Yılı"},{"v":"2 / 4 / 6 / 8 hf","l":"İhbar Bildirim Süreleri"},{"v":"30 İşçi · 6 Ay","l":"İş Güvencesi Şartı"},{"v":"6 İş Günü","l":"Haklı Fesih Hak Düşürücü"}],"overview":"2003 yılında yürürlüğe giren 4857 sayılı İş Kanunu, işçi ve işveren arasındaki iş sözleşmesine dayalı çalışma ilişkilerinin anayasasıdır. Bu haftada kapsam ve istisnalar, alt işveren ilişkisi, sözleşme türleri, deneme ve ihbar süreleri, iş güvencesi (30 işçi / 6 ay kıdem), haklı fesih ve toplu işçi çıkarma kurallarını inceliyoruz.","sources":[{"id":1,"kind":"law","title":"4857 Sayılı İş Kanunu (md. 1–39)","text":["Amaç (md. 1): İşverenler ile bir iş sözleşmesine dayanarak çalıştırılan işçilerin çalışma şartları ve çalışma ortamına ilişkin hak ve sorumluluklarını düzenlemektedir.","Tanımlar (md. 2): Bir iş sözleşmesine dayanarak çalışan gerçek kişiye işçi; işçi çalıştıran gerçek veya tüzel kişiye işveren; işveren adına hareket eden ve işin, işyerinin ve işletmenin yönetiminde görev alanlara işveren vekili denir. Yardımcı işlerde veya işletmenin ve işin gereği uzmanlık gerektiren işlerde iş alan ve işçilerini yalnızca bu işyerinde çalıştıran işveren alt işverendir.","İstisnalar (md. 4): Deniz ve hava taşıma işleri, 50'den az işçi çalıştırılan tarım ve orman işleri, ev hizmetleri, sporcular, rehabilite edilenler ve 507 sayılı Kanuna tabi üç kişinin çalıştığı işyerleri kapsam dışıdır; ancak kıyılarda yükleme-boşaltma, tarım aletleri fabrikaları ve halka açık park-bahçe işleri Kanun kapsamındadır."]},{"id":2,"kind":"law","title":"Sözleşme Türleri, Deneme ve Fesih (md. 8–29)","text":["Süresi 1 yıl ve daha fazla olan iş sözleşmelerinin yazılı şekilde yapılması zorunludur (md. 8). Deneme süresi toplu iş sözleşmeleri hariç en çok 2 aydır (md. 15). Belirli süreli sözleşme esaslı bir neden olmadan üst üste yapılırsa başlangıçtan itibaren belirsiz süreli sayılır.","Bildirim (ihbar) süreleri (md. 17): 6 aydan az kıdemde 2 hafta; 6 ay–1,5 yıl arası 4 hafta; 1,5–3 yıl arası 6 hafta; 3 yıldan fazla kıdemde 8 haftadır.","İş güvencesi (md. 18–21): 30 veya daha fazla işçi çalıştıran işyerinde en az 6 ay kıdemi olan belirsiz süreli işçinin feshi geçerli sebebe dayanmalıdır. İşe iade kararına rağmen 1 ay içinde başlatılmayan işçiye 4–8 aylık ücret tutarında tazminat ödenir.","Haklı fesih (md. 24–26): Ardı ardına 2 iş günü veya bir ayda iki defa tatil ertesi ya da bir ayda 3 iş günü devamsızlık işverene haklı fesih hakkı verir. Ahlak ve iyi niyete aykırılıkta fesih yetkisi öğrenmeden itibaren 6 iş günü içinde kullanılmalıdır. Zorlayıcı sebep 1 haftadan fazla sürerse işçi haklı fesih yapabilir."]},{"id":3,"kind":"doc","title":"Ücret, Eşit Davranma, Özlük ve Engelli İstihdamı","text":["Eşit davranma ilkesine aykırılıkta işçi 4 aya kadar ücreti tutarında tazminat talep edebilir (md. 5). Ücreti ödeme gününden itibaren 20 gün içinde mücbir neden dışında ödenmeyen işçi iş görme borcundan kaçınabilir (md. 34).","50 veya daha fazla işçi çalıştıran özel sektör işyerlerinde %3 engelli işçi çalıştırma zorunluluğu vardır (md. 30). Toplu işçi çıkarma eşikleri: 20–100 işçide en az 10; 101–300 işçide en az %10; 301 ve üzerinde en az 30 işçidir (md. 29).","İşyeri devrinde devreden işverenin sorumluluğu devir tarihinden itibaren 2 yıl ile sınırlıdır (md. 6). İşveren her işçi için özlük dosyası (md. 75) düzenlemek ve ayrılan işçiye çalışma belgesi (md. 28) vermek zorundadır. Asgari ücret en geç 2 yılda bir (uygulamada yılda bir) belirlenir."]}],"kb":[{"q":"4857 sayılı İş Kanunu'nda ihbar (bildirim) süreleri kıdeme göre nasıl hesaplanır?","a":"4857 md. 17'ye göre: 6 aydan az çalışan için 2 hafta, 6 ay–1,5 yıl arası 4 hafta, 1,5–3 yıl arası 6 hafta, 3 yıldan fazla çalışan için 8 hafta önceden bildirim gerekir [2]."},{"q":"İş güvencesi (işe iade) şartları ve tazminatı nedir?","a":"İşyerinde en az 30 işçi çalışıyor olması ve işçinin en az 6 ay kıdeminin bulunması gerekir. İşe iade kararına rağmen 1 ay içinde başlatmayan işveren 4–8 aylık ücret tutarında işe başlatmama tazminatı öder [2]."},{"q":"Hangi devamsızlık hâlleri işverene haklı fesih hakkı verir?","a":"İzinsiz ve haklı sebep olmaksızın ardı ardına 2 iş günü, bir ay içinde iki defa tatil gününden sonraki iş günü veya bir ayda toplam 3 iş günü devamsızlık haklı fesih sebebidir; yetki 6 iş günü içinde kullanılmalıdır [2]."},{"q":"Ücret ödenmezse işçinin işten kaçınma hakkı ne zaman doğar?","a":"4857 md. 34'e göre ücreti ödeme gününden itibaren 20 gün içinde mücbir bir neden dışında ödenmeyen işçi iş görme borcunu yerine getirmekten kaçınabilir [3]."}],"audio":[{"s":"Prof. Dr. Yasin Dursun SARI","t":"ISG 4003 dersimizin ilk haftasında çalışma hayatının temel yasası olan 2003 tarihli 4857 sayılı İş Kanunu'nun genel çerçevesini ele alıyoruz."},{"s":"Konu Özeti","t":"4857 sayılı Kanun'da işçi, işveren, işveren vekili ve alt işveren tanımları hukuki sorumlulukların temelini oluşturur. 1 yıl ve üzeri sözleşmeler yazılı olmak zorundadır; deneme süresi en çok 2 aydır."},{"s":"Sınav İpucu","t":"İhbar süreleri 2, 4, 6 ve 8 haftadır. İş güvencesi için 30 işçi ve 6 ay kıdem aranır; işe başlatmama tazminatı 4 ila 8 aylık ücrettir. Eşit davranma tazminatı ise en çok 4 aylık ücrettir."},{"s":"Saha Uygulaması","t":"Ücreti 20 gün ödenmeyen işçi çalışmaktan kaçınabilir. 50 ve üzeri işçi çalıştıran özel işyerlerinde yüzde 3 engelli istihdamı zorunludur. 4857'deki İSG hükümlerinin önemli kısmı 2012'de 6331 sayılı Kanun'a aktarılmıştır."}],"slides":[{"kick":"ISG 4003 · 1. Hafta","title":"4857 Sayılı İş Kanunu (Genel Çerçeve)","items":["Amaç, kapsam ve istisnalar (md. 1–4)","İş sözleşmesi türleri, deneme ve ihbar süreleri","İş güvencesi, haklı fesih ve toplu işçi çıkarma","Ücret güvencesi, özlük dosyası ve çalışma belgesi"],"note":"2003'te yürürlüğe giren 4857, bireysel iş hukukunun temel metnidir."},{"kick":"Temel Kavramlar","title":"İşçi, İşveren Vekili ve Alt İşveren","items":["İşçi: İş sözleşmesine dayanarak çalışan gerçek kişi","İşveren vekili: İşveren adına hareket eden, yönetiminde görev alan kişi","Alt işveren: Yardımcı işlerde veya uzmanlık işlerinde iş alıp işçilerini yalnız bu işyerinde çalıştıran işveren","Ev hizmetleri kapsam dışı; kıyıda yükleme-boşaltma kapsam içi"],"note":"Alt işveren ilişkisinde asıl işveren işçilere karşı müteselsilen sorumludur."},{"kick":"Sözleşme & Bildirim","title":"Yazılı Şekil, Deneme ve İhbar Süreleri","items":["1 yıl ve üzeri sözleşmeler yazılı yapılır","Deneme süresi en çok 2 ay (TİS ile 4 ay)","İhbar: <6 ay → 2 hf | 6 ay–1,5 yıl → 4 hf | 1,5–3 yıl → 6 hf | >3 yıl → 8 hf","Çağrı üzerine çalışmada belirlenmemişse haftalık 20 saat sayılır"],"note":"Belirli süreli sözleşme esaslı neden olmadan yenilenirse belirsiz süreli olur."},{"kick":"Güvence & Fesih","title":"İş Güvencesi, Haklı Fesih ve Toplu Çıkarma","items":["İş güvencesi: ≥30 işçi + ≥6 ay kıdem; işe başlatmama tazminatı 4–8 ay","Eşit davranma aykırılığı tazminatı: en çok 4 aylık ücret","Ahlak/iyi niyet haklı fesih süresi: öğrenmeden itibaren 6 iş günü","Toplu çıkarma (101–300 işçi): en az %10 işçi"],"note":"Hastalık devamsızlığında bildirim süresini 6 hafta aşan hâlde işveren haklı fesih yapabilir."}],"map":{"t":"4857 Sayılı İş Kanunu","c":[{"t":"Temel Kavramlar","c":[{"t":"İşçi / İşveren / İşveren Vekili"},{"t":"Alt İşveren (md. 2)"},{"t":"İstisnalar: Ev hizmetleri kapsam dışı"}]},{"t":"Sözleşme & Süreler","c":[{"t":"≥1 yıl sözleşme: Yazılı"},{"t":"Deneme süresi: En çok 2 ay"},{"t":"İhbar: 2 – 4 – 6 – 8 hafta"}]},{"t":"Güvence & Haklar","c":[{"t":"İş güvencesi: 30 işçi / 6 ay"},{"t":"İşe başlatmama: 4–8 aylık ücret"},{"t":"Ücret ödenmezse 20 gün → kaçınma"}]},{"t":"İşveren Yükümlülükleri","c":[{"t":"Özlük dosyası (md. 75)"},{"t":"Çalışma belgesi (md. 28)"},{"t":"%3 Engelli istihdamı (≥50 işçi)"}]}]},"cards":[{"f":"4857 sayılı İş Kanunu hangi yıl yürürlüğe girdi?","b":"2003 yılında Resmî Gazete'de yayımlanarak yürürlüğe girdi."},{"f":"3 yıldan fazla kıdemde ihbar (bildirim) süresi kaç haftadır?","b":"8 hafta (md. 17)."},{"f":"İş güvencesi için gereken asgari işçi sayısı ve kıdem nedir?","b":"En az 30 işçi ve en az 6 ay kıdem (md. 18)."},{"f":"Ahlak ve iyi niyete aykırılıkta haklı fesih süresi kaç iş günüdür?","b":"Öğrenme tarihinden itibaren 6 iş günü (md. 26)."},{"f":"Ücret ödeme gününden kaç gün geçerse işçi çalışmaktan kaçınabilir?","b":"20 gün (mücbir neden dışında, md. 34)."},{"f":"50+ işçi çalıştıran özel sektörde engelli çalıştırma oranı kaçtır?","b":"%3 (md. 30)."},{"f":"İşyeri devrinde devreden işverenin sorumluluğu ne kadar sürer?","b":"Devir tarihinden itibaren 2 yıl (md. 6)."},{"f":"Hastalık devamsızlığı ihbar süresini kaç hafta aşarsa haklı fesih doğar?","b":"6 hafta (md. 25/I)."}],"match":[{"l":"1 yıl ve üzeri sözleşme","r":"Yazılı yapılma zorunluluğu"},{"l":"Deneme süresi (TİS hariç)","r":"En çok 2 ay"},{"l":"3 yıldan fazla kıdem ihbarı","r":"8 hafta"},{"l":"İş güvencesi eşiği","r":"30 işçi – 6 ay kıdem"},{"l":"İşe başlatmama tazminatı","r":"4–8 aylık ücret"},{"l":"Eşit davranma tazminatı","r":"En çok 4 aylık ücret"},{"l":"Ücret ödenmeme kaçınma","r":"20 gün"},{"l":"Ahlak/iyi niyet fesih süresi","r":"6 iş günü"}],"caseStages":[{"title":"Belirsiz Süreli Sözleşme Feshi","desc":"45 işçi çalıştıran bir üretim tesisinde 4 yıldır çalışan bir teknisyenin sözleşmesi geçerli sebep gösterilmeden feshedilmek isteniyor.","opts":[{"t":"8 hafta ihbar süresi tanınmalı ve iş güvencesi kapsamında geçerli sebep yazılı bildirilmelidir.","pts":10,"fb":"Doğru! 3 yıldan fazla kıdemde ihbar 8 haftadır; ≥30 işçi ve ≥6 ay kıdem olduğundan iş güvencesi uygulanır."},{"t":"4 hafta ihbar süresi yeterlidir, yazılı gerekçe gerekmez.","pts":2,"fb":"Eksik: 3 yıldan fazla kıdemde ihbar 8 haftadır ve iş güvencesinde yazılı geçerli sebep şarttır."},{"t":"Deneme süresi gerekçesiyle derhâl fesih yapılabilir.","pts":0,"fb":"Hatalı: Deneme süresi en fazla 2 aydır, 4 yıllık işçide uygulanamaz."}]},{"title":"Ücret Ödeme Gecikmesi","desc":"İşyerinde maaşlar mücbir bir sebep olmaksızın ödeme gününden 24 gün geçmesine rağmen yatırılmamıştır.","opts":[{"t":"İşçiler 20 günlük süre aşıldığı için iş görme borcunu yerine getirmekten kaçınabilirler.","pts":10,"fb":"Doğru! 4857 md. 34 uyarınca 20 gün içinde ödenmeyen ücrette işçinin çalışmaktan kaçınma hakkı doğar."},{"t":"İşçiler en az 60 gün beklemek zorundadır.","pts":0,"fb":"Hatalı: Yasal bekleme süresi 20 gündür."},{"t":"İşçiler kaçınırsa devamsızlıktan haklı fesih yapılır.","pts":0,"fb":"Hatalı: Yasal kaçınma hakkının kullanımı devamsızlık sayılmaz."}]},{"title":"Devamsızlık ve Hak Düşürücü Süre","desc":"Bir çalışan izinsiz ve haklı sebebi olmaksızın ardı ardına 2 iş günü işe gelmemiştir. İnsan kaynakları durumu tutanakla öğrenmiştir.","opts":[{"t":"Öğrenme tarihinden itibaren 6 iş günü içinde haklı nedenle derhâl fesih yetkisi kullanılabilir.","pts":10,"fb":"Doğru! Ardı ardına 2 iş günü devamsızlık md. 25/II-g kapsamındadır ve 6 iş günü içinde kullanılmalıdır."},{"t":"1 ay içinde herhangi bir gün fesih bildirimi yapılabilir.","pts":2,"fb":"Hatalı: Ahlak ve iyi niyet kurallarına aykırılıkta hak düşürücü süre 6 iş günüdür."},{"t":"Devamsızlık için en az 5 ardışık gün beklenmelidir.","pts":0,"fb":"Hatalı: Ardı ardına 2 iş günü devamsızlık yeterlidir."}]}],"quiz":[{"num":1,"q":"4857 sayılı İş Kanunu hangi yıl Resmî Gazete'de yayımlanarak yürürlüğe girmiştir?","o":["1971","1983","2003","2008","2012"],"a":2},{"num":2,"q":"4857 sayılı İş Kanunu'nun amacı aşağıdakilerden hangisidir?","o":["İşverenler ile iş sözleşmesine dayanarak çalıştırılan işçilerin çalışma şartları ve çalışma ortamına ilişkin hak ve sorumluluklarını düzenlemek","Kamu görevlilerinin atanma, yükselme ve disiplin işlemlerini düzenlemek","Sendikaların kuruluşunu ve toplu iş sözleşmesi süreçlerini düzenlemek","Sosyal sigorta ve genel sağlık sigortası primlerinin tahsilini düzenlemek","Esnaf ve sanatkârların meslek kuruluşlarını düzenlemek"],"a":0},{"num":3,"q":"4857 sayılı İş Kanunu'na göre, bir iş sözleşmesine dayanarak çalışan gerçek kişiye ne ad verilir?","o":["İşveren","İşveren vekili","Alt işveren","Memur","İşçi"],"a":4},{"num":4,"q":"4857 sayılı İş Kanunu'na göre, işveren adına hareket eden ve işin, işyerinin ve işletmenin yönetiminde görev alan kişilere ne ad verilir?","o":["Alt işveren","İşveren vekili","Asıl işveren","Çalışan temsilcisi","İşyeri sendika temsilcisi"],"a":1},{"num":5,"q":"4857 sayılı İş Kanunu'nun kapsamı dikkate alındığında, aşağıdaki işlerden hangisi Kanun'un kapsamına girmez?","o":["Kıyılarda gemilerden karaya ve karadan gemilere yapılan yükleme ve boşaltma işleri","Tarım aletlerinin yapıldığı atölye ve fabrikalardaki işler","Bir otomotiv fabrikasında yürütülen montaj işleri","Ev hizmetleri","Halkın faydalanmasına açık park ve bahçe işleri"],"a":3},{"num":6,"q":"4857 sayılı İş Kanunu'na göre, bir işverenin işyerinde yürüttüğü mal veya hizmet üretimine ilişkin yardımcı işlerde iş alan ve bu iş için görevlendirdiği işçilerini yalnız bu işyerinde çalıştıran diğer işverene ne ad verilir?","o":["Alt işveren","Asıl işveren","İşveren vekili","Geçici iş ilişkisi kurulan işveren","Özel istihdam bürosu"],"a":0},{"num":7,"q":"4857 sayılı İş Kanunu'na göre, süresi ne kadar ve daha fazla olan iş sözleşmelerinin yazılı şekilde yapılması zorunludur?","o":["3 ay","6 ay","9 ay","1 yıl","2 yıl"],"a":3},{"num":8,"q":"4857 sayılı İş Kanunu'na göre, iş sözleşmesinde kararlaştırılan deneme süresi, toplu iş sözleşmeleri hariç en çok ne kadar olabilir?","o":["2 hafta","1 ay","2 ay","4 ay","6 ay"],"a":2},{"num":9,"q":"4857 sayılı İş Kanunu'na göre, işyerinde 3 yıldan fazla çalışmış bir işçinin belirsiz süreli iş sözleşmesinin feshinde uyulması gereken bildirim süresi ne kadardır?","o":["2 hafta","4 hafta","5 hafta","6 hafta","8 hafta"],"a":4},{"num":10,"q":"4857 sayılı İş Kanunu'na göre, iş güvencesi hükümlerinden yararlanabilmek için işyerinde en az kaç işçi çalışıyor olmalı ve işçinin en az ne kadar kıdemi bulunmalıdır?","o":["20 işçi – 3 ay","30 işçi – 6 ay","30 işçi – 1 yıl","50 işçi – 6 ay","50 işçi – 1 yıl"],"a":1},{"num":11,"q":"4857 sayılı İş Kanunu'na göre, işe iade kararına rağmen işveren işçiyi başvurusundan itibaren bir ay içinde işe başlatmazsa işçiye ödenecek tazminat miktarı aşağıdakilerden hangisidir?","o":["1–3 aylık ücret","2–4 aylık ücret","3–6 aylık ücret","4–8 aylık ücret","6–12 aylık ücret"],"a":3},{"num":12,"q":"4857 sayılı İş Kanunu'nda düzenlenen eşit davranma ilkesine aykırılık hâlinde işçi, en çok kaç aylık ücreti tutarındaki uygun bir tazminatı talep edebilir?","o":["1","1,5","2","3","4"],"a":4},{"num":13,"q":"I. İşverenden izin almaksızın veya haklı bir sebebe dayanmaksızın ardı ardına iki iş günü işe devam etmemek / II. Bir ay içinde iki defa herhangi bir tatil gününden sonraki iş günü işe devam etmemekI / II. Bir ay içinde bir iş günü işe devam etmemek — 4857 sayılı İş Kanunu'na göre, yukarıda verilenlerden hangileri işverene iş sözleşmesini haklı nedenle derhâl fesih imkânı veren devamsızlık hâlleri arasında yer alır?","o":["Yalnız I","I ve II","I ve III","II ve III","I, II ve III"],"a":1},{"num":14,"q":"4857 sayılı İş Kanunu'na göre, ahlak ve iyi niyet kurallarına uymayan hâllere dayanan haklı nedenle fesih yetkisi, diğer tarafın bu davranışı öğrendiği günden başlayarak kaç iş günü içinde kullanılmalıdır?","o":["6","10","15","30","60"],"a":0},{"num":15,"q":"4857 sayılı İş Kanunu'na göre, 101 ile 300 arasında işçi çalıştıran bir işyerinde toplu işçi çıkarma sayılabilmesi için en az ne kadar işçinin işine son verilmelidir?","o":["10 işçi","20 işçi","İşçi sayısının %10'u","İşçi sayısının %20'si","30 işçi"],"a":2},{"num":16,"q":"4857 sayılı İş Kanunu'na göre, 50 veya daha fazla işçi çalıştırılan özel sektör işyerlerinde işverenin çalıştırmakla yükümlü olduğu engelli işçi oranı yüzde kaçtır?","o":["1","1,5","2","2,5","3"],"a":4},{"num":17,"q":"4857 sayılı İş Kanunu'na göre, işyerinin devri hâlinde devirden önce doğmuş ve devir tarihinde ödenmesi gereken borçlardan devreden işverenin sorumluluğu devir tarihinden itibaren ne kadar süre ile sınırlıdır?","o":["6 ay","1 yıl","2 yıl","3 yıl","5 yıl"],"a":2},{"num":18,"q":"4857 sayılı İş Kanunu'na göre, çağrı üzerine çalışmaya dayalı kısmi süreli iş sözleşmesinde haftalık çalışma süresi belirlenmemişse haftalık çalışma süresi kaç saat kararlaştırılmış sayılır?","o":["15","20","22,5","30","45"],"a":3},{"num":19,"q":"4857 sayılı İş Kanunu'na göre, ücreti ödeme gününden itibaren kaç gün içinde mücbir bir neden dışında ödenmeyen işçi, iş görme borcunu yerine getirmekten kaçınabilir?","o":["20","25","30","45","60"],"a":0},{"num":20,"q":"4857 sayılı İş Kanunu'na göre, asgari ücret Asgari Ücret Tespit Komisyonu aracılığıyla en geç hangi aralıkla belirlenir?","o":["3 ayda bir","6 ayda bir","Yılda bir","2 yılda bir","3 yılda bir"],"a":2},{"num":21,"q":"4857 sayılı İş Kanunu'na göre, işveren işten ayrılan işçiye işin çeşidini ve süresini gösteren hangi belgeyi vermek zorundadır?","o":["Çalışma belgesi","Özlük dosyası","İbraname","Ücret hesap pusulası","Sağlık raporu"],"a":0},{"num":22,"q":"4857 sayılı İş Kanunu'na göre, işverenin çalıştırdığı her işçi için düzenlemek zorunda olduğu ve işçinin kimlik bilgileri ile Kanun gereği düzenlenmesi gereken belgeleri içeren dosyaya ne ad verilir?","o":["Sağlık dosyası","Personel çizelgesi","Özlük dosyası","Sicil gazetesi","Puantaj kaydı"],"a":2},{"num":23,"q":"4857 sayılı İş Kanunu'na göre, işçinin normal haftalık çalışma süresinin, tam süreli iş sözleşmesiyle çalışan emsal işçiye göre önemli ölçüde daha az belirlendiği sözleşmeye ne ad verilir?","o":["Belirli süreli iş sözleşmesi","Deneme süreli iş sözleşmesi","Takım sözleşmesi","Kısmi süreli iş sözleşmesi","Uzaktan çalışma sözleşmesi"],"a":3},{"num":24,"q":"4857 sayılı İş Kanunu'na göre, belirli süreli iş sözleşmesi esaslı bir neden bulunmadıkça birden fazla üst üste yapılırsa sözleşme başlangıçtan itibaren hangi tür iş sözleşmesi sayılır?","o":["Kısmi süreli","Deneme süreli","Çağrı üzerine","Geçici","Belirsiz süreli"],"a":4},{"num":25,"q":"I. İşverenin işçiye cinsel tacizde bulunması / II. İşçinin ücretinin Kanun hükümleri veya sözleşme şartlarına uygun olarak hesap edilmemesi veya ödenmemesiI / II. İşçinin işe devamsızlığının bildirim süresini altı hafta aşması — 4857 sayılı İş Kanunu'na göre, yukarıda verilenlerden hangileri işçinin iş sözleşmesini haklı nedenle derhâl feshedebileceği hâller arasındadır?","o":["Yalnız I","I ve II","I ve III","II ve III","I, II ve III"],"a":1},{"num":26,"q":"4857 sayılı İş Kanunu'na göre, işçiyi çalıştığı işyerinde çalışmaktan alıkoyan zorlayıcı sebepler ne kadar süre ile ortaya çıkarsa işçi iş sözleşmesini haklı nedenle feshedebilir?","o":["3 günden fazla","1 haftadan fazla","2 haftadan fazla","1 aydan fazla","6 haftadan fazla"],"a":1},{"num":27,"q":"4857 sayılı İş Kanunu'na göre, işçinin hastalık veya kaza nedeniyle işe devamsızlığının bildirim süresini kaç hafta aşması hâlinde işveren iş sözleşmesini haklı nedenle feshedebilir?","o":["1","2","3","4","6"],"a":4},{"num":28,"q":"4857 sayılı İş Kanunu'nda yer alan iş sağlığı ve güvenliğine ilişkin hükümlerin önemli bir kısmı aşağıdaki kanunlardan hangisi ile yürürlükten kaldırılmıştır?","o":["6331 sayılı İş Sağlığı ve Güvenliği Kanunu","5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu","6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu","6098 sayılı Türk Borçlar Kanunu","1593 sayılı Umumi Hıfzıssıhha Kanunu"],"a":0},{"num":29,"q":"4857 sayılı İş Kanunu'na göre, genel ekonomik, sektörel veya bölgesel kriz ya da zorlayıcı sebeplerle işyerindeki haftalık çalışma süresinin en az üçte bir oranında geçici olarak azaltılması uygulamasına ne ad verilir?","o":["Telafi çalışması","Denkleştirme","Fazla sürelerle çalışma","Kısa çalışma","Kısmi süreli çalışma"],"a":3}],"cheatsheet":[["4857 Yürürlük / Amaç","2003 · İş sözleşmesine dayalı çalışma şartları ve hak-sorumluluklar"],["İhbar Süreleri (md. 17)","<6 ay: 2 hf · 6 ay–1,5 yıl: 4 hf · 1,5–3 yıl: 6 hf · >3 yıl: 8 hf"],["Deneme / Yazılı Şekil","Deneme en çok 2 ay · ≥1 yıl sözleşmeler yazılı olmak zorunda"],["İş Güvencesi (md. 18–21)","≥30 işçi + ≥6 ay kıdem · İşe başlatmama tazminatı: 4–8 aylık ücret"],["Haklı Fesih Süreleri","Ahlak/iyi niyet: 6 iş günü · Zorlayıcı sebep: >1 hafta · Hastalık: İhbar + 6 hafta"],["Toplu İşçi Çıkarma (md. 29)","20–100 işçi: ≥10 · 101–300 işçi: ≥%10 · 301+ işçi: ≥30 işçi"],["Ücret & Kotlar","Ücret gecikmesi ≥20 gün → işten kaçınma · ≥50 özel işyeri → %3 engelli"]],"labTitle":"4857 İş Kanunu Kıdem, İhbar & İş Güvencesi Hesaplayıcı","labDesc":"Kıdem ve işyeri büyüklüğüne göre ihbar süresi, iş güvencesi, engelli kotası ve toplu çıkarma eşiği"};
+const DATA = {"weekNum":1,"title":"4857 Sayılı İş Kanunu (Genel Çerçeve)","subtitle":"İş ilişkisi, sözleşme türleri, fesih, iş güvencesi ve temel çalışma ilkeleri","kpis":[{"v":"2003","l":"4857 Yürürlük Yılı"},{"v":"2 / 4 / 6 / 8 hf","l":"İhbar Bildirim Süreleri"},{"v":"30 İşçi · 6 Ay","l":"İş Güvencesi Şartı"},{"v":"6 İş Günü","l":"Haklı Fesih Hak Düşürücü"}],"overview":"2003 yılında yürürlüğe giren 4857 sayılı İş Kanunu, işçi ve işveren arasındaki iş sözleşmesine dayalı çalışma ilişkilerinin anayasasıdır. Bu haftada kapsam ve istisnalar, alt işveren ilişkisi, sözleşme türleri, deneme ve ihbar süreleri, iş güvencesi (30 işçi / 6 ay kıdem), haklı fesih ve toplu işçi çıkarma kurallarını inceliyoruz.","sources":[{"id":1,"kind":"law","title":"4857 Sayılı İş Kanunu (md. 1–39)","text":["Amaç (md. 1): İşverenler ile bir iş sözleşmesine dayanarak çalıştırılan işçilerin çalışma şartları ve çalışma ortamına ilişkin hak ve sorumluluklarını düzenlemektedir.","Tanımlar (md. 2): Bir iş sözleşmesine dayanarak çalışan gerçek kişiye işçi; işçi çalıştıran gerçek veya tüzel kişiye işveren; işveren adına hareket eden ve işin, işyerinin ve işletmenin yönetiminde görev alanlara işveren vekili denir. Yardımcı işlerde veya işletmenin ve işin gereği uzmanlık gerektiren işlerde iş alan ve işçilerini yalnızca bu işyerinde çalıştıran işveren alt işverendir.","İstisnalar (md. 4): Deniz ve hava taşıma işleri, 50'den az işçi çalıştırılan tarım ve orman işleri, ev hizmetleri, sporcular, rehabilite edilenler ve 507 sayılı Kanuna tabi üç kişinin çalıştığı işyerleri kapsam dışıdır; ancak kıyılarda yükleme-boşaltma, tarım aletleri fabrikaları ve halka açık park-bahçe işleri Kanun kapsamındadır."]},{"id":2,"kind":"law","title":"Sözleşme Türleri, Deneme ve Fesih (md. 8–29)","text":["Süresi 1 yıl ve daha fazla olan iş sözleşmelerinin yazılı şekilde yapılması zorunludur (md. 8). Deneme süresi toplu iş sözleşmeleri hariç en çok 2 aydır (md. 15). Belirli süreli sözleşme esaslı bir neden olmadan üst üste yapılırsa başlangıçtan itibaren belirsiz süreli sayılır.","Bildirim (ihbar) süreleri (md. 17): 6 aydan az kıdemde 2 hafta; 6 ay–1,5 yıl arası 4 hafta; 1,5–3 yıl arası 6 hafta; 3 yıldan fazla kıdemde 8 haftadır.","İş güvencesi (md. 18–21): 30 veya daha fazla işçi çalıştıran işyerinde en az 6 ay kıdemi olan belirsiz süreli işçinin feshi geçerli sebebe dayanmalıdır. İşe iade kararına rağmen 1 ay içinde başlatılmayan işçiye 4–8 aylık ücret tutarında tazminat ödenir.","Haklı fesih (md. 24–26): Ardı ardına 2 iş günü veya bir ayda iki defa tatil ertesi ya da bir ayda 3 iş günü devamsızlık işverene haklı fesih hakkı verir. Ahlak ve iyi niyete aykırılıkta fesih yetkisi öğrenmeden itibaren 6 iş günü içinde kullanılmalıdır. Zorlayıcı sebep 1 haftadan fazla sürerse işçi haklı fesih yapabilir."]},{"id":3,"kind":"doc","title":"Ücret, Eşit Davranma, Özlük ve Engelli İstihdamı","text":["Eşit davranma ilkesine aykırılıkta işçi 4 aya kadar ücreti tutarında tazminat talep edebilir (md. 5). Ücreti ödeme gününden itibaren 20 gün içinde mücbir neden dışında ödenmeyen işçi iş görme borcundan kaçınabilir (md. 34).","50 veya daha fazla işçi çalıştıran özel sektör işyerlerinde %3 engelli işçi çalıştırma zorunluluğu vardır (md. 30). Toplu işçi çıkarma eşikleri: 20–100 işçide en az 10; 101–300 işçide en az %10; 301 ve üzerinde en az 30 işçidir (md. 29).","İşyeri devrinde devreden işverenin sorumluluğu devir tarihinden itibaren 2 yıl ile sınırlıdır (md. 6). İşveren her işçi için özlük dosyası (md. 75) düzenlemek ve ayrılan işçiye çalışma belgesi (md. 28) vermek zorundadır. Asgari ücret en geç 2 yılda bir (uygulamada yılda bir) belirlenir."]}],"kb":[{"q":"4857 sayılı İş Kanunu'nda ihbar (bildirim) süreleri kıdeme göre nasıl hesaplanır?","a":"4857 md. 17'ye göre: 6 aydan az çalışan için 2 hafta, 6 ay–1,5 yıl arası 4 hafta, 1,5–3 yıl arası 6 hafta, 3 yıldan fazla çalışan için 8 hafta önceden bildirim gerekir [2]."},{"q":"İş güvencesi (işe iade) şartları ve tazminatı nedir?","a":"İşyerinde en az 30 işçi çalışıyor olması ve işçinin en az 6 ay kıdeminin bulunması gerekir. İşe iade kararına rağmen 1 ay içinde başlatmayan işveren 4–8 aylık ücret tutarında işe başlatmama tazminatı öder [2]."},{"q":"Hangi devamsızlık hâlleri işverene haklı fesih hakkı verir?","a":"İzinsiz ve haklı sebep olmaksızın ardı ardına 2 iş günü, bir ay içinde iki defa tatil gününden sonraki iş günü veya bir ayda toplam 3 iş günü devamsızlık haklı fesih sebebidir; yetki 6 iş günü içinde kullanılmalıdır [2]."},{"q":"Ücret ödenmezse işçinin işten kaçınma hakkı ne zaman doğar?","a":"4857 md. 34'e göre ücreti ödeme gününden itibaren 20 gün içinde mücbir bir neden dışında ödenmeyen işçi iş görme borcunu yerine getirmekten kaçınabilir [3]."}],"audio":[{"s":"Bölüm 1 · 4857 Sayılı İş Kanunu'nun Kapsamı ve İstisnaları","dur":"01:25","mp3":"ses/S00.mp3","t":"Merhaba arkadaşlar, Eskişehir Teknik Üniversitesi İş Sağlığı ve Güvenliği III dersinin birinci haftasına hoş geldiniz. Bu hafta çalışma yaşamının temel yasası olan iki bin üç tarihli dört bin sekiz yüz elli yedi sayılı İş Kanunu'nun genel çerçevesini inceliyoruz. Kanun, bir iş sözleşmesine dayanarak çalışan işçi ile işveren arasındaki hak ve yükümlülükleri düzenler. Dördüncü maddede bazı istisnalar vardır: deniz ve hava taşıma işleri, elliden az işçi çalıştırılan tarım ve orman işleri, ev hizmetleri, sporcular ve üç kişinin çalıştığı esnaf işyerleri kapsam dışındadır. Ancak kıyılarda yükleme boşaltma, tarım aletleri fabrikaları ve halka açık park bahçe işleri Kanun kapsamındadır."},{"s":"Bölüm 2 · İşveren Vekili ve Alt İşveren İlişkisi","dur":"01:20","mp3":"ses/S01.mp3","t":"Kanunun ikinci maddesi dört temel aktörü tanımlar: işçi, işveren, işveren vekili ve alt işveren. İşveren adına hareket eden ve işin yönetiminde görev alan müdür veya şefler işveren vekilidir. Yardımcı işlerde veya işletmenin gereği uzmanlık gerektiren işlerde iş alan ve işçilerini yalnızca bu işyerinde çalıştıran işveren ise alt işverendir. Alt işveren ilişkisinde asıl işveren, alt işverenin işçilerine karşı o işyerinden doğan yükümlülüklerden birlikte yani müteselsilen sorumludur. İşyeri devrinde ise devreden işverenin sorumluluğu devir tarihinden itibaren iki yıl sürer."},{"s":"Bölüm 3 · Sözleşme Türleri, Deneme ve İhbar Süreleri","dur":"01:25","mp3":"ses/S02.mp3","t":"Süresi bir yıl ve daha fazla olan iş sözleşmelerinin yazılı yapılması zorunludur. Deneme süresi toplu iş sözleşmeleri hariç en çok iki aydır; bu sürede taraflar bildirimsiz ve tazminatsız fesih yapabilir. Belirli süreli sözleşme esaslı bir neden olmadan üst üste yenilenirse başlangıçtan itibaren belirsiz süreli sayılır. Belirsiz süreli sözleşmenin feshinde uyulması gereken ihbar yani bildirim süreleri kıdeme göre şöyledir: altı aydan az kıdemde iki hafta, altı ay ile bir buçuk yıl arasında dört hafta, bir buçuk ile üç yıl arasında altı hafta ve üç yıldan fazla kıdemde sekiz haftadır."},{"s":"Bölüm 4 · İş Güvencesi ve İşe İade Koşulları","dur":"01:20","mp3":"ses/S03.mp3","t":"On sekizinci maddeyle düzenlenen iş güvencesi, işçiyi keyfi işten çıkarmalara karşı korur. İş güvencesinden yararlanabilmek için işyerinde otuz veya daha fazla işçi çalışıyor olması ve işçinin en az altı ay kıdeminin bulunması gerekir. Bu şartları taşıyan bir işçinin sözleşmesi ancak geçerli bir sebebe dayanılarak ve yazılı bildirimle feshedilebilir. Mahkemenin işe iade kararına rağmen işçiyi bir ay içinde işe başlatmayan işveren, işçiye dört ila sekiz aylık ücreti tutarında işe başlatmama tazminatı ödemek zorundadır."},{"s":"Bölüm 5 · Haklı Fesih, Devamsızlık ve Hak Düşürücü Süre","dur":"01:20","mp3":"ses/S04.mp3","t":"Ağır ihlallerde tarafların ihbar süresini beklemeden derhal fesih hakkı vardır. Örneğin işçinin izinsiz ve haklı sebep olmaksızın ardı ardına iki iş günü, bir ayda iki defa tatil ertesi veya bir ayda toplam üç iş günü devamsızlık yapması işverene haklı fesih yetkisi verir. Ahlak ve iyi niyet kurallarına aykırılık hallerinde bu fesih yetkisi olayın öğrenilmesinden itibaren altı iş günü içinde kullanılmalıdır. Sağlık nedeniyle uzun süreli devamsızlıkta ise ihbar süresini altı hafta aşan kesintisiz rapor halinde haklı fesih doğar."},{"s":"Bölüm 6 · Ücret Güvencesi, Eşit Davranma ve Engelli İstihdamı","dur":"01:20","mp3":"ses/S05.mp3","t":"Son bölümde çalışanı koruyan mali ve sosyal güvenceleri özetleyelim. Eşit davranma ilkesine aykırılık halinde işçi dört aya kadar ücreti tutarında tazminat talep edebilir. Ücreti ödeme gününden itibaren yirmi gün içinde mücbir neden dışında ödenmeyen işçi iş görme borcundan kaçınabilir. Elli ve üzeri işçi çalıştıran özel sektör işyerlerinde yüzde üç engelli çalıştırma zorunluluğu vardır. Ayrıca işveren her işçi için özlük dosyası düzenlemek ve ayrılan işçiye çalışma belgesi vermek zorundadır."}],"slides":[{"kick":"ISG 4003 · 1. Hafta","title":"4857 Sayılı İş Kanunu (Genel Çerçeve)","items":["Amaç, kapsam ve istisnalar (md. 1–4)","İş sözleşmesi türleri, deneme ve ihbar süreleri","İş güvencesi, haklı fesih ve toplu işçi çıkarma","Ücret güvencesi, özlük dosyası ve çalışma belgesi"],"note":"2003'te yürürlüğe giren 4857, bireysel iş hukukunun temel metnidir.","mp3":"ses/S00.mp3"},{"kick":"Temel Kavramlar","title":"İşçi, İşveren Vekili ve Alt İşveren","items":["İşçi: İş sözleşmesine dayanarak çalışan gerçek kişi","İşveren vekili: İşveren adına hareket eden, yönetiminde görev alan kişi","Alt işveren: Yardımcı işlerde veya uzmanlık işlerinde iş alıp işçilerini yalnız bu işyerinde çalıştıran işveren","Ev hizmetleri kapsam dışı; kıyıda yükleme-boşaltma kapsam içi"],"note":"Alt işveren ilişkisinde asıl işveren işçilere karşı müteselsilen sorumludur.","mp3":"ses/S01.mp3"},{"kick":"Sözleşme & Bildirim","title":"Yazılı Şekil, Deneme ve İhbar Süreleri","items":["1 yıl ve üzeri sözleşmeler yazılı yapılır","Deneme süresi en çok 2 ay (TİS ile 4 ay)","İhbar: <6 ay → 2 hf | 6 ay–1,5 yıl → 4 hf | 1,5–3 yıl → 6 hf | >3 yıl → 8 hf","Çağrı üzerine çalışmada belirlenmemişse haftalık 20 saat sayılır"],"note":"Belirli süreli sözleşme esaslı neden olmadan yenilenirse belirsiz süreli olur.","mp3":"ses/S03.mp3"},{"kick":"Güvence & Fesih","title":"İş Güvencesi, Haklı Fesih ve Toplu Çıkarma","items":["İş güvencesi: ≥30 işçi + ≥6 ay kıdem; işe başlatmama tazminatı 4–8 ay","Eşit davranma aykırılığı tazminatı: en çok 4 aylık ücret","Ahlak/iyi niyet haklı fesih süresi: öğrenmeden itibaren 6 iş günü","Toplu çıkarma (101–300 işçi): en az %10 işçi"],"note":"Hastalık devamsızlığında bildirim süresini 6 hafta aşan hâlde işveren haklı fesih yapabilir.","mp3":"ses/S04.mp3"}],"map":{"t":"4857 Sayılı İş Kanunu","c":[{"t":"Temel Kavramlar","c":[{"t":"İşçi / İşveren / İşveren Vekili"},{"t":"Alt İşveren (md. 2)"},{"t":"İstisnalar: Ev hizmetleri kapsam dışı"}]},{"t":"Sözleşme & Süreler","c":[{"t":"≥1 yıl sözleşme: Yazılı"},{"t":"Deneme süresi: En çok 2 ay"},{"t":"İhbar: 2 – 4 – 6 – 8 hafta"}]},{"t":"Güvence & Haklar","c":[{"t":"İş güvencesi: 30 işçi / 6 ay"},{"t":"İşe başlatmama: 4–8 aylık ücret"},{"t":"Ücret ödenmezse 20 gün → kaçınma"}]},{"t":"İşveren Yükümlülükleri","c":[{"t":"Özlük dosyası (md. 75)"},{"t":"Çalışma belgesi (md. 28)"},{"t":"%3 Engelli istihdamı (≥50 işçi)"}]}]},"cards":[{"f":"4857 sayılı İş Kanunu hangi yıl yürürlüğe girdi?","b":"2003 yılında Resmî Gazete'de yayımlanarak yürürlüğe girdi."},{"f":"3 yıldan fazla kıdemde ihbar (bildirim) süresi kaç haftadır?","b":"8 hafta (md. 17)."},{"f":"İş güvencesi için gereken asgari işçi sayısı ve kıdem nedir?","b":"En az 30 işçi ve en az 6 ay kıdem (md. 18)."},{"f":"Ahlak ve iyi niyete aykırılıkta haklı fesih süresi kaç iş günüdür?","b":"Öğrenme tarihinden itibaren 6 iş günü (md. 26)."},{"f":"Ücret ödeme gününden kaç gün geçerse işçi çalışmaktan kaçınabilir?","b":"20 gün (mücbir neden dışında, md. 34)."},{"f":"50+ işçi çalıştıran özel sektörde engelli çalıştırma oranı kaçtır?","b":"%3 (md. 30)."},{"f":"İşyeri devrinde devreden işverenin sorumluluğu ne kadar sürer?","b":"Devir tarihinden itibaren 2 yıl (md. 6)."},{"f":"Hastalık devamsızlığı ihbar süresini kaç hafta aşarsa haklı fesih doğar?","b":"6 hafta (md. 25/I)."}],"match":[{"l":"1 yıl ve üzeri sözleşme","r":"Yazılı yapılma zorunluluğu"},{"l":"Deneme süresi (TİS hariç)","r":"En çok 2 ay"},{"l":"3 yıldan fazla kıdem ihbarı","r":"8 hafta"},{"l":"İş güvencesi eşiği","r":"30 işçi – 6 ay kıdem"},{"l":"İşe başlatmama tazminatı","r":"4–8 aylık ücret"},{"l":"Eşit davranma tazminatı","r":"En çok 4 aylık ücret"},{"l":"Ücret ödenmeme kaçınma","r":"20 gün"},{"l":"Ahlak/iyi niyet fesih süresi","r":"6 iş günü"}],"caseStages":[{"title":"Belirsiz Süreli Sözleşme Feshi","desc":"45 işçi çalıştıran bir üretim tesisinde 4 yıldır çalışan bir teknisyenin sözleşmesi geçerli sebep gösterilmeden feshedilmek isteniyor.","opts":[{"t":"8 hafta ihbar süresi tanınmalı ve iş güvencesi kapsamında geçerli sebep yazılı bildirilmelidir.","pts":10,"fb":"Doğru! 3 yıldan fazla kıdemde ihbar 8 haftadır; ≥30 işçi ve ≥6 ay kıdem olduğundan iş güvencesi uygulanır."},{"t":"4 hafta ihbar süresi yeterlidir, yazılı gerekçe gerekmez.","pts":2,"fb":"Eksik: 3 yıldan fazla kıdemde ihbar 8 haftadır ve iş güvencesinde yazılı geçerli sebep şarttır."},{"t":"Deneme süresi gerekçesiyle derhâl fesih yapılabilir.","pts":0,"fb":"Hatalı: Deneme süresi en fazla 2 aydır, 4 yıllık işçide uygulanamaz."}]},{"title":"Ücret Ödeme Gecikmesi","desc":"İşyerinde maaşlar mücbir bir sebep olmaksızın ödeme gününden 24 gün geçmesine rağmen yatırılmamıştır.","opts":[{"t":"İşçiler 20 günlük süre aşıldığı için iş görme borcunu yerine getirmekten kaçınabilirler.","pts":10,"fb":"Doğru! 4857 md. 34 uyarınca 20 gün içinde ödenmeyen ücrette işçinin çalışmaktan kaçınma hakkı doğar."},{"t":"İşçiler en az 60 gün beklemek zorundadır.","pts":0,"fb":"Hatalı: Yasal bekleme süresi 20 gündür."},{"t":"İşçiler kaçınırsa devamsızlıktan haklı fesih yapılır.","pts":0,"fb":"Hatalı: Yasal kaçınma hakkının kullanımı devamsızlık sayılmaz."}]},{"title":"Devamsızlık ve Hak Düşürücü Süre","desc":"Bir çalışan izinsiz ve haklı sebebi olmaksızın ardı ardına 2 iş günü işe gelmemiştir. İnsan kaynakları durumu tutanakla öğrenmiştir.","opts":[{"t":"Öğrenme tarihinden itibaren 6 iş günü içinde haklı nedenle derhâl fesih yetkisi kullanılabilir.","pts":10,"fb":"Doğru! Ardı ardına 2 iş günü devamsızlık md. 25/II-g kapsamındadır ve 6 iş günü içinde kullanılmalıdır."},{"t":"1 ay içinde herhangi bir gün fesih bildirimi yapılabilir.","pts":2,"fb":"Hatalı: Ahlak ve iyi niyet kurallarına aykırılıkta hak düşürücü süre 6 iş günüdür."},{"t":"Devamsızlık için en az 5 ardışık gün beklenmelidir.","pts":0,"fb":"Hatalı: Ardı ardına 2 iş günü devamsızlık yeterlidir."}]}],"quiz":[{"num":1,"q":"4857 sayılı İş Kanunu hangi yıl Resmî Gazete'de yayımlanarak yürürlüğe girmiştir?","o":["1971","1983","2003","2008","2012"],"a":2},{"num":2,"q":"4857 sayılı İş Kanunu'nun amacı aşağıdakilerden hangisidir?","o":["İşverenler ile iş sözleşmesine dayanarak çalıştırılan işçilerin çalışma şartları ve çalışma ortamına ilişkin hak ve sorumluluklarını düzenlemek","Kamu görevlilerinin atanma, yükselme ve disiplin işlemlerini düzenlemek","Sendikaların kuruluşunu ve toplu iş sözleşmesi süreçlerini düzenlemek","Sosyal sigorta ve genel sağlık sigortası primlerinin tahsilini düzenlemek","Esnaf ve sanatkârların meslek kuruluşlarını düzenlemek"],"a":0},{"num":3,"q":"4857 sayılı İş Kanunu'na göre, bir iş sözleşmesine dayanarak çalışan gerçek kişiye ne ad verilir?","o":["İşveren","İşveren vekili","Alt işveren","Memur","İşçi"],"a":4},{"num":4,"q":"4857 sayılı İş Kanunu'na göre, işveren adına hareket eden ve işin, işyerinin ve işletmenin yönetiminde görev alan kişilere ne ad verilir?","o":["Alt işveren","İşveren vekili","Asıl işveren","Çalışan temsilcisi","İşyeri sendika temsilcisi"],"a":1},{"num":5,"q":"4857 sayılı İş Kanunu'nun kapsamı dikkate alındığında, aşağıdaki işlerden hangisi Kanun'un kapsamına girmez?","o":["Kıyılarda gemilerden karaya ve karadan gemilere yapılan yükleme ve boşaltma işleri","Tarım aletlerinin yapıldığı atölye ve fabrikalardaki işler","Bir otomotiv fabrikasında yürütülen montaj işleri","Ev hizmetleri","Halkın faydalanmasına açık park ve bahçe işleri"],"a":3},{"num":6,"q":"4857 sayılı İş Kanunu'na göre, bir işverenin işyerinde yürüttüğü mal veya hizmet üretimine ilişkin yardımcı işlerde iş alan ve bu iş için görevlendirdiği işçilerini yalnız bu işyerinde çalıştıran diğer işverene ne ad verilir?","o":["Alt işveren","Asıl işveren","İşveren vekili","Geçici iş ilişkisi kurulan işveren","Özel istihdam bürosu"],"a":0},{"num":7,"q":"4857 sayılı İş Kanunu'na göre, süresi ne kadar ve daha fazla olan iş sözleşmelerinin yazılı şekilde yapılması zorunludur?","o":["3 ay","6 ay","9 ay","1 yıl","2 yıl"],"a":3},{"num":8,"q":"4857 sayılı İş Kanunu'na göre, iş sözleşmesinde kararlaştırılan deneme süresi, toplu iş sözleşmeleri hariç en çok ne kadar olabilir?","o":["2 hafta","1 ay","2 ay","4 ay","6 ay"],"a":2},{"num":9,"q":"4857 sayılı İş Kanunu'na göre, işyerinde 3 yıldan fazla çalışmış bir işçinin belirsiz süreli iş sözleşmesinin feshinde uyulması gereken bildirim süresi ne kadardır?","o":["2 hafta","4 hafta","5 hafta","6 hafta","8 hafta"],"a":4},{"num":10,"q":"4857 sayılı İş Kanunu'na göre, iş güvencesi hükümlerinden yararlanabilmek için işyerinde en az kaç işçi çalışıyor olmalı ve işçinin en az ne kadar kıdemi bulunmalıdır?","o":["20 işçi – 3 ay","30 işçi – 6 ay","30 işçi – 1 yıl","50 işçi – 6 ay","50 işçi – 1 yıl"],"a":1},{"num":11,"q":"4857 sayılı İş Kanunu'na göre, işe iade kararına rağmen işveren işçiyi başvurusundan itibaren bir ay içinde işe başlatmazsa işçiye ödenecek tazminat miktarı aşağıdakilerden hangisidir?","o":["1–3 aylık ücret","2–4 aylık ücret","3–6 aylık ücret","4–8 aylık ücret","6–12 aylık ücret"],"a":3},{"num":12,"q":"4857 sayılı İş Kanunu'nda düzenlenen eşit davranma ilkesine aykırılık hâlinde işçi, en çok kaç aylık ücreti tutarındaki uygun bir tazminatı talep edebilir?","o":["1","1,5","2","3","4"],"a":4},{"num":13,"q":"I. İşverenden izin almaksızın veya haklı bir sebebe dayanmaksızın ardı ardına iki iş günü işe devam etmemek / II. Bir ay içinde iki defa herhangi bir tatil gününden sonraki iş günü işe devam etmemekI / II. Bir ay içinde bir iş günü işe devam etmemek — 4857 sayılı İş Kanunu'na göre, yukarıda verilenlerden hangileri işverene iş sözleşmesini haklı nedenle derhâl fesih imkânı veren devamsızlık hâlleri arasında yer alır?","o":["Yalnız I","I ve II","I ve III","II ve III","I, II ve III"],"a":1},{"num":14,"q":"4857 sayılı İş Kanunu'na göre, ahlak ve iyi niyet kurallarına uymayan hâllere dayanan haklı nedenle fesih yetkisi, diğer tarafın bu davranışı öğrendiği günden başlayarak kaç iş günü içinde kullanılmalıdır?","o":["6","10","15","30","60"],"a":0},{"num":15,"q":"4857 sayılı İş Kanunu'na göre, 101 ile 300 arasında işçi çalıştıran bir işyerinde toplu işçi çıkarma sayılabilmesi için en az ne kadar işçinin işine son verilmelidir?","o":["10 işçi","20 işçi","İşçi sayısının %10'u","İşçi sayısının %20'si","30 işçi"],"a":2},{"num":16,"q":"4857 sayılı İş Kanunu'na göre, 50 veya daha fazla işçi çalıştırılan özel sektör işyerlerinde işverenin çalıştırmakla yükümlü olduğu engelli işçi oranı yüzde kaçtır?","o":["1","1,5","2","2,5","3"],"a":4},{"num":17,"q":"4857 sayılı İş Kanunu'na göre, işyerinin devri hâlinde devirden önce doğmuş ve devir tarihinde ödenmesi gereken borçlardan devreden işverenin sorumluluğu devir tarihinden itibaren ne kadar süre ile sınırlıdır?","o":["6 ay","1 yıl","2 yıl","3 yıl","5 yıl"],"a":2},{"num":18,"q":"4857 sayılı İş Kanunu'na göre, çağrı üzerine çalışmaya dayalı kısmi süreli iş sözleşmesinde haftalık çalışma süresi belirlenmemişse haftalık çalışma süresi kaç saat kararlaştırılmış sayılır?","o":["15","20","22,5","30","45"],"a":3},{"num":19,"q":"4857 sayılı İş Kanunu'na göre, ücreti ödeme gününden itibaren kaç gün içinde mücbir bir neden dışında ödenmeyen işçi, iş görme borcunu yerine getirmekten kaçınabilir?","o":["20","25","30","45","60"],"a":0},{"num":20,"q":"4857 sayılı İş Kanunu'na göre, asgari ücret Asgari Ücret Tespit Komisyonu aracılığıyla en geç hangi aralıkla belirlenir?","o":["3 ayda bir","6 ayda bir","Yılda bir","2 yılda bir","3 yılda bir"],"a":2},{"num":21,"q":"4857 sayılı İş Kanunu'na göre, işveren işten ayrılan işçiye işin çeşidini ve süresini gösteren hangi belgeyi vermek zorundadır?","o":["Çalışma belgesi","Özlük dosyası","İbraname","Ücret hesap pusulası","Sağlık raporu"],"a":0},{"num":22,"q":"4857 sayılı İş Kanunu'na göre, işverenin çalıştırdığı her işçi için düzenlemek zorunda olduğu ve işçinin kimlik bilgileri ile Kanun gereği düzenlenmesi gereken belgeleri içeren dosyaya ne ad verilir?","o":["Sağlık dosyası","Personel çizelgesi","Özlük dosyası","Sicil gazetesi","Puantaj kaydı"],"a":2},{"num":23,"q":"4857 sayılı İş Kanunu'na göre, işçinin normal haftalık çalışma süresinin, tam süreli iş sözleşmesiyle çalışan emsal işçiye göre önemli ölçüde daha az belirlendiği sözleşmeye ne ad verilir?","o":["Belirli süreli iş sözleşmesi","Deneme süreli iş sözleşmesi","Takım sözleşmesi","Kısmi süreli iş sözleşmesi","Uzaktan çalışma sözleşmesi"],"a":3},{"num":24,"q":"4857 sayılı İş Kanunu'na göre, belirli süreli iş sözleşmesi esaslı bir neden bulunmadıkça birden fazla üst üste yapılırsa sözleşme başlangıçtan itibaren hangi tür iş sözleşmesi sayılır?","o":["Kısmi süreli","Deneme süreli","Çağrı üzerine","Geçici","Belirsiz süreli"],"a":4},{"num":25,"q":"I. İşverenin işçiye cinsel tacizde bulunması / II. İşçinin ücretinin Kanun hükümleri veya sözleşme şartlarına uygun olarak hesap edilmemesi veya ödenmemesiI / II. İşçinin işe devamsızlığının bildirim süresini altı hafta aşması — 4857 sayılı İş Kanunu'na göre, yukarıda verilenlerden hangileri işçinin iş sözleşmesini haklı nedenle derhâl feshedebileceği hâller arasındadır?","o":["Yalnız I","I ve II","I ve III","II ve III","I, II ve III"],"a":1},{"num":26,"q":"4857 sayılı İş Kanunu'na göre, işçiyi çalıştığı işyerinde çalışmaktan alıkoyan zorlayıcı sebepler ne kadar süre ile ortaya çıkarsa işçi iş sözleşmesini haklı nedenle feshedebilir?","o":["3 günden fazla","1 haftadan fazla","2 haftadan fazla","1 aydan fazla","6 haftadan fazla"],"a":1},{"num":27,"q":"4857 sayılı İş Kanunu'na göre, işçinin hastalık veya kaza nedeniyle işe devamsızlığının bildirim süresini kaç hafta aşması hâlinde işveren iş sözleşmesini haklı nedenle feshedebilir?","o":["1","2","3","4","6"],"a":4},{"num":28,"q":"4857 sayılı İş Kanunu'nda yer alan iş sağlığı ve güvenliğine ilişkin hükümlerin önemli bir kısmı aşağıdaki kanunlardan hangisi ile yürürlükten kaldırılmıştır?","o":["6331 sayılı İş Sağlığı ve Güvenliği Kanunu","5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu","6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu","6098 sayılı Türk Borçlar Kanunu","1593 sayılı Umumi Hıfzıssıhha Kanunu"],"a":0},{"num":29,"q":"4857 sayılı İş Kanunu'na göre, genel ekonomik, sektörel veya bölgesel kriz ya da zorlayıcı sebeplerle işyerindeki haftalık çalışma süresinin en az üçte bir oranında geçici olarak azaltılması uygulamasına ne ad verilir?","o":["Telafi çalışması","Denkleştirme","Fazla sürelerle çalışma","Kısa çalışma","Kısmi süreli çalışma"],"a":3}],"cheatsheet":[["4857 Yürürlük / Amaç","2003 · İş sözleşmesine dayalı çalışma şartları ve hak-sorumluluklar"],["İhbar Süreleri (md. 17)","<6 ay: 2 hf · 6 ay–1,5 yıl: 4 hf · 1,5–3 yıl: 6 hf · >3 yıl: 8 hf"],["Deneme / Yazılı Şekil","Deneme en çok 2 ay · ≥1 yıl sözleşmeler yazılı olmak zorunda"],["İş Güvencesi (md. 18–21)","≥30 işçi + ≥6 ay kıdem · İşe başlatmama tazminatı: 4–8 aylık ücret"],["Haklı Fesih Süreleri","Ahlak/iyi niyet: 6 iş günü · Zorlayıcı sebep: >1 hafta · Hastalık: İhbar + 6 hafta"],["Toplu İşçi Çıkarma (md. 29)","20–100 işçi: ≥10 · 101–300 işçi: ≥%10 · 301+ işçi: ≥30 işçi"],["Ücret & Kotlar","Ücret gecikmesi ≥20 gün → işten kaçınma · ≥50 özel işyeri → %3 engelli"]],"labTitle":"4857 İş Kanunu Kıdem, İhbar & İş Güvencesi Hesaplayıcı","labDesc":"Kıdem ve işyeri büyüklüğüne göre ihbar süresi, iş güvencesi, engelli kotası ve toplu çıkarma eşiği"};
 
 const TOOLS = [
   {k:"lab", l:"Uygulama Lab", ic:"i-lab", c:"--t-lab", feat:1},
   {k:"case", l:"Vaka Oyunu", ic:"i-case", c:"--t-case", feat:1},
   {k:"match", l:"Eşleştirme", ic:"i-match", c:"--t-match", feat:1},
   {k:"quiz", l:"Sınav ("+DATA.quiz.length+" Soru)", ic:"i-quiz", c:"--t-quiz", feat:1},
-  {k:"audio", l:"Sesli Özet", ic:"i-audio", c:"--t-audio"},
+  {k:"video", l:"Video Özeti", ic:"i-video", c:"--t-slide", feat:1},
+  {k:"audio", l:"Sesli Anlatım", ic:"i-audio", c:"--t-audio"},
   {k:"slides", l:"Sunum ("+DATA.slides.length+")", ic:"i-slide", c:"--t-slide"},
   {k:"cards", l:"Bilgi Kartları", ic:"i-cards", c:"--t-cards"},
   {k:"map", l:"Zihin Haritası", ic:"i-map", c:"--t-map"},
@@ -312,7 +314,8 @@ const ITEMS = [
   {id:"case", k:"case", title:DATA.title + " · Vaka Simülasyonu", meta:DATA.caseStages.length + " aşamalı karar oyunu"},
   {id:"match", k:"match", title:"Kavram & Mevzuat Eşleştirme", meta:DATA.match.length + " eşleştirme alıştırması"},
   {id:"quiz", k:"quiz", title:"ISG 4003 · " + DATA.weekNum + ". Hafta Sınavı", meta:DATA.quiz.length + " soru · Çalışma / Sınav modu"},
-  {id:"audio", k:"audio", title:"Sesli Ders Özeti (Podcast)", meta:DATA.audio.length + " bölüm · Türkçe seslendirme"},
+  {id:"video", k:"video", title:"Sesli Video Özeti", meta:DATA.slides.length + " slayt · Doğal Türkçe MP3 senkronlu"},
+  {id:"audio", k:"audio", title:"Sesli Ders Anlatımı (MP3)", meta:DATA.audio.length + " bölüm · Doğal Türkçe nöral ses"},
   {id:"slides", k:"slides", title:"Haftalık Ders Sunumu", meta:DATA.slides.length + " slayt · Konuşmacı notlu"},
   {id:"cards", k:"cards", title:"Hızlı Tekrar Bilgi Kartları", meta:DATA.cards.length + " kart · Ustalık takipli"},
   {id:"map", k:"map", title:"Kavram & Mevzuat Haritası", meta:"Aranabilir etkileşimli zihin haritası"},
@@ -435,6 +438,7 @@ function renderChatIntro(){
       <div class="ov-stats">${DATA.kpis.map(k => `<div class="ov-stat"><b>${esc(k.v)}</b><span>${esc(k.l)}</span></div>`).join("")}</div>
       <div class="row" style="margin:10px 0 14px">
         <button class="btn accent sm" data-open="lab">${ic("i-lab")}Uygulama Lab</button>
+        <button class="btn sm" data-open="video">${ic("i-video")}Sesli Video Özeti</button>
         <button class="btn sm" data-open="case">${ic("i-case")}Vaka Oyunu</button>
         <button class="btn sm" data-open="quiz">${ic("i-quiz")}Sınavı Başlat (${DATA.quiz.length} Soru)</button>
         <button class="btn sm" data-open="slides">${ic("i-slide")}Sunum</button>
@@ -676,61 +680,260 @@ function openQuiz(){
   render();
 }
 
-/* Stüdyo 5: Sesli Özet (Podcast) */
+/* Stüdyo 5: Sesli Ders Anlatımı (Gerçek Doğal Türkçe MP3) */
 function openAudio(){
   markDone("audio");
-  let idx = 0, playing = false;
-  function speakCur(){
-    if(!window.speechSynthesis){ toast("Tarayıcınız sesli okumayı desteklemiyor."); return; }
-    speechSynthesis.cancel();
-    if(idx >= DATA.audio.length){ playing = false; render(); return; }
-    const u = new SpeechSynthesisUtterance(DATA.audio[idx].t);
-    u.lang = "tr-TR"; u.rate = 1.02;
-    u.onend = () => { if(playing){ idx++; if(idx < DATA.audio.length){ render(); speakCur(); } else { playing = false; render(); } } };
-    speechSynthesis.speak(u);
+  let idx = 0, rate = 1.0, audioEl = null;
+  const fmtTime = sec => {
+    if(!isFinite(sec) || sec < 0) return "00:00";
+    const m = Math.floor(sec / 60), s = Math.floor(sec % 60);
+    return String(m).padStart(2,"0") + ":" + String(s).padStart(2,"0");
+  };
+  function stopAudio(){
+    if(audioEl){ try{ audioEl.pause(); audioEl.src = ""; }catch(e){} audioEl = null; }
   }
-  onCloseViewer = () => { playing = false; if(window.speechSynthesis) speechSynthesis.cancel(); };
-  function render(){
+  onCloseViewer = () => stopAudio();
+
+  function loadAndPlay(autoPlay){
+    stopAudio();
+    const track = DATA.audio[idx];
+    if(!track) return;
+    audioEl = new Audio(track.mp3);
+    audioEl.playbackRate = rate;
+    const playBtn = $("#auToggle"), bar = $("#auRange"), curEl = $("#auCur"), durEl = $("#auDur"), statusEl = $("#auStatus");
+    const syncBtn = () => { if(playBtn) playBtn.textContent = (audioEl && !audioEl.paused) ? "⏸ Duraklat" : "▶ Dinle"; };
+    audioEl.addEventListener("loadedmetadata", () => {
+      if(durEl) durEl.textContent = fmtTime(audioEl.duration);
+      if(bar) bar.max = Math.floor(audioEl.duration || 100);
+    });
+    audioEl.addEventListener("timeupdate", () => {
+      if(curEl) curEl.textContent = fmtTime(audioEl.currentTime);
+      if(bar && isFinite(audioEl.duration) && audioEl.duration > 0){
+        bar.max = Math.floor(audioEl.duration);
+        bar.value = Math.floor(audioEl.currentTime);
+      }
+    });
+    audioEl.addEventListener("play", () => { syncBtn(); if(statusEl) statusEl.textContent = "Çalıyor · Doğal Türkçe Nöral Anlatım (MP3)"; });
+    audioEl.addEventListener("pause", () => { syncBtn(); if(statusEl) statusEl.textContent = "Duraklatıldı"; });
+    audioEl.addEventListener("ended", () => {
+      if(idx < DATA.audio.length - 1){ idx++; render(true); }
+      else { syncBtn(); if(statusEl) statusEl.textContent = "Tüm bölümler tamamlandı ✓"; }
+    });
+    audioEl.addEventListener("error", () => {
+      if(statusEl) statusEl.textContent = "Ses dosyası yüklenemedi (" + track.mp3 + ")";
+    });
+    if(autoPlay){ audioEl.play().catch(() => syncBtn()); }
+    syncBtn();
+  }
+
+  function render(autoPlay = false){
+    const curTrack = DATA.audio[idx];
     openViewer({
-      title:"Sesli Ders Özeti (Podcast)", icon:"i-audio", c:"--t-audio",
-      meta:`Bölüm ${Math.min(idx+1,DATA.audio.length)} / ${DATA.audio.length} · Türkçe Seslendirme`,
-      html:`<div style="max-width:740px;margin:0 auto;display:grid;gap:12px">
-        <div class="row" style="justify-content:center;padding:12px;background:var(--surface-2);border-radius:12px">
-          <button class="btn primary" id="auToggle">${playing ? "⏸ Duraklat" : "▶ Sesli Dinle"}</button>
-          <button class="btn sm" id="auReset">Baştan Başla</button>
+      title:"Sesli Ders Anlatımı (Nöral MP3)", icon:"i-audio", c:"--t-audio",
+      meta:`Bölüm ${idx+1} / ${DATA.audio.length} · ${esc(curTrack.s)} · Doğal Türkçe Öğretim Elemanı Sesi`,
+      html:`<div style="max-width:780px;margin:0 auto;display:grid;gap:14px">
+        <div style="padding:16px;background:var(--surface-2);border:1px solid var(--line);border-radius:14px;display:grid;gap:12px">
+          <div class="row" style="justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+            <div>
+              <span class="badge accent">${esc(curTrack.s)}</span>
+              <div id="auStatus" class="small muted" style="margin-top:4px">Dinlemek için oynat tuşuna basın · Doğal Türkçe MP3</div>
+            </div>
+            <div class="row" style="gap:6px">
+              <button class="btn sm" id="auPrev" ${idx===0?"disabled":""}>⏮ Önceki</button>
+              <button class="btn primary" id="auToggle">▶ Dinle</button>
+              <button class="btn sm" id="auNext" ${idx===DATA.audio.length-1?"disabled":""}>Sonraki ⏭</button>
+            </div>
+          </div>
+          <div class="row" style="gap:10px;align-items:center">
+            <span id="auCur" class="small" style="font-family:var(--f-mono);min-width:44px">00:00</span>
+            <input id="auRange" type="range" min="0" max="100" value="0" style="flex:1;accent-color:var(--accent)">
+            <span id="auDur" class="small" style="font-family:var(--f-mono);min-width:44px">${esc(curTrack.dur || "01:30")}</span>
+          </div>
+          <div class="row" style="justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+            <span class="small muted">Oynatma Hızı:</span>
+            <div class="row" style="gap:6px">
+              ${[0.85, 1.0, 1.15, 1.25].map(r => `<button class="btn sm ${rate===r?"primary":""}" data-rate="${r}">${r}×</button>`).join("")}
+            </div>
+          </div>
         </div>
-        <div style="display:grid;gap:8px">
-          ${DATA.audio.map((line,i) => `<div data-au="${i}" style="cursor:pointer;padding:11px 14px;border-radius:11px;border:1px solid ${i===idx?"var(--accent)":"var(--line)"};background:${i===idx?"var(--accent-soft)":"var(--surface-2)"}">
-            <b style="font-size:.82rem;color:var(--accent)">${esc(line.s)}</b>
-            <p style="margin:3px 0 0">${esc(line.t)}</p>
+        <div style="display:grid;gap:9px">
+          ${DATA.audio.map((line,i) => `<div data-au="${i}" style="cursor:pointer;padding:13px 16px;border-radius:12px;border:1px solid ${i===idx?"var(--accent)":"var(--line)"};background:${i===idx?"var(--accent-soft)":"var(--surface-2)"}">
+            <div class="row" style="justify-content:space-between;margin-bottom:4px">
+              <b style="font-size:.88rem;color:var(--accent)">${i===idx?"🔊 ":""}${esc(line.s)}</b>
+              <span class="small muted" style="font-family:var(--f-mono)">${esc(line.dur || "")}</span>
+            </div>
+            <p style="margin:0;line-height:1.6">${esc(line.t)}</p>
           </div>`).join("")}
         </div>
       </div>`
     });
+    loadAndPlay(autoPlay);
     $("#auToggle").onclick = () => {
-      if(playing){ playing = false; speechSynthesis.cancel(); render(); }
-      else { playing = true; render(); speakCur(); }
+      if(!audioEl) loadAndPlay(true);
+      else if(audioEl.paused) audioEl.play().catch(()=>{});
+      else audioEl.pause();
     };
-    $("#auReset").onclick = () => { idx = 0; playing = true; render(); speakCur(); };
-    $("#vBody").querySelectorAll("[data-au]").forEach(el => el.onclick = () => { idx = +el.dataset.au; playing = true; render(); speakCur(); });
+    $("#auPrev").onclick = () => { if(idx > 0){ idx--; render(true); } };
+    $("#auNext").onclick = () => { if(idx < DATA.audio.length - 1){ idx++; render(true); } };
+    $("#auRange").oninput = e => { if(audioEl && isFinite(audioEl.duration)) audioEl.currentTime = +e.target.value; };
+    $("#vBody").querySelectorAll("[data-rate]").forEach(b => b.onclick = () => {
+      rate = +b.dataset.rate;
+      if(audioEl) audioEl.playbackRate = rate;
+      $("#vBody").querySelectorAll("[data-rate]").forEach(x => x.classList.toggle("primary", +x.dataset.rate === rate));
+    });
+    $("#vBody").querySelectorAll("[data-au]").forEach(el => el.onclick = () => { idx = +el.dataset.au; render(true); });
   }
-  render();
+  render(false);
 }
 
-/* Stüdyo 6: Ders Sunumu */
+/* Stüdyo 5B: Sesli Video Özeti (Slayt + Gerçek MP3 Senkronlu Video Oynatıcı) */
+function openVideo(){
+  markDone("video");
+  let chIdx = 0, rate = 1.0, showSubs = true, vidAudio = null;
+  const fmt = sec => {
+    if(!isFinite(sec) || sec < 0) return "00:00";
+    return String(Math.floor(sec/60)).padStart(2,"0") + ":" + String(Math.floor(sec%60)).padStart(2,"0");
+  };
+  function stopVid(){
+    if(vidAudio){ try{ vidAudio.pause(); vidAudio.src = ""; }catch(e){} vidAudio = null; }
+  }
+  onCloseViewer = () => stopVid();
+
+  function slidesForChapter(cIdx){
+    const mp3 = DATA.audio[cIdx]?.mp3;
+    const matched = DATA.slides.filter(s => s.mp3 === mp3);
+    if(matched.length) return matched;
+    const per = Math.max(1, Math.ceil(DATA.slides.length / Math.max(1, DATA.audio.length)));
+    return DATA.slides.slice(cIdx * per, (cIdx + 1) * per).length ? DATA.slides.slice(cIdx * per, (cIdx + 1) * per) : [DATA.slides[0]];
+  }
+
+  function renderSlideVisual(sl, subText){
+    const stage = $("#vidStage");
+    if(!stage || !sl) return;
+    stage.innerHTML = `
+      <div style="display:grid;gap:10px;align-content:center;min-height:290px">
+        <span style="font:600 .78rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:#f5c22b">${esc(sl.kick || ("Bölüm " + (chIdx+1)))}</span>
+        <h2 style="font-size:clamp(1.35rem,2.4vw,1.95rem);color:#ffffff;margin:0;line-height:1.2">${esc(sl.title)}</h2>
+        ${sl.items ? `<ul style="margin:6px 0 0;padding-left:1.25rem;display:grid;gap:7px;color:#e2e8f0;font-size:.98rem;line-height:1.5">${sl.items.map(it => `<li>${esc(it)}</li>`).join("")}</ul>` : ""}
+      </div>
+      ${showSubs ? `<div style="margin-top:12px;padding:10px 14px;border-radius:10px;background:rgba(0,0,0,.58);border:1px solid rgba(255,255,255,.12);color:#f8fafc;font-size:.88rem;line-height:1.5">${esc(subText)}</div>` : ""}
+    `;
+  }
+
+  function loadChapter(autoPlay){
+    stopVid();
+    const tr = DATA.audio[chIdx];
+    const chSlides = slidesForChapter(chIdx);
+    const sentences = tr.t.split(/(?<=[.!?])\s+/).filter(Boolean);
+    let lastSubIdx = -1, lastSlIdx = -1;
+    renderSlideVisual(chSlides[0], sentences[0] || tr.t);
+
+    vidAudio = new Audio(tr.mp3);
+    vidAudio.playbackRate = rate;
+    const btn = $("#vidPlay"), bar = $("#vidBar"), cur = $("#vidCur"), dur = $("#vidDur");
+    const syncBtn = () => { if(btn) btn.textContent = (vidAudio && !vidAudio.paused) ? "⏸ Duraklat" : "▶ Videoyu Oynat"; };
+
+    vidAudio.addEventListener("loadedmetadata", () => {
+      if(dur) dur.textContent = fmt(vidAudio.duration);
+      if(bar) bar.max = Math.floor(vidAudio.duration || 100);
+    });
+    vidAudio.addEventListener("timeupdate", () => {
+      if(cur) cur.textContent = fmt(vidAudio.currentTime);
+      if(bar && isFinite(vidAudio.duration) && vidAudio.duration > 0){
+        bar.max = Math.floor(vidAudio.duration);
+        bar.value = Math.floor(vidAudio.currentTime);
+        const pct = vidAudio.currentTime / vidAudio.duration;
+        const slIdx = Math.min(chSlides.length - 1, Math.floor(pct * chSlides.length));
+        const subIdx = Math.min(sentences.length - 1, Math.floor(pct * sentences.length));
+        if(slIdx !== lastSlIdx || subIdx !== lastSubIdx){
+          lastSlIdx = slIdx; lastSubIdx = subIdx;
+          renderSlideVisual(chSlides[slIdx], sentences[subIdx] || tr.t);
+        }
+      }
+    });
+    vidAudio.addEventListener("play", syncBtn);
+    vidAudio.addEventListener("pause", syncBtn);
+    vidAudio.addEventListener("ended", () => {
+      if(chIdx < DATA.audio.length - 1){ chIdx++; render(true); }
+      else { syncBtn(); toast("Sesli Video Özeti tamamlandı ✓"); }
+    });
+    if(autoPlay) vidAudio.play().catch(() => syncBtn());
+    syncBtn();
+  }
+
+  function render(autoPlay = false){
+    const tr = DATA.audio[chIdx];
+    openViewer({
+      title:"Sesli Video Özeti", icon:"i-video", c:"--t-slide",
+      meta:`Bölüm ${chIdx+1} / ${DATA.audio.length} · ${esc(tr.s)} · Doğal Türkçe MP3`,
+      actions:`<button class="btn sm" id="vidSubBtn">${showSubs?"Altyazı: Açık":"Altyazı: Kapalı"}</button>`,
+      html:`<div style="max-width:860px;margin:0 auto;display:grid;gap:14px">
+        <div style="border-radius:16px;overflow:hidden;background:linear-gradient(135deg,#0f172a 0%,#1e293b 55%,#16243d 100%);border:1px solid #334155;box-shadow:0 12px 32px rgba(0,0,0,.28)">
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 18px;background:rgba(0,0,0,.35);border-bottom:1px solid rgba(255,255,255,.08);color:#cbd5e1;font-size:.82rem">
+            <span>🎬 ESTÜ · ${esc(MODULE_META.course)} · ${DATA.weekNum}. Hafta Video Özeti</span>
+            <span style="font-family:var(--f-mono)">Bölüm ${chIdx+1}/${DATA.audio.length}</span>
+          </div>
+          <div id="vidStage" style="padding:24px 28px;min-height:360px;display:flex;flex-direction:column;justify-content:space-between"></div>
+          <div style="padding:12px 18px;background:rgba(0,0,0,.5);border-top:1px solid rgba(255,255,255,.08);display:grid;gap:10px;color:#f8fafc">
+            <div class="row" style="gap:10px;align-items:center">
+              <span id="vidCur" class="small" style="font-family:var(--f-mono);min-width:44px">00:00</span>
+              <input id="vidBar" type="range" min="0" max="100" value="0" style="flex:1;accent-color:#f5c22b">
+              <span id="vidDur" class="small" style="font-family:var(--f-mono);min-width:44px">${esc(tr.dur||"01:25")}</span>
+            </div>
+            <div class="row" style="justify-content:space-between;flex-wrap:wrap;gap:8px">
+              <div class="row" style="gap:6px">
+                <button class="btn sm" id="vidPrev" ${chIdx===0?"disabled":""}>⏮ Önceki</button>
+                <button class="btn primary sm" id="vidPlay">▶ Videoyu Oynat</button>
+                <button class="btn sm" id="vidNext" ${chIdx===DATA.audio.length-1?"disabled":""}>Sonraki ⏭</button>
+              </div>
+              <div class="row" style="gap:5px">
+                ${[0.85,1.0,1.15,1.25].map(r=>`<button class="btn sm ${rate===r?"primary":""}" data-vrate="${r}">${r}×</button>`).join("")}
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row" style="flex-wrap:wrap;gap:6px">
+          ${DATA.audio.map((a,i)=>`<button class="btn sm ${i===chIdx?"primary":""}" data-vch="${i}">${i+1}. ${esc(a.s.replace(/^Bölüm \d+\s*·\s*/,""))}</button>`).join("")}
+        </div>
+      </div>`
+    });
+    loadChapter(autoPlay);
+    $("#vidPlay").onclick = () => {
+      if(!vidAudio) loadChapter(true);
+      else if(vidAudio.paused) vidAudio.play().catch(()=>{});
+      else vidAudio.pause();
+    };
+    $("#vidPrev").onclick = () => { if(chIdx > 0){ chIdx--; render(true); } };
+    $("#vidNext").onclick = () => { if(chIdx < DATA.audio.length - 1){ chIdx++; render(true); } };
+    $("#vidBar").oninput = e => { if(vidAudio && isFinite(vidAudio.duration)) vidAudio.currentTime = +e.target.value; };
+    $("#vidSubBtn").onclick = () => { showSubs = !showSubs; $("#vidSubBtn").textContent = showSubs ? "Altyazı: Açık" : "Altyazı: Kapalı"; loadChapter(vidAudio && !vidAudio.paused); };
+    $("#vBody").querySelectorAll("[data-vrate]").forEach(b => b.onclick = () => {
+      rate = +b.dataset.vrate; if(vidAudio) vidAudio.playbackRate = rate;
+      $("#vBody").querySelectorAll("[data-vrate]").forEach(x => x.classList.toggle("primary", +x.dataset.vrate === rate));
+    });
+    $("#vBody").querySelectorAll("[data-vch]").forEach(b => b.onclick = () => { chIdx = +b.dataset.vch; render(true); });
+  }
+  render(false);
+}
+
+/* Stüdyo 6: Ders Sunumu (12 Slayt + Bölüm Seslendirme Desteği) */
 function openSlides(){
   markDone("slides");
-  let idx = 0;
+  let idx = 0, slideAudio = null;
+  const stopSlideAudio = () => { if(slideAudio){ try{ slideAudio.pause(); slideAudio.src=""; }catch(e){} slideAudio = null; } };
+  onCloseViewer = () => stopSlideAudio();
   function render(){
+    stopSlideAudio();
     const s = DATA.slides[idx];
     openViewer({
       title:"Haftalık Ders Sunumu", icon:"i-slide", c:"--t-slide",
       meta:`Slayt ${idx+1} / ${DATA.slides.length}`, printable:true,
+      actions: s.mp3 ? `<button class="btn sm accent" id="slSpeak">🔊 Bu Bölümü Dinle</button>` : "",
       html:`<div style="max-width:820px;margin:0 auto;display:grid;gap:14px">
         <div class="slide-box ${idx===0?"cover":""}">
           <span class="kick">${esc(s.kick)}</span>
           <h2>${esc(s.title)}</h2>
-          ${s.items ? `<ul style="margin:6px 0 0;padding-left:1.3rem;display:grid;gap:7px;font-size:1.05rem">${s.items.map(it => `<li>${esc(it)}</li>`).join("")}</ul>` : ""}
+          ${s.items ? `<ul style="margin:8px 0 0;padding-left:1.3rem;display:grid;gap:8px;font-size:1.05rem;line-height:1.55">${s.items.map(it => `<li>${esc(it)}</li>`).join("")}</ul>` : ""}
         </div>
         ${s.note ? `<div class="lab-res small"><b>Konuşmacı Notu:</b> ${esc(s.note)}</div>` : ""}
         <div class="row" style="justify-content:space-between">
@@ -742,6 +945,14 @@ function openSlides(){
     });
     $("#slPrev").onclick = () => { idx--; render(); };
     $("#slNext").onclick = () => { idx++; render(); };
+    const spk = $("#slSpeak");
+    if(spk && s.mp3){
+      spk.onclick = () => {
+        if(slideAudio && !slideAudio.paused){ slideAudio.pause(); spk.textContent = "🔊 Bu Bölümü Dinle"; return; }
+        if(!slideAudio){ slideAudio = new Audio(s.mp3); slideAudio.onended = () => { spk.textContent = "🔊 Bu Bölümü Dinle"; }; }
+        slideAudio.play().then(() => { spk.textContent = "⏸ Sesi Durdur"; }).catch(() => toast("Ses oynatılamadı."));
+      };
+    }
   }
   render();
 }
@@ -1000,7 +1211,7 @@ function openShareModal(){
 }
 
 /* Stüdyo Render & Olaylar */
-const OPEN = {lab:openLab, case:openCase, match:openMatch, quiz:openQuiz, audio:openAudio, slides:openSlides, cards:openCards, map:openMap, cheatsheet:openCheatSheet, stats:openStatsModal};
+const OPEN = {lab:openLab, case:openCase, match:openMatch, quiz:openQuiz, video:openVideo, audio:openAudio, slides:openSlides, cards:openCards, map:openMap, cheatsheet:openCheatSheet, stats:openStatsModal};
 function renderStudio(){
   $("#tiles").innerHTML = TOOLS.map(t => `<button class="tile ${t.feat?"feat":""}" data-open="${t.k}" style="--c:var(${t.c})">${ic(t.ic)}<span>${esc(t.l)}</span></button>`).join("");
   $("#items").innerHTML = ITEMS.map(i => {
