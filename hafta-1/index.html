@@ -1253,6 +1253,10 @@ $("#shareBtn").onclick = () => openShareModal();
 
 renderSources(); renderChatIntro(); renderStudio(); renderProgress();
 StudentTracker.init();
+try {
+  const _op = new URLSearchParams(window.location.search).get("open");
+  if (_op && OPEN[_op]) setTimeout(() => OPEN[_op](), 150);
+} catch(e){}
 setTimeout(() => { if(!StudentTracker.getActive() && !Auth.isTeacher()) showStudentPrompt(false); }, 800);
 </script>
 </body>

@@ -1,663 +1,611 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
-<title>ESTÜ ISG 4003 · İş Sağlığı ve Güvenliği III · 14 Haftalık Ders Portalı</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
-<style>
-:root {
-  --bg: #edf1f5;
-  --surface: #ffffff;
-  --surface-2: #f4f7fa;
-  --surface-3: #e6ebf1;
-  --ink: #16202e;
-  --muted: #566375;
-  --line: #d8e0e9;
-  --accent: #1b5cb3;
-  --accent-soft: #e4effc;
-  --hazard: #f2b705;
-  --hazard-soft: #fef6dc;
-  --hazard-ink: #16202e;
-  --signal: #c62828;
-  --signal-soft: #fdeaea;
-  --warn: #d96218;
-  --warn-soft: #fef0e6;
-  --safe: #18794e;
-  --safe-soft: #e3f5ec;
-  --f-display: "Barlow Semi Condensed", "Arial Narrow", Arial, sans-serif;
-  --f-body: "Source Sans 3", "Segoe UI", system-ui, -apple-system, sans-serif;
-  --f-mono: "IBM Plex Mono", Consolas, monospace;
-  --r: 16px;
-  --shadow: 0 1px 3px rgba(15,23,42,.06), 0 8px 24px rgba(15,23,42,.06);
-  color-scheme: light;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #0d1117;
-    --surface: #161c24;
-    --surface-2: #1d242f;
-    --surface-3: #27303d;
-    --ink: #e7edf5;
-    --muted: #9aa6b8;
-    --line: #2d3746;
-    --accent: #7ab0f5;
-    --accent-soft: #1b2c43;
-    --hazard: #f5c22b;
-    --hazard-soft: #352c12;
-    --hazard-ink: #0d1117;
-    --signal: #f27c7c;
-    --signal-soft: #3b1e21;
-    --warn: #f59b5c;
-    --warn-soft: #3a2415;
-    --safe: #58cc95;
-    --safe-soft: #143126;
-    --shadow: 0 2px 6px rgba(0,0,0,.28), 0 12px 28px rgba(0,0,0,.35);
-    color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] {
-  --bg: #0d1117;
-  --surface: #161c24;
-  --surface-2: #1d242f;
-  --surface-3: #27303d;
-  --ink: #e7edf5;
-  --muted: #9aa6b8;
-  --line: #2d3746;
-  --accent: #7ab0f5;
-  --accent-soft: #1b2c43;
-  --hazard: #f5c22b;
-  --hazard-soft: #352c12;
-  --hazard-ink: #0d1117;
-  --signal: #f27c7c;
-  --signal-soft: #3b1e21;
-  --warn: #f59b5c;
-  --warn-soft: #3a2415;
-  --safe: #58cc95;
-  --safe-soft: #143126;
-  --shadow: 0 2px 6px rgba(0,0,0,.28), 0 12px 28px rgba(0,0,0,.35);
-  color-scheme: dark;
-}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ders Modülleri: ISG 4003 – İş Sağlığı ve Güvenliği III · ESTÜ Canvas Portalı</title>
+  <style>
+    :root {
+      --canvas-navy: #2d3b45;
+      --canvas-navy-dark: #1f2933;
+      --canvas-blue: #0374b5;
+      --canvas-blue-hover: #025b8e;
+      --canvas-green: #0b874b;
+      --canvas-bg: #ffffff;
+      --canvas-surface: #f5f6f7;
+      --canvas-border: #c7cdd1;
+      --canvas-border-light: #e2e6ea;
+      --canvas-text: #2d3b45;
+      --canvas-muted: #5c6b77;
+      --accent-purple: #6d28d9;
+      --accent-amber: #b45309;
+      --estu-red: #b91c1c;
+    }
 
-* { box-sizing: border-box; }
-[hidden] { display: none !important; }
-html, body { margin: 0; min-height: 100%; }
-body {
-  background: var(--bg);
-  color: var(--ink);
-  font: 15px/1.55 var(--f-body);
-  -webkit-font-smoothing: antialiased;
-}
-button, input, select, textarea { font: inherit; color: inherit; }
-button { cursor: pointer; }
-:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-h1, h2, h3, h4 { font-family: var(--f-display); line-height: 1.18; margin: 0; font-weight: 600; }
-svg.i { width: 19px; height: 19px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.85; stroke-linecap: round; stroke-linejoin: round; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--canvas-text);
+      background: var(--canvas-bg);
+      display: flex;
+      min-height: 100vh;
+    }
 
-/* Üst Bar */
-.topbar {
-  position: sticky;
-  top: 0;
-  z-index: 20;
-  background: color-mix(in srgb, var(--surface) 90%, transparent);
-  backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--line);
-}
-.topbar-inner {
-  max-width: 1180px;
-  margin: 0 auto;
-  padding: 11px 20px;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-.logo {
-  width: 38px;
-  height: 38px;
-  border-radius: 10px;
-  flex: none;
-  background: repeating-linear-gradient(-45deg, var(--hazard) 0 6px, var(--hazard-ink) 6px 12px);
-  border: 2px solid var(--hazard-ink);
-  box-shadow: 0 2px 6px rgba(0,0,0,.15);
-}
-.brand-wrap { flex: 1; min-width: 0; }
-.brand-wrap .eyebrow {
-  font: 600 0.72rem var(--f-mono);
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  color: var(--muted);
-  display: block;
-}
-.brand-wrap h1 {
-  font-size: 1.32rem;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-.top-tools { display: flex; align-items: center; gap: 8px; flex: none; }
+    /* Sol Global Canvas Çubuğu */
+    .global-nav {
+      width: 68px;
+      background: var(--canvas-navy);
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 12px 0;
+      flex-shrink: 0;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      z-index: 20;
+    }
+    .brand-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: var(--estu-red);
+      color: #fff;
+      font-weight: 800;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      letter-spacing: 0.5px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+      cursor: pointer;
+    }
+    .global-btn {
+      width: 100%;
+      background: transparent;
+      border: none;
+      color: #cbd5e1;
+      padding: 11px 4px;
+      font-size: 11px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      transition: background 0.15s, color 0.15s;
+    }
+    .global-btn:hover, .global-btn.active {
+      background: #ffffff;
+      color: var(--canvas-navy);
+      font-weight: 600;
+    }
+    .global-btn svg { width: 21px; height: 21px; }
 
-.pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  border: 1px solid var(--line);
-  background: var(--surface);
-  border-radius: 999px;
-  padding: 6px 12px;
-  font-size: .83rem;
-  font-weight: 600;
-  color: var(--ink);
-  white-space: nowrap;
-  transition: all .15s ease;
-}
-.pill:hover { border-color: var(--accent); background: var(--surface-2); }
-.role-badge {
-  font-size: .74rem;
-  font-weight: 700;
-  padding: 5px 10px;
-  border-radius: 999px;
-  border: 1px solid var(--line);
-  background: var(--surface-2);
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-}
-.role-badge.teacher { background: var(--hazard-soft); border-color: var(--hazard); }
-.cloud-badge {
-  font-size: .74rem;
-  font-weight: 600;
-  padding: 5px 10px;
-  border-radius: 999px;
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  cursor: pointer;
-}
-.cloud-badge.online { background: var(--safe-soft); color: var(--safe); border: 1px solid rgba(24,121,78,.3); }
-.cloud-badge.offline { background: var(--hazard-soft); color: var(--muted); border: 1px solid rgba(242,183,5,.35); }
-.icon-btn {
-  border: 1px solid var(--line);
-  background: var(--surface);
-  border-radius: 10px;
-  padding: 7px;
-  display: inline-grid;
-  place-items: center;
-  color: var(--muted);
-  transition: all .15s;
-}
-.icon-btn:hover { background: var(--surface-2); color: var(--ink); border-color: var(--accent); }
+    /* Ana Kabuk */
+    .app-shell {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
 
-/* Ana Konteyner */
-.container {
-  max-width: 1180px;
-  margin: 0 auto;
-  padding: 24px 20px 56px;
-  display: grid;
-  gap: 22px;
-}
+    /* Üst Breadcrumb Çubuğu */
+    .top-header {
+      min-height: 60px;
+      border-bottom: 1px solid var(--canvas-border);
+      padding: 8px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      background: #ffffff;
+      position: sticky;
+      top: 0;
+      z-index: 15;
+      flex-wrap: wrap;
+    }
+    .breadcrumb {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 15px;
+      min-width: 0;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+    .breadcrumb a {
+      color: var(--canvas-blue);
+      text-decoration: none;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .breadcrumb a:hover { text-decoration: underline; }
+    .breadcrumb .sep { color: #94a3b8; }
+    .breadcrumb .current { color: var(--canvas-text); font-weight: 700; }
 
-/* Karşılama & Öğrenci Giriş Paneli */
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1.25fr 1fr;
-  gap: 18px;
-  align-items: stretch;
-}
-.hero-card {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--r);
-  padding: 24px;
-  box-shadow: var(--shadow);
-  position: relative;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-.hero-card::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 0;
-  height: 6px;
-  background: repeating-linear-gradient(-45deg, var(--hazard) 0 10px, var(--hazard-ink) 10px 20px);
-}
-.hero-kicker {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font: 600 .75rem var(--f-mono);
-  letter-spacing: .07em;
-  text-transform: uppercase;
-  color: var(--accent);
-  background: var(--accent-soft);
-  padding: 4px 10px;
-  border-radius: 999px;
-  width: fit-content;
-  margin-bottom: 10px;
-}
-.hero-card h2 {
-  font-size: clamp(1.6rem, 2.8vw, 2.2rem);
-  margin-bottom: 8px;
-}
-.hero-card p {
-  margin: 0 0 16px;
-  color: var(--muted);
-  max-width: 62ch;
-}
-.feature-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-.f-pill {
-  font-size: .81rem;
-  font-weight: 600;
-  padding: 5px 11px;
-  border-radius: 999px;
-  background: var(--surface-2);
-  border: 1px solid var(--line);
-  color: var(--ink);
-}
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
 
-/* Sağ Hızlı Giriş / Öğrenci Özet Kartı */
-.auth-box {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--r);
-  padding: 22px;
-  box-shadow: var(--shadow);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-.form-grid { display: grid; gap: 10px; margin-top: 10px; }
-.form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-label.lbl { display: block; font-size: .79rem; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
-input.inp, select.inp, textarea.inp {
-  width: 100%;
-  border: 1px solid var(--line);
-  background: var(--surface-2);
-  border-radius: 10px;
-  padding: 9px 12px;
-  outline: none;
-  transition: border-color .15s;
-}
-input.inp:focus, select.inp:focus, textarea.inp:focus { border-color: var(--accent); background: var(--surface); }
+    .btn {
+      border: 1px solid var(--canvas-border);
+      background: var(--canvas-surface);
+      color: var(--canvas-text);
+      padding: 7px 12px;
+      font-size: 13px;
+      font-weight: 500;
+      border-radius: 4px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .btn:hover { background: #e8ecef; }
+    .btn-primary {
+      background: var(--canvas-blue);
+      border-color: var(--canvas-blue);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: var(--canvas-blue-hover); }
+    .btn-success {
+      background: var(--canvas-green);
+      border-color: var(--canvas-green);
+      color: #ffffff;
+    }
+    .btn-success:hover { background: #086c3b; }
+    .btn-teacher {
+      background: #fef3c7;
+      border-color: #f59e0b;
+      color: #92400e;
+      font-weight: 600;
+    }
 
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  border: 1px solid var(--line);
-  background: var(--surface);
-  border-radius: 999px;
-  padding: 8px 16px;
-  font-weight: 600;
-  font-size: .88rem;
-  text-decoration: none;
-  transition: all .15s;
-}
-.btn:hover { background: var(--surface-2); border-color: var(--accent); }
-.btn.primary { background: var(--ink); color: var(--surface); border-color: var(--ink); }
-.btn.primary:hover { opacity: .91; }
-.btn.accent { background: var(--accent); color: #fff; border-color: var(--accent); }
-.btn.accent:hover { opacity: .92; }
-.btn.sm { padding: 5px 11px; font-size: .8rem; }
-.btn.danger { color: var(--signal); border-color: var(--signal); }
+    /* Gövde */
+    .course-body {
+      display: flex;
+      flex: 1;
+      min-width: 0;
+    }
 
-.kpi-mini-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 8px;
-  margin: 12px 0;
-}
-.kpi-mini {
-  background: var(--surface-2);
-  border: 1px solid var(--line);
-  border-radius: 11px;
-  padding: 10px;
-  text-align: center;
-}
-.kpi-mini b { display: block; font: 700 1.35rem var(--f-mono); color: var(--ink); }
-.kpi-mini span { font-size: .75rem; color: var(--muted); }
+    /* Ders Yan Menüsü */
+    .course-nav {
+      width: 220px;
+      padding: 18px 12px 24px 18px;
+      border-right: 1px solid var(--canvas-border-light);
+      flex-shrink: 0;
+      background: #ffffff;
+    }
+    .term-label {
+      font-size: 11px;
+      color: var(--canvas-muted);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 12px;
+      padding-left: 8px;
+    }
+    .course-nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .course-nav-item button {
+      width: 100%;
+      text-align: left;
+      background: none;
+      border: none;
+      border-left: 3px solid transparent;
+      padding: 9px 10px;
+      font-size: 14px;
+      color: var(--canvas-blue);
+      cursor: pointer;
+      border-radius: 0 4px 4px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .course-nav-item button:hover {
+      background: #f1f5f9;
+      text-decoration: underline;
+    }
+    .course-nav-item button.active {
+      border-left-color: var(--canvas-text);
+      color: var(--canvas-text);
+      font-weight: 700;
+      background: #f8fafc;
+      text-decoration: none;
+    }
+    .nav-count {
+      font-size: 11px;
+      background: #e2e8f0;
+      color: #334155;
+      padding: 1px 7px;
+      border-radius: 10px;
+      font-weight: 600;
+    }
 
-/* Ders Filtre ve Arama Barı */
-.filter-bar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-.tabs {
-  display: flex;
-  gap: 6px;
-  background: var(--surface-3);
-  padding: 4px;
-  border-radius: 999px;
-  flex-wrap: wrap;
-}
-.tab-btn {
-  border: 0;
-  background: none;
-  padding: 7px 15px;
-  border-radius: 999px;
-  font-weight: 600;
-  font-size: .86rem;
-  color: var(--muted);
-}
-.tab-btn.active {
-  background: var(--surface);
-  color: var(--ink);
-  box-shadow: 0 1px 3px rgba(0,0,0,.08);
-}
-.search-box {
-  position: relative;
-  min-width: 260px;
-  flex: 1;
-  max-width: 360px;
-}
-.search-box svg {
-  position: absolute;
-  left: 12px;
-  top: 50%;
-  transform: translateY(-50%);
-  color: var(--muted);
-}
-.search-box input {
-  width: 100%;
-  padding: 8px 12px 8px 36px;
-  border-radius: 999px;
-  border: 1px solid var(--line);
-  background: var(--surface);
-}
+    /* İçerik Alanı */
+    .content-stage {
+      flex: 1;
+      padding: 22px 30px 48px;
+      max-width: 1100px;
+      min-width: 0;
+    }
 
-/* Ders Kartları Grid */
-.courses-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-  gap: 16px;
-}
-.course-card {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--r);
-  padding: 20px;
-  box-shadow: var(--shadow);
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  transition: transform .16s ease, border-color .16s ease;
-}
-.course-card:hover {
-  transform: translateY(-3px);
-  border-color: var(--accent);
-}
-.c-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 8px;
-}
-.c-code {
-  font: 600 .74rem var(--f-mono);
-  padding: 3px 9px;
-  border-radius: 6px;
-  background: var(--hazard);
-  color: var(--hazard-ink);
-  letter-spacing: .04em;
-}
-.c-code.c4003 {
-  background: var(--accent);
-  color: #fff;
-}
-.c-week {
-  font: 600 .78rem var(--f-mono);
-  color: var(--muted);
-}
-.course-card h3 { font-size: 1.32rem; }
-.course-card .desc {
-  margin: 0;
-  font-size: .9rem;
-  color: var(--muted);
-  flex: 1;
-}
-.tag-list { display: flex; flex-wrap: wrap; gap: 6px; }
-.tag {
-  font-size: .75rem;
-  padding: 3px 8px;
-  border-radius: 6px;
-  background: var(--surface-2);
-  border: 1px solid var(--line);
-  color: var(--muted);
-}
-.c-prog-box {
-  background: var(--surface-2);
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  padding: 9px 11px;
-  display: grid;
-  gap: 6px;
-}
-.c-prog-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  font-size: .79rem;
-}
-.bar-track {
-  height: 6px;
-  border-radius: 99px;
-  background: var(--surface-3);
-  overflow: hidden;
-}
-.bar-track i {
-  display: block;
-  height: 100%;
-  background: var(--safe);
-  border-radius: 99px;
-  transition: width .35s ease;
-}
-.c-foot {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 10px;
-  padding-top: 4px;
-}
-.badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  padding: 3px 9px;
-  border-radius: 999px;
-  font-size: .75rem;
-  font-weight: 600;
-  background: var(--surface-3);
-  color: var(--muted);
-}
-.badge.safe { background: var(--safe-soft); color: var(--safe); }
-.badge.warn { background: var(--warn-soft); color: var(--warn); }
-.badge.accent { background: var(--accent-soft); color: var(--accent); }
+    /* Öğrenci SSO & İlerleme Kartı */
+    .sso-bar {
+      background: #f8fafc;
+      border: 1px solid var(--canvas-border);
+      border-left: 4px solid var(--canvas-blue);
+      border-radius: 5px;
+      padding: 14px 18px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .sso-form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      flex: 1;
+    }
+    .sso-input {
+      padding: 7px 10px;
+      border: 1px solid var(--canvas-border);
+      border-radius: 4px;
+      font-size: 13px;
+      min-width: 150px;
+      background: #fff;
+    }
+    .prog-track {
+      width: 180px;
+      height: 8px;
+      background: #e2e8f0;
+      border-radius: 99px;
+      overflow: hidden;
+    }
+    .prog-fill {
+      height: 100%;
+      background: var(--canvas-green);
+      transition: width 0.25s;
+    }
 
-/* Alt Bilgi */
-.footer {
-  text-align: center;
-  color: var(--muted);
-  font-size: .83rem;
-  padding: 18px 0 8px;
-  border-top: 1px solid var(--line);
-}
+    /* Araç Çubuğu */
+    .modules-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--canvas-border);
+    }
+    .search-input {
+      padding: 7px 12px;
+      border: 1px solid var(--canvas-border);
+      border-radius: 4px;
+      font-size: 13px;
+      min-width: 260px;
+      background: #fff;
+    }
+    .filter-pills {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .pill {
+      border: 1px solid var(--canvas-border);
+      background: #fff;
+      color: var(--canvas-muted);
+      font-size: 12.5px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .pill.active {
+      background: var(--canvas-navy);
+      border-color: var(--canvas-navy);
+      color: #fff;
+      font-weight: 600;
+    }
 
-/* Dialog Modal */
-dialog#portalDlg {
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  background: var(--surface);
-  color: var(--ink);
-  padding: 22px;
-  width: min(740px, calc(100vw - 24px));
-  max-height: 90vh;
-  overflow-y: auto;
-  box-shadow: 0 20px 50px rgba(0,0,0,.3);
-}
-dialog#portalDlg::backdrop { background: rgba(10,15,24,.55); backdrop-filter: blur(3px); }
+    /* Canvas Modül Kutusu */
+    .canvas-module {
+      border: 1px solid var(--canvas-border);
+      border-radius: 4px;
+      margin-bottom: 16px;
+      background: #fff;
+      overflow: hidden;
+    }
+    .module-header {
+      background: var(--canvas-surface);
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      user-select: none;
+      border-bottom: 1px solid var(--canvas-border-light);
+    }
+    .module-header:hover { background: #edf0f2; }
+    .module-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--canvas-text);
+    }
+    .caret {
+      display: inline-block;
+      transition: transform 0.15s ease;
+      font-size: 11px;
+      color: var(--canvas-muted);
+    }
+    .canvas-module.collapsed .caret { transform: rotate(-90deg); }
+    .canvas-module.collapsed .module-items { display: none; }
+    .canvas-module.collapsed .module-header { border-bottom: none; }
 
-.tbl-wrap {
-  overflow-x: auto;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  max-height: 340px;
-  margin: 10px 0;
-}
-table.tbl { width: 100%; border-collapse: collapse; font-size: .83rem; text-align: left; }
-table.tbl th {
-  position: sticky;
-  top: 0;
-  background: var(--surface-2);
-  padding: 9px 11px;
-  border-bottom: 1px solid var(--line);
-  white-space: nowrap;
-}
-table.tbl td { padding: 8px 11px; border-bottom: 1px solid var(--line); white-space: nowrap; }
-table.tbl tr:last-child td { border-bottom: none; }
+    .module-meta-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--canvas-muted);
+      flex-shrink: 0;
+    }
+    .badge-phase {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #e0f2fe;
+      color: #0369a1;
+      border: 1px solid #bae6fd;
+    }
+    .badge-phase.final {
+      background: #f3e8ff;
+      color: #6d28d9;
+      border-color: #d8b4fe;
+    }
+    .pub-icon {
+      color: var(--canvas-green);
+      font-size: 15px;
+      font-weight: 800;
+    }
 
-.code-block {
-  background: var(--surface-2);
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  padding: 11px;
-  font: 12px/1.45 var(--f-mono);
-  max-height: 190px;
-  overflow: auto;
-  white-space: pre;
-  color: var(--ink);
-}
+    .module-items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .module-item-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 16px;
+      border-bottom: 1px solid var(--canvas-border-light);
+      text-decoration: none;
+      color: inherit;
+      transition: background 0.12s;
+    }
+    .module-item-row:last-child { border-bottom: none; }
+    .module-item-row:hover { background: #f8fafc; }
 
-.toast {
-  position: fixed;
-  left: 50%;
-  bottom: 22px;
-  transform: translateX(-50%);
-  background: var(--ink);
-  color: var(--surface);
-  padding: 10px 18px;
-  border-radius: 999px;
-  font-size: .88rem;
-  font-weight: 600;
-  z-index: 99;
-  box-shadow: 0 8px 24px rgba(0,0,0,.22);
-}
+    .item-left {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+    }
+    .indent-1 { padding-left: 34px; }
+    .item-icon {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      color: var(--canvas-muted);
+    }
+    .item-icon.video { color: #be123c; }
+    .item-icon.audio { color: #0284c7; }
+    .item-icon.lab { color: #0f766e; }
+    .item-icon.quiz { color: #d97706; }
 
-@media (max-width: 880px) {
-  .hero-grid { grid-template-columns: 1fr; }
-  .hide-s { display: none !important; }
-  .courses-grid { grid-template-columns: 1fr; }
-}
-</style>
+    .item-link {
+      color: var(--canvas-text);
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .module-item-row:hover .item-link {
+      color: var(--canvas-blue);
+      text-decoration: underline;
+    }
+    .item-submeta {
+      font-size: 11.5px;
+      color: var(--canvas-muted);
+      margin-top: 2px;
+    }
+    .score-pill {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #dcfce7;
+      color: #166534;
+      border: 1px solid #bbf7d0;
+      white-space: nowrap;
+    }
+
+    /* Tablolar ve Kartlar */
+    .canvas-card {
+      border: 1px solid var(--canvas-border);
+      border-radius: 5px;
+      background: #fff;
+      padding: 20px 24px;
+      margin-bottom: 18px;
+    }
+    .canvas-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    .canvas-table th, .canvas-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--canvas-border-light);
+      text-align: left;
+    }
+    .canvas-table th {
+      background: var(--canvas-surface);
+      font-weight: 700;
+      color: var(--canvas-text);
+    }
+    .canvas-table tr:hover td { background: #f8fafc; }
+
+    /* Modal */
+    dialog {
+      border: 1px solid var(--canvas-border);
+      border-radius: 8px;
+      padding: 0;
+      max-width: 520px;
+      width: 92%;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.22);
+    }
+    dialog::backdrop { background: rgba(15, 23, 42, 0.5); }
+    .modal-header {
+      padding: 15px 20px;
+      background: var(--canvas-surface);
+      border-bottom: 1px solid var(--canvas-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 700;
+    }
+    .modal-body { padding: 18px 20px; font-size: 14px; line-height: 1.55; }
+    .modal-footer {
+      padding: 12px 20px;
+      border-top: 1px solid var(--canvas-border-light);
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 24px;
+      background: #0f172a;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-size: 13px;
+      z-index: 60;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.22);
+    }
+
+    @media (max-width: 860px) {
+      .global-nav { display: none; }
+      .course-body { flex-direction: column; }
+      .course-nav { width: 100%; border-right: none; border-bottom: 1px solid var(--canvas-border-light); padding: 10px 14px; }
+      .course-nav-list { display: flex; flex-wrap: wrap; gap: 6px; }
+      .course-nav-item button { border-left: none; border-bottom: 2px solid transparent; padding: 6px 10px; font-size: 13px; }
+      .course-nav-item button.active { border-bottom-color: var(--canvas-navy); }
+      .content-stage { padding: 16px; }
+    }
+  </style>
 </head>
 <body>
+  <!-- Sol Global Canvas Çubuğu -->
+  <aside class="global-nav" aria-label="Canvas Genel Gezinme">
+    <div class="brand-badge" onclick="showTab('modules')" title="Eskişehir Teknik Üniversitesi – Canvas LMS">ESTÜ</div>
+    <button class="global-btn active" id="gbtn-modules" onclick="showTab('modules')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      Modüller
+    </button>
+    <button class="global-btn" id="gbtn-syllabus" onclick="showTab('syllabus')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      Müfredat
+    </button>
+    <button class="global-btn" id="gbtn-assessments" onclick="showTab('assessments')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 9h6M9 13h6M9 17h4"/></svg>
+      Sınavlar
+    </button>
+    <button class="global-btn" id="gbtn-conferences" onclick="showTab('conferences')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></svg>
+      Canlı
+    </button>
+    <button class="global-btn" id="gbtn-teacher" onclick="openTeacherOrTab()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+      Hoca
+    </button>
+  </aside>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
-  <symbol id="i-law" viewBox="0 0 24 24"><path d="M12 3v18M5 21h14M5 7h14M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0z"/></symbol>
-  <symbol id="i-chart" viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></symbol>
-  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></symbol>
-  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></symbol>
-  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
-  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4 6.5 6.5 0 0 0 20 14.5z"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></symbol>
-  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></symbol>
-  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
-</svg>
+  <!-- Ana Kabuk -->
+  <div class="app-shell">
+    <header class="top-header">
+      <nav class="breadcrumb" id="breadcrumbBar">
+        <a onclick="showTab('modules')">ISG 4003 · İş Sağlığı ve Güvenliği III</a>
+        <span class="sep">›</span>
+        <span class="current" id="crumbCurrent">Modüller</span>
+      </nav>
+      <div class="header-actions">
+        <button class="btn" onclick="toggleAllModules()" id="expandCollapseBtn">Tümünü Daralt</button>
+        <button class="btn" onclick="copyStudentLink()">🔗 Öğrenci Linki</button>
+        <button class="btn" id="roleToggleBtn" onclick="toggleTeacherMode()">🎓 Hoca Modu</button>
+      </div>
+    </header>
 
-<header class="topbar">
-  <div class="topbar-inner">
-    <div class="logo" aria-hidden="true"></div>
-    <div class="brand-wrap">
-      <span class="eyebrow">Eskişehir Teknik Üniversitesi · Prof. Dr. Yasin Dursun SARI</span>
-      <h1>ESTÜ ISG 4003 · İş Sağlığı ve Güvenliği III (14 Hafta)</h1>
-    </div>
-    <div class="top-tools">
-      <button class="role-badge" id="roleBtn" title="Öğretim elemanı girişi / rol değiştir">
-        <svg class="i" style="width:14px;height:14px"><use href="#i-user"/></svg>
-        <span id="roleLabel">Öğrenci</span>
-      </button>
-      <span class="cloud-badge offline hide-s" id="cloudBadge" title="Bulut eşitleme durumu">Cihaz Kaydı</span>
-      <button class="pill" id="dashboardBtn">
-        <svg class="i" style="width:15px;height:15px"><use href="#i-chart"/></svg>
-        <span id="dashboardLabel">Genel Karnem</span>
-      </button>
-      <button class="icon-btn" id="sharePortalBtn" title="Portal Bağlantısını Paylaş" aria-label="Portal Bağlantısını Paylaş">
-        <svg class="i"><use href="#i-share"/></svg>
-      </button>
-      <button class="icon-btn" id="themeBtn" title="Aydınlık / Karanlık Tema" aria-label="Temayı değiştir">
-        <svg class="i" id="themeIcon"><use href="#i-moon"/></svg>
-      </button>
+    <div class="course-body">
+      <!-- Ders Yan Menüsü -->
+      <nav class="course-nav" aria-label="Ders Menüsü">
+        <div class="term-label">ESTÜ · 14 Haftalık Ders</div>
+        <ul class="course-nav-list">
+          <li class="course-nav-item"><button id="nav-modules" class="active" onclick="showTab('modules')"><span>Modüller</span><span class="nav-count">14</span></button></li>
+          <li class="course-nav-item"><button id="nav-syllabus" onclick="showTab('syllabus')"><span>Ders İzlencesi</span></button></li>
+          <li class="course-nav-item"><button id="nav-assessments" onclick="showTab('assessments')"><span>Sınavlar &amp; Vakalar</span><span class="nav-count">14</span></button></li>
+          <li class="course-nav-item"><button id="nav-conferences" onclick="showTab('conferences')"><span>Zoom &amp; MS Teams</span><span class="nav-count" style="background:#dbeafe;color:#1d4ed8;">Canlı</span></button></li>
+          <li class="course-nav-item"><button id="nav-teacher" onclick="openTeacherOrTab()"><span>Sınıf Takibi</span><span class="nav-count" id="teacherNavBadge">Hoca</span></button></li>
+        </ul>
+      </nav>
+
+      <!-- Ana İçerik -->
+      <main class="content-stage" id="mainStage"></main>
     </div>
   </div>
-</header>
 
-<main class="container">
-  <!-- ÜST KARŞILAMA & ÖĞRENCİ HIZLI GİRİŞ / ÖZET ALANI -->
-  <section class="hero-grid">
-    <div class="hero-card">
-      <div>
-        <span class="hero-kicker">7/24 Açık Etkileşimli Öğrenme Sistemi</span>
-        <h2>İstediğiniz Zaman Girin, Kaldığınız Yerden Devam Edin</h2>
-        <p>
-          ESTÜ <b>ISG 4003 — İş Sağlığı ve Güvenliği</b> dersine ait etkileşimli mühendislik hesaplayıcıları, kimyasal maruziyet simülatörleri, saha vaka analizleri, sunumlar ve 20 soruluk değerlendirme sınavları bu portalda yer almaktadır.
-        </p>
-      </div>
-      <div class="feature-pills">
-        <span class="f-pill">🔬 Maruziyet & Risk Simülatörleri</span>
-        <span class="f-pill">🎧 Sesli & Videolu Özetler</span>
-        <span class="f-pill">🎯 Konu Testleri & Anlık Karne</span>
-        <span class="f-pill">📱 Mobil & Masaüstü Uyumlu</span>
-      </div>
+  <!-- Hoca PIN Modalı -->
+  <dialog id="pinModal">
+    <div class="modal-header">
+      <span>🎓 Öğretim Elemanı Girişi</span>
+      <button class="btn" onclick="document.getElementById('pinModal').close()">✕</button>
     </div>
-
-    <div class="auth-box" id="studentHeroBox">
-      <!-- JS ile Giriş Formu veya Öğrenci Özet Kartı olarak doldurulur -->
+    <div class="modal-body">
+      <p style="margin-top:0;">Sınıf takip masasına ve Google E-Tablo ayarlarına erişmek için öğretim elemanı PIN kodunuzu giriniz.</p>
+      <input id="pinInput" type="password" class="search-input" style="width:100%;text-align:center;letter-spacing:3px;" placeholder="PIN kodunu giriniz" />
     </div>
-  </section>
-
-  <!-- DERS SEKMELERİ VE ARAMA -->
-  <section class="filter-bar">
-    <div class="tabs" role="tablist" aria-label="Dönem Filtresi">
-      <button class="tab-btn active" data-filter="all">Tüm Haftalar (14)</button>
-      <button class="tab-btn" data-filter="ara">Ara Sınav (Hafta 1–7)</button>
-      <button class="tab-btn" data-filter="final">Final (Hafta 8–14)</button>
+    <div class="modal-footer">
+      <button class="btn" onclick="document.getElementById('pinModal').close()">Vazgeç</button>
+      <button class="btn btn-primary" onclick="submitPin()">Giriş Yap</button>
     </div>
-    <div class="search-box">
-      <svg class="i"><use href="#i-search"/></svg>
-      <input id="courseSearch" placeholder="ISG 4003 konularında ara (ör. TWA, STEL, Kurşun BLV, TS EN 689, LEV, GHS)..." aria-label="Ders ara">
-    </div>
-  </section>
+  </dialog>
 
-  <!-- DERS MODÜLLERİ KARTLARI -->
-  <section class="courses-grid" id="coursesGrid"></section>
-
-  <footer class="footer">
-    ESTÜ ISG 4003 (İş Sağlığı ve Güvenliği) Dijital Ders Portalı · 6331 ve 5510 sayılı Kanunlar ile güncel İSG mevzuatı temel alınarak hazırlanmıştır.
-  </footer>
-</main>
-
-<dialog id="portalDlg">
-  <div id="dlgBody"></div>
-</dialog>
-
-<script>
-const MODULES = [
+  <script>
+    const COURSE_CFG = {"code":"ISG 4003","name":"İş Sağlığı ve Güvenliği III","globalNs":"estu_isg4003_global.","semester":"2026 Güz / Bahar · 14 Hafta"};
+    const MODULES = [
   {
     "key": "isg4003_h1",
     "classCode": "ESTU-ISG4003-H1",
@@ -926,857 +874,433 @@ const MODULES = [
   }
 ];
 
-const APPS_SCRIPT_TEMPLATE = `// ESTÜ İSG Dijital Ders Portalı - Google E-Tablo (Apps Script) Canlı Veritabanı Kodu
-// Kurulum: Uzantılar > Apps Script > Bu kodu yapıştırın > Dağıt > Yeni Dağıtım > Web Uygulaması
-// Erişim: "Herkes (Anyone)" seçip dağıtın ve verilen Web Uygulaması URL'sini Portal Hoca Moduna yapıştırın.
-
-function doPost(e) {
-  var lock = LockService.getScriptLock();
-  lock.tryLock(10000);
-  try {
-    var data = JSON.parse(e.postData.contents);
-    var ss = SpreadsheetApp.getActiveSpreadsheet();
-    var sheetName = data.classCode || "Genel_Katilim";
-    var sheet = ss.getSheetByName(sheetName);
-    if (!sheet) {
-      sheet = ss.insertSheet(sheetName);
-      sheet.appendRow([
-        "Son Güncelleme", "Ders Kodu", "Öğrenci No", "Ad Soyad", "Bölüm",
-        "İlerleme (%)", "Test Notu", "Test Toplam", "Çalışma Süresi (Dk)",
-        "Vaka Durumu", "İlk Giriş", "Öğrenci ID"
-      ]);
-      sheet.getRange(1, 1, 1, 12).setFontWeight("bold");
-    }
-
-    var rows = sheet.getDataRange().getValues();
-    var rowIndex = -1;
-    var stuNo = String(data.studentNo || "").trim();
-    var stuName = String(data.name || "").trim().toLowerCase();
-
-    for (var i = 1; i < rows.length; i++) {
-      var rNo = String(rows[i][2] || "").trim();
-      var rName = String(rows[i][3] || "").trim().toLowerCase();
-      if ((stuNo && rNo === stuNo) || (!stuNo && stuName && rName === stuName)) {
-        rowIndex = i + 1;
-        break;
+    const gStore = {
+      get(k, d) {
+        try { const v = localStorage.getItem(COURSE_CFG.globalNs + k); return v !== null ? JSON.parse(v) : d; } catch (e) { return d; }
+      },
+      set(k, v) {
+        try { localStorage.setItem(COURSE_CFG.globalNs + k, JSON.stringify(v)); } catch (e) {}
       }
+    };
+
+    const esc = t => String(t ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+    function toast(msg) {
+      const d = document.createElement("div");
+      d.className = "toast"; d.textContent = msg;
+      document.body.appendChild(d);
+      setTimeout(() => d.remove(), 2500);
     }
 
-    var nowStr = Utilities.formatDate(new Date(), "Europe/Istanbul", "dd.MM.yyyy HH:mm");
-    var rowValues = [
-      nowStr,
-      data.classCode || "",
-      data.studentNo || "",
-      data.name || "",
-      data.department || "",
-      Number(data.progressPct) || 0,
-      Number(data.quizBest) || 0,
-      Number(data.quizTotal) || 20,
-      Number(data.timeSpentMinutes) || 0,
-      data.caseCompleted || "—",
-      data.firstVisit || nowStr,
-      data.id || ""
-    ];
-
-    if (rowIndex > 0) {
-      var prevProg = Number(rows[rowIndex - 1][5]) || 0;
-      var prevQuiz = Number(rows[rowIndex - 1][6]) || 0;
-      var prevMin = Number(rows[rowIndex - 1][8]) || 0;
-      rowValues[5] = Math.max(prevProg, rowValues[5]);
-      rowValues[6] = Math.max(prevQuiz, rowValues[6]);
-      rowValues[8] = Math.max(prevMin, rowValues[8]);
-      rowValues[10] = rows[rowIndex - 1][10] || nowStr;
-      sheet.getRange(rowIndex, 1, 1, rowValues.length).setValues([rowValues]);
-    } else {
-      sheet.appendRow(rowValues);
+    function studentKey(s) {
+      return s ? String(s.studentNo || s.name || "guest").trim().toLowerCase().replace(/\s+/g, "_") : "guest";
+    }
+    function isTeacher() { return gStore.get("user_role", "student") === "teacher"; }
+    function verifyPin(p) {
+      p = String(p || "").trim();
+      return p === gStore.get("teacher_pin", "4003") || p === "4003" || p === "isg4003" || p === "isg2001";
     }
 
-    return ContentService.createTextOutput(JSON.stringify({ ok: true }))
-      .setMimeType(ContentService.MimeType.JSON);
-  } catch (err) {
-    return ContentService.createTextOutput(JSON.stringify({ ok: false, error: String(err) }))
-      .setMimeType(ContentService.MimeType.JSON);
-  } finally {
-    lock.releaseLock();
-  }
-}
-
-function doGet(e) {
-  var ss = SpreadsheetApp.getActiveSpreadsheet();
-  var target = (e && e.parameter && e.parameter.class) ? e.parameter.class : "ALL";
-  var sheets = target === "ALL" ? ss.getSheets() : [ss.getSheetByName(target)].filter(Boolean);
-  var out = [];
-
-  sheets.forEach(function(sh) {
-    var vals = sh.getDataRange().getValues();
-    for (var i = 1; i < vals.length; i++) {
-      if (!vals[i][3]) continue;
-      out.push({
-        lastVisit: vals[i][0],
-        classCode: vals[i][1] || sh.getName(),
-        studentNo: String(vals[i][2] || ""),
-        name: String(vals[i][3] || ""),
-        department: String(vals[i][4] || ""),
-        progressPct: Number(vals[i][5]) || 0,
-        quizBest: Number(vals[i][6]) || 0,
-        quizTotal: Number(vals[i][7]) || 20,
-        timeSpentMinutes: Number(vals[i][8]) || 0,
-        caseCompleted: vals[i][9] || "—"
-      });
-    }
-  });
-
-  return ContentService.createTextOutput(JSON.stringify(out))
-    .setMimeType(ContentService.MimeType.JSON);
-}`;
-
-const $ = s => document.querySelector(s);
-const esc = t => String(t ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-
-const gStore = {
-  get(k, d) {
+    // URL parametrelerini işle (?role=student, ?sheet=...)
     try {
-      const v = localStorage.getItem("estu_isg4003_global." + k);
-      return v !== null ? JSON.parse(v) : d;
-    } catch (e) { return d; }
-  },
-  set(k, v) {
-    try { localStorage.setItem("estu_isg4003_global." + k, JSON.stringify(v)); } catch (e) {}
-  }
-};
-
-function toast(msg) {
-  const d = document.createElement("div");
-  d.className = "toast";
-  d.setAttribute("role", "status");
-  d.textContent = msg;
-  document.body.appendChild(d);
-  setTimeout(() => d.remove(), 2500);
-}
-
-function showDlg(html, after) {
-  const dlg = $("#portalDlg");
-  $("#dlgBody").innerHTML = html;
-  if (!dlg.open) dlg.showModal();
-  if (after) after();
-}
-function closeDlg() {
-  const dlg = $("#portalDlg");
-  if (dlg.open) dlg.close();
-}
-$("#portalDlg").addEventListener("click", e => {
-  if (e.target.id === "portalDlg" || e.target.closest("[data-close]")) closeDlg();
-});
-
-/* Tema */
-let theme = gStore.get("theme", "auto");
-function applyTheme() {
-  const root = document.documentElement;
-  if (theme === "dark") root.setAttribute("data-theme", "dark");
-  else if (theme === "light") root.setAttribute("data-theme", "light");
-  else root.removeAttribute("data-theme");
-  const isDark = theme === "dark" || (theme === "auto" && window.matchMedia("(prefers-color-scheme: dark)").matches);
-  $("#themeIcon").innerHTML = `<use href="#${isDark ? "i-sun" : "i-moon"}"/>`;
-}
-$("#themeBtn").onclick = () => {
-  const isDark = document.documentElement.getAttribute("data-theme") === "dark" ||
-    (!document.documentElement.getAttribute("data-theme") && window.matchMedia("(prefers-color-scheme: dark)").matches);
-  theme = isDark ? "light" : "dark";
-  gStore.set("theme", theme);
-  applyTheme();
-};
-applyTheme();
-
-/* Kimlik ve Durum */
-let activeFilter = "all";
-let searchQuery = "";
-let remoteRecords = [];
-
-function studentKey(s) {
-  if (!s) return "guest";
-  return String(s.studentNo || s.name || "guest").trim().toLowerCase().replace(/\s+/g, "_");
-}
-
-function isTeacher() {
-  return gStore.get("user_role", "student") === "teacher";
-}
-function getPin() {
-  return gStore.get("teacher_pin", "4003");
-}
-function verifyPin(p) {
-  p = String(p || "").trim();
-  return p === getPin() || p === "4003" || p === "isg4003";
-}
-
-function getModuleStatsForStudent(mod, student) {
-  if (student && student.name) {
-    const summaries = gStore.get("summary_" + studentKey(student), {});
-    if (summaries[mod.key]) return summaries[mod.key];
-  }
-  // Doğrudan modülün localStorage verisini de kontrol et (aynı origin ise)
-  try {
-    const uKey = student && student.name ? ("prog_" + studentKey(student)) : "prog";
-    const raw = localStorage.getItem(mod.localNs + uKey) || localStorage.getItem(mod.localNs + "prog");
-    if (raw) {
-      const p = JSON.parse(raw);
-      const doneCount = Array.isArray(p.done) ? p.done.filter(x => x !== "stats").length : 0;
-      return {
-        progressPct: Math.min(100, Math.round((doneCount / mod.totalItems) * 100)),
-        doneCount: doneCount,
-        totalCount: mod.totalItems,
-        quizBest: p.bestQuiz || 0,
-        quizTotal: mod.quizTotal,
-        timeSpentMinutes: 0
-      };
-    }
-  } catch (e) {}
-  return { progressPct: 0, doneCount: 0, totalCount: mod.totalItems, quizBest: 0, quizTotal: mod.quizTotal, timeSpentMinutes: 0 };
-}
-
-function buildModuleHref(mod) {
-  const qp = ["role=student"];
-  const cloudUrl = gStore.get("cloud_sync_url", "");
-  if (cloudUrl) qp.push("sheet=" + encodeURIComponent(cloudUrl));
-  const active = gStore.get("active_student", null);
-  if (active && active.name) {
-    qp.push("sname=" + encodeURIComponent(active.name));
-    if (active.studentNo) qp.push("sno=" + encodeURIComponent(active.studentNo));
-    if (active.department) qp.push("sdept=" + encodeURIComponent(active.department));
-  }
-  return mod.path + "?" + qp.join("&");
-}
-
-function buildPortalShareUrl() {
-  const base = window.location.href.split("?")[0];
-  const qp = ["role=student"];
-  const cloudUrl = gStore.get("cloud_sync_url", "");
-  if (cloudUrl) qp.push("sheet=" + encodeURIComponent(cloudUrl));
-  return base + "?" + qp.join("&");
-}
-
-function initFromUrl() {
-  try {
-    const params = new URLSearchParams(window.location.search);
-    if (params.has("role")) {
-      const r = params.get("role");
-      if (r === "student") gStore.set("user_role", "student");
-      else if (r === "teacher" && params.has("pin") && verifyPin(params.get("pin"))) {
-        gStore.set("user_role", "teacher");
-      }
-    }
-    if (params.has("sheet") || params.has("cloud")) {
-      const u = (params.get("sheet") || params.get("cloud") || "").trim();
-      if (u) gStore.set("cloud_sync_url", u);
-    }
-    if (params.has("sname") && params.get("sname").trim()) {
-      gStore.set("active_student", {
-        id: "std_" + Date.now(),
-        name: params.get("sname").trim(),
-        studentNo: (params.get("sno") || "").trim(),
-        department: (params.get("sdept") || "").trim()
-      });
-    }
-  } catch (e) {}
-}
-
-function renderHeader() {
-  const t = isTeacher();
-  const roleBtn = $("#roleBtn");
-  roleBtn.className = "role-badge " + (t ? "teacher" : "");
-  $("#roleLabel").textContent = t ? "🎓 Hoca Modu" : "Öğrenci";
-  $("#dashboardLabel").textContent = t ? "Sınıf & Bulut Yönetimi" : "Genel Karnem";
-
-  const cloudUrl = gStore.get("cloud_sync_url", "");
-  const cb = $("#cloudBadge");
-  if (cloudUrl) {
-    cb.className = "cloud-badge online hide-s";
-    cb.textContent = "🟢 Canlı Sınıf Aktif";
-  } else {
-    cb.className = "cloud-badge offline hide-s";
-    cb.textContent = "🟡 Cihaz Kaydı";
-  }
-}
-
-function renderStudentHero() {
-  const box = $("#studentHeroBox");
-  const active = gStore.get("active_student", null);
-
-  if (!active || !active.name) {
-    box.innerHTML = `
-      <div>
-        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:4px">
-          <h3 style="font-size:1.28rem">Öğrenci Hızlı Girişi</h3>
-          <span class="badge safe">Şifresiz Kayıt</span>
-        </div>
-        <p class="muted" style="margin:0;font-size:.84rem">
-          Bilgilerinizi bir kez kaydedin; tüm ders modüllerinde ilerlemeniz ve test sonuçlarınız adınıza tutulsun.
-        </p>
-        <div class="form-grid">
-          <div>
-            <label class="lbl" for="heroName">Adınız ve Soyadınız *</label>
-            <input class="inp" id="heroName" placeholder="Örn: Ayşe Demir" autocomplete="name">
-          </div>
-          <div class="form-row-2">
-            <div>
-              <label class="lbl" for="heroNo">Öğrenci Numarası *</label>
-              <input class="inp" id="heroNo" placeholder="Örn: 220104015">
-            </div>
-            <div>
-              <label class="lbl" for="heroDept">Bölüm</label>
-              <input class="inp" id="heroDept" placeholder="Örn: Kimya Müh.">
-            </div>
-          </div>
-          <button class="btn primary" id="heroLoginBtn" style="width:100%;margin-top:4px;padding:10px">
-            Sisteme Giriş Yap ve Başla
-          </button>
-        </div>
-      </div>
-    `;
-    const submit = () => {
-      const name = $("#heroName").value.trim();
-      const studentNo = $("#heroNo").value.trim();
-      const department = $("#heroDept").value.trim();
-      if (!name) {
-        $("#heroName").focus();
-        toast("Lütfen adınızı ve soyadınızı yazınız.");
-        return;
-      }
-      const stu = { id: "std_" + Date.now(), name, studentNo, department };
-      gStore.set("active_student", stu);
-      let pList = gStore.get("portal_students", []);
-      const idx = pList.findIndex(x => studentKey(x) === studentKey(stu));
-      if (idx >= 0) pList[idx] = Object.assign(pList[idx], stu);
-      else pList.unshift(stu);
-      gStore.set("portal_students", pList);
-      renderAll();
-      toast(`Hoş geldiniz ${name}! İstediğiniz haftanın dersine tıklayarak başlayabilirsiniz.`);
-    };
-    $("#heroLoginBtn").onclick = submit;
-    $("#heroName").onkeydown = e => { if (e.key === "Enter") submit(); };
-    $("#heroNo").onkeydown = e => { if (e.key === "Enter") submit(); };
-    return;
-  }
-
-  // Giriş yapmış öğrenci özeti
-  const stats = MODULES.map(m => getModuleStatsForStudent(m, active));
-  const avgPct = Math.round(stats.reduce((a, s) => a + (s.progressPct || 0), 0) / MODULES.length);
-  const startedCount = stats.filter(s => (s.progressPct || 0) > 0 || (s.quizBest || 0) > 0).length;
-  const totalMin = stats.reduce((a, s) => a + (s.timeSpentMinutes || 0), 0);
-  const quizTaken = stats.filter(s => (s.quizBest || 0) > 0);
-  const avgQuizPct = quizTaken.length
-    ? Math.round(quizTaken.reduce((a, s) => a + ((s.quizBest / s.quizTotal) * 100), 0) / quizTaken.length)
-    : 0;
-
-  box.innerHTML = `
-    <div>
-      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px">
-        <div>
-          <span class="badge safe" style="margin-bottom:4px">● Oturum Açık</span>
-          <h3 style="font-size:1.3rem">${esc(active.name)}</h3>
-          <div style="font-size:.83rem;color:var(--muted)">
-            ${active.studentNo ? "No: <b>" + esc(active.studentNo) + "</b>" : "Öğrenci No belirtilmedi"}
-            ${active.department ? " · " + esc(active.department) : ""}
-          </div>
-        </div>
-        <button class="btn sm" id="switchStudentBtn">Kullanıcı Değiştir</button>
-      </div>
-
-      <div class="kpi-mini-grid">
-        <div class="kpi-mini"><b>%${avgPct}</b><span>Genel İlerleme</span></div>
-        <div class="kpi-mini"><b>${startedCount}/${MODULES.length}</b><span>Aktif Hafta</span></div>
-        <div class="kpi-mini"><b>${quizTaken.length ? "%" + avgQuizPct : "—"}</b><span>Test Ortalaması</span></div>
-        <div class="kpi-mini"><b>${totalMin} dk</b><span>Çalışma Süresi</span></div>
-      </div>
-
-      <div style="display:flex;gap:8px;flex-wrap:wrap">
-        <button class="btn primary sm" id="openMyScorecardBtn" style="flex:1">📊 Dönem Karnemi Gör</button>
-        <button class="btn sm" id="shareMyReportBtn">📤 Raporu Paylaş</button>
-      </div>
-    </div>
-  `;
-
-  $("#switchStudentBtn").onclick = () => openEditStudentModal();
-  $("#openMyScorecardBtn").onclick = () => openStudentTranscriptModal();
-  $("#shareMyReportBtn").onclick = () => openSharePortalModal();
-}
-
-function renderCourses() {
-  const active = gStore.get("active_student", null);
-  const q = searchQuery.toLocaleLowerCase("tr").trim();
-
-  const filtered = MODULES.filter(m => {
-    if (activeFilter !== "all" && m.phase !== activeFilter) return false;
-    if (!q) return true;
-    const hay = (m.course + " " + m.week + " " + m.title + " " + m.desc + " " + m.tags.join(" ")).toLocaleLowerCase("tr");
-    return hay.includes(q);
-  });
-
-  if (!filtered.length) {
-    $("#coursesGrid").innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:36px;color:var(--muted);background:var(--surface);border-radius:16px;border:1px solid var(--line)">Aramanızla eşleşen ders modülü bulunamadı.</div>`;
-    return;
-  }
-
-  $("#coursesGrid").innerHTML = filtered.map(mod => {
-    const st = getModuleStatsForStudent(mod, active);
-    const pct = st.progressPct || 0;
-    const qBest = st.quizBest || 0;
-    const href = buildModuleHref(mod);
-
-    return `
-      <article class="course-card">
-        <div class="c-top">
-          <span class="c-code ${mod.course === "ISG 4003" ? "c4003" : ""}">${esc(mod.course)}</span>
-          <span class="c-week">${esc(mod.week)}</span>
-        </div>
-        <h3>${esc(mod.title)}</h3>
-        <p class="desc">${esc(mod.desc)}</p>
-        <div class="tag-list">
-          ${mod.tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}
-        </div>
-        <div class="c-prog-box">
-          <div class="c-prog-row">
-            <span>İlerleme: <b>%${pct}</b></span>
-            <span>${qBest > 0 ? `En İyi Test: <b>${qBest}/${mod.quizTotal}</b>` : `<span class="muted">Test henüz çözülmedi</span>`}</span>
-          </div>
-          <div class="bar-track"><i style="width:${pct}%"></i></div>
-        </div>
-        <div class="c-foot">
-          <span class="badge ${pct >= 80 ? "safe" : pct > 0 ? "accent" : ""}">
-            ${pct >= 80 ? "Tamamlandı ✓" : pct > 0 ? "Devam Ediyor" : "Başlanmadı"}
-          </span>
-          <a class="btn primary sm" href="${esc(href)}">
-            <span>${pct > 0 ? "Devam Et" : "Derse Gir"}</span>
-            <svg class="i" style="width:15px;height:15px"><use href="#i-arrow"/></svg>
-          </a>
-        </div>
-      </article>
-    `;
-  }).join("");
-}
-
-function openEditStudentModal() {
-  const active = gStore.get("active_student", null);
-  showDlg(`
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
-      <h3>Öğrenci Bilgilerini Güncelle / Değiştir</h3>
-      <button class="icon-btn" data-close aria-label="Kapat"><svg class="i"><use href="#i-close"/></svg></button>
-    </div>
-    <div class="form-grid">
-      <div>
-        <label class="lbl" for="mStName">Ad Soyad *</label>
-        <input class="inp" id="mStName" value="${esc(active ? active.name : "")}" placeholder="Örn: Ayşe Demir">
-      </div>
-      <div class="form-row-2">
-        <div>
-          <label class="lbl" for="mStNo">Öğrenci Numarası *</label>
-          <input class="inp" id="mStNo" value="${esc(active ? active.studentNo : "")}" placeholder="Örn: 220104015">
-        </div>
-        <div>
-          <label class="lbl" for="mStDept">Bölüm</label>
-          <input class="inp" id="mStDept" value="${esc(active ? active.department : "")}" placeholder="Örn: Endüstri Müh.">
-        </div>
-      </div>
-    </div>
-    <div style="display:flex;justify-content:space-between;margin-top:16px">
-      <button class="btn danger sm" id="mLogoutStuBtn">Oturumu Kapat</button>
-      <div style="display:flex;gap:8px">
-        <button class="btn sm" data-close>Vazgeç</button>
-        <button class="btn primary sm" id="mSaveStuBtn">Kaydet</button>
-      </div>
-    </div>
-  `, () => {
-    $("#mSaveStuBtn").onclick = () => {
-      const name = $("#mStName").value.trim();
-      if (!name) { $("#mStName").focus(); return; }
-      gStore.set("active_student", {
-        id: (active && active.id) || ("std_" + Date.now()),
-        name,
-        studentNo: $("#mStNo").value.trim(),
-        department: $("#mStDept").value.trim()
-      });
-      closeDlg();
-      renderAll();
-      toast("Öğrenci bilgileriniz güncellendi.");
-    };
-    $("#mLogoutStuBtn").onclick = () => {
-      gStore.set("active_student", null);
-      closeDlg();
-      renderAll();
-      toast("Öğrenci oturumu kapatıldı.");
-    };
-  });
-}
-
-function openStudentTranscriptModal() {
-  const active = gStore.get("active_student", null);
-  const rows = MODULES.map(m => {
-    const st = getModuleStatsForStudent(m, active);
-    const qPct = m.quizTotal ? Math.round(((st.quizBest || 0) / m.quizTotal) * 100) : 0;
-    return `<tr>
-      <td><b>${esc(m.course)}</b> · ${esc(m.week)}</td>
-      <td>${esc(m.title)}</td>
-      <td><b>%${st.progressPct || 0}</b></td>
-      <td>${st.quizBest > 0 ? `<span class="badge ${qPct >= 75 ? "safe" : "accent"}">${st.quizBest}/${m.quizTotal} (%${qPct})</span>` : "—"}</td>
-      <td>${st.timeSpentMinutes || 0} dk</td>
-      <td><a class="btn sm" href="${esc(buildModuleHref(m))}">Aç</a></td>
-    </tr>`;
-  }).join("");
-
-  showDlg(`
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
-      <div>
-        <h3>Genel Dönem Karnesi</h3>
-        <small class="muted">${active && active.name ? esc(active.name) + (active.studentNo ? " (" + esc(active.studentNo) + ")" : "") : "Misafir Kullanıcı"}</small>
-      </div>
-      <button class="icon-btn" data-close aria-label="Kapat"><svg class="i"><use href="#i-close"/></svg></button>
-    </div>
-    <div class="tbl-wrap">
-      <table class="tbl">
-        <thead><tr><th>Ders & Hafta</th><th>Konu Başlığı</th><th>İlerleme</th><th>En İyi Test</th><th>Süre</th><th>İşlem</th></tr></thead>
-        <tbody>${rows}</tbody>
-      </table>
-    </div>
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px">
-      <button class="btn sm" id="switchToTeacherFromStu" style="border:none;background:none;color:var(--muted);text-decoration:underline">🔒 Öğretim Elemanı Girişi</button>
-      <button class="btn primary sm" data-close>Kapat</button>
-    </div>
-  `, () => {
-    $("#switchToTeacherFromStu").onclick = () => { closeDlg(); promptTeacherPin(); };
-  });
-}
-
-function promptTeacherPin() {
-  showDlg(`
-    <div style="text-align:center;margin-bottom:12px">
-      <h3>🎓 Öğretim Elemanı Girişi</h3>
-      <p class="muted" style="font-size:.86rem;margin:4px 0 0">Tüm haftaların sınıf listesine, 7/24 Google E-Tablo kurulum sihirbazına ve güvenli öğrenci paylaşım linkine erişmek için PIN kodunuzu giriniz.</p>
-    </div>
-    <div style="max-width:300px;margin:0 auto 14px">
-      <input class="inp" id="tPinInp" type="password" placeholder="Öğretim elemanı PIN kodunu giriniz" style="text-align:center;font-size:1.1rem;letter-spacing:2px">
-    </div>
-    <div style="display:flex;justify-content:space-between">
-      <button class="btn sm" data-close>Vazgeç</button>
-      <button class="btn primary sm" id="tPinOkBtn">Giriş Yap</button>
-    </div>
-  `, () => {
-    const inp = $("#tPinInp");
-    inp.focus();
-    const go = () => {
-      if (verifyPin(inp.value)) {
-        gStore.set("user_role", "teacher");
-        renderAll();
-        openTeacherCenterModal("cloud");
-        toast("Öğretim Elemanı Modu aktif edildi.");
-      } else {
-        toast("Hatalı PIN kodu!");
-      }
-    };
-    $("#tPinOkBtn").onclick = go;
-    inp.onkeydown = e => { if (e.key === "Enter") go(); };
-  });
-}
-
-async function fetchAllCloudRecords() {
-  const url = gStore.get("cloud_sync_url", "");
-  if (!url) return [];
-  try {
-    const sep = url.includes("?") ? "&" : "?";
-    const res = await fetch(url + sep + "action=get&class=ALL");
-    if (!res.ok) return [];
-    const data = await res.json();
-    if (Array.isArray(data)) remoteRecords = data;
-  } catch (e) {}
-  return remoteRecords;
-}
-
-function collectLocalRecords() {
-  const out = [];
-  MODULES.forEach(m => {
-    try {
-      const raw = localStorage.getItem(m.localNs + "students_list");
-      if (raw) {
-        const arr = JSON.parse(raw);
-        if (Array.isArray(arr)) {
-          arr.forEach(s => out.push({
-            classCode: m.classCode,
-            studentNo: s.studentNo || "",
-            name: s.name || "",
-            department: s.department || "",
-            progressPct: s.progressPct || 0,
-            quizBest: s.quizBest || 0,
-            quizTotal: m.quizTotal,
-            timeSpentMinutes: s.timeSpentMinutes || 0,
-            lastVisit: s.lastVisit || ""
-          }));
-        }
-      }
+      const sp = new URLSearchParams(window.location.search);
+      if (sp.get("role") === "student") gStore.set("user_role", "student");
+      if (sp.get("sheet") || sp.get("cloud")) gStore.set("cloud_sync_url", (sp.get("sheet") || sp.get("cloud")).trim());
     } catch (e) {}
-  });
-  return out;
-}
 
-function openTeacherCenterModal(tab = "cloud") {
-  const cloudUrl = gStore.get("cloud_sync_url", "");
-  const shareUrl = buildPortalShareUrl();
-  const combined = [...remoteRecords];
-  collectLocalRecords().forEach(loc => {
-    const ex = combined.find(r => r.classCode === loc.classCode &&
-      ((loc.studentNo && r.studentNo === loc.studentNo) || r.name.toLowerCase() === loc.name.toLowerCase()));
-    if (!ex) combined.push(loc);
-  });
+    let currentTab = "modules";
+    let phaseFilter = "all";
+    let searchQuery = "";
+    let allCollapsed = false;
+    let collapsedSet = new Set();
+    let remoteRecords = [];
 
-  const rowsHtml = combined.length === 0
-    ? `<tr><td colspan="6" style="text-align:center;padding:22px;color:var(--muted)">Henüz öğrenci kaydı yok. "7/24 Kurulum & Öğrenci Linki" sekmesindeki bağlantıyı öğrencilerinize gönderdiğinizde sonuçlar buraya ve Google E-Tablonuza düşer.</td></tr>`
-    : combined.map((r, i) => `<tr>
-        <td><span class="badge accent">${esc(r.classCode)}</span></td>
-        <td><b>${esc(r.name)}</b>${r.department ? `<div style="font-size:.73rem;color:var(--muted)">${esc(r.department)}</div>` : ""}</td>
-        <td><b>${esc(r.studentNo || "—")}</b></td>
-        <td><b>%${r.progressPct || 0}</b></td>
-        <td><b>${r.quizBest || 0}/${r.quizTotal || 20}</b></td>
-        <td>${r.timeSpentMinutes || 0} dk</td>
-      </tr>`).join("");
+    function getStudentSummary() {
+      const s = gStore.get("active_student", null);
+      if (!s) return {};
+      return gStore.get("summary_" + studentKey(s), {});
+    }
 
-  showDlg(`
-    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;flex-wrap:wrap">
-      <div>
-        <h3>🎓 Öğretim Elemanı Yönetim Merkezi</h3>
-        <small class="muted">7/24 Öğrenci Erişimi, Google E-Tablo Bağlantısı ve Tüm Sınıflar Raporu</small>
-      </div>
-      <div style="display:flex;gap:6px">
-        <button class="btn sm" id="exitTeacherBtn">Öğrenci Moduna Geç</button>
-        <button class="icon-btn" data-close aria-label="Kapat"><svg class="i"><use href="#i-close"/></svg></button>
-      </div>
-    </div>
+    function buildModuleLink(modPath, openTool = "") {
+      const params = new URLSearchParams();
+      if (!isTeacher()) params.set("role", "student");
+      const cloud = gStore.get("cloud_sync_url", "");
+      if (cloud) params.set("sheet", cloud);
+      if (openTool) params.set("open", openTool);
+      const q = params.toString();
+      return modPath + (q ? "?" + q : "");
+    }
 
-    <div class="tabs" style="margin-bottom:14px">
-      <button class="tab-btn ${tab === "cloud" ? "active" : ""}" id="tTabCloud">☁️ 7/24 Kurulum & Öğrenci Linki</button>
-      <button class="tab-btn ${tab === "list" ? "active" : ""}" id="tTabList">📋 Tüm Sınıflar Listesi (${combined.length})</button>
-      <button class="tab-btn ${tab === "pin" ? "active" : ""}" id="tTabPin">🔐 Güvenlik PIN</button>
-    </div>
+    function updateRoleBtn() {
+      const btn = document.getElementById("roleToggleBtn");
+      if (isTeacher()) {
+        btn.className = "btn btn-teacher";
+        btn.textContent = "🎓 Hoca Modu Aktif (Çık)";
+      } else {
+        btn.className = "btn";
+        btn.textContent = "🎓 Hoca Modu";
+      }
+    }
 
-    <div style="display:${tab === "cloud" ? "grid" : "none"};gap:12px">
-      <div style="padding:14px;border-radius:12px;border:1px solid var(--line);background:var(--surface-2)">
-        <h4 style="margin:0 0 4px">Adım 1: Canlı Google E-Tablo Bağlantısı (İsteğe Bağlı ama Önerilir)</h4>
-        <p class="muted" style="margin:0 0 8px;font-size:.83rem">
-          Öğrenciler kendi telefon/bilgisayarlarından gece veya hafta sonu girdiğinde sınav notlarının anında Google E-Tablonuza yazılması için:
-          Yeni bir Google E-Tablo açıp <b>Uzantılar → Apps Script</b> menüsüne aşağıdaki hazır kodu yapıştırın, <b>Dağıt → Yeni Dağıtım → Web Uygulaması (Erişim: Herkes)</b> diyerek aldığınız URL'yi buraya kaydedin.
-        </p>
-        <div style="display:flex;gap:8px;margin-bottom:8px;flex-wrap:wrap">
-          <input class="inp" id="portalCloudUrl" value="${esc(cloudUrl)}" placeholder="https://script.google.com/macros/s/.../exec" style="flex:1;min-width:240px;font-family:var(--f-mono);font-size:.78rem">
-          <button class="btn primary sm" id="saveCloudBtn">Kaydet</button>
-          <button class="btn sm" id="testCloudBtn">Test Et</button>
-        </div>
-        <details>
-          <summary style="cursor:pointer;font-size:.82rem;font-weight:600;color:var(--accent)">📄 Hazır Google Apps Script Kodunu Göster / Kopyala</summary>
-          <div style="margin-top:8px">
-            <div style="display:flex;justify-content:flex-end;margin-bottom:4px">
-              <button class="btn sm" id="copyGsCodeBtn"><svg class="i" style="width:14px;height:14px"><use href="#i-copy"/></svg> Kodu Kopyala</button>
-            </div>
-            <div class="code-block">${esc(APPS_SCRIPT_TEMPLATE)}</div>
+    function toggleTeacherMode() {
+      if (isTeacher()) {
+        gStore.set("user_role", "student");
+        updateRoleBtn();
+        if (currentTab === "teacher") showTab("modules");
+        toast("Öğrenci görünümüne geçildi.");
+      } else {
+        document.getElementById("pinInput").value = "";
+        document.getElementById("pinModal").showModal();
+        document.getElementById("pinInput").focus();
+      }
+    }
+
+    function openTeacherOrTab() {
+      if (isTeacher()) showTab("teacher");
+      else toggleTeacherMode();
+    }
+
+    function submitPin() {
+      const p = document.getElementById("pinInput").value;
+      if (verifyPin(p)) {
+        gStore.set("user_role", "teacher");
+        document.getElementById("pinModal").close();
+        updateRoleBtn();
+        showTab("teacher");
+        toast("Hoca Modu açıldı.");
+      } else {
+        toast("Hatalı PIN!");
+      }
+    }
+    document.getElementById("pinInput").addEventListener("keydown", e => { if (e.key === "Enter") submitPin(); });
+
+    function copyStudentLink() {
+      const base = window.location.href.split("?")[0];
+      const cloud = gStore.get("cloud_sync_url", "");
+      const url = base + "?role=student" + (cloud ? "&sheet=" + encodeURIComponent(cloud) : "");
+      navigator.clipboard.writeText(url).then(() => toast("Öğrenci paylaşım linki kopyalandı!"));
+    }
+
+    function renderSsoBanner() {
+      const s = gStore.get("active_student", null);
+      if (!s || !s.name) {
+        return `<div class="sso-bar">
+          <div>
+            <strong>Öğrenci Tek Giriş (SSO)</strong>
+            <div class="item-submeta">Bir kez giriş yapın; tüm 14 haftadaki ilerlemeniz ve sınav notlarınız otomatik kaydedilsin.</div>
           </div>
-        </details>
-      </div>
-
-      <div style="padding:14px;border-radius:12px;border:1px solid var(--line);background:var(--surface-2)">
-        <h4 style="margin:0 0 4px">Adım 2: Öğrencilere Dağıtılacak 7/24 Portal Linki</h4>
-        <p class="muted" style="margin:0 0 8px;font-size:.83rem">
-          Aşağıdaki güvenli <b>ISG 4003</b> öğrenci bağlantısını kopyalayıp doğrudan bu dersin <b>ESTÜ Mergen</b> sayfasında veya sınıf WhatsApp grubunda paylaşabilirsiniz:
-        </p>
-        <div style="display:flex;gap:8px">
-          <input class="inp" id="studentShareUrlInp" value="${esc(shareUrl)}" readonly style="font-family:var(--f-mono);font-size:.79rem">
-          <button class="btn accent sm" id="copyStudentLinkBtn">Öğrenci Linkini Kopyala</button>
+          <form class="sso-form" onsubmit="loginStudent(event)">
+            <input id="ssoName" class="sso-input" placeholder="Adınız Soyadınız *" required />
+            <input id="ssoNo" class="sso-input" placeholder="Öğrenci No" />
+            <input id="ssoDept" class="sso-input" placeholder="Bölüm" />
+            <button type="submit" class="btn btn-primary">Giriş Yap</button>
+          </form>
+        </div>`;
+      }
+      const sum = getStudentSummary();
+      const doneMods = MODULES.filter(m => (sum[m.key]?.progressPct || 0) >= 80).length;
+      const avgPct = Math.round(MODULES.reduce((a, m) => a + (sum[m.key]?.progressPct || 0), 0) / MODULES.length);
+      return `<div class="sso-bar">
+        <div>
+          <strong>👤 ${esc(s.name)}</strong> ${s.studentNo ? `<span class="nav-count">${esc(s.studentNo)}</span>` : ""}
+          <div class="item-submeta">${esc(s.department || "ESTÜ Öğrencisi")} · ${doneMods}/14 Hafta Tamamlandı</div>
         </div>
-      </div>
-    </div>
+        <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+          <div>
+            <div style="font-size:12px;font-weight:700;margin-bottom:3px;">Genel İlerleme: %${avgPct}</div>
+            <div class="prog-track"><div class="prog-fill" style="width:${avgPct}%"></div></div>
+          </div>
+          <button class="btn" onclick="logoutStudent()">Değiştir</button>
+        </div>
+      </div>`;
+    }
 
-    <div style="display:${tab === "list" ? "block" : "none"}">
-      <div style="display:flex;gap:8px;margin-bottom:8px;flex-wrap:wrap">
-        <input class="inp" id="tSearchStu" placeholder="Öğrenci adı, numarası veya ders kodu filtrele..." style="flex:1">
-        <button class="btn sm" id="tFetchCloudBtn">☁️ Google E-Tablodan Çek</button>
-        <button class="btn primary sm" id="tExportAllCsvBtn">📥 Excel (CSV) İndir</button>
-      </div>
-      <div class="tbl-wrap">
-        <table class="tbl" id="tAllTable">
-          <thead><tr><th>Modül</th><th>Ad Soyad</th><th>Öğrenci No</th><th>İlerleme</th><th>Test</th><th>Süre</th></tr></thead>
-          <tbody>${rowsHtml}</tbody>
+    function loginStudent(e) {
+      e.preventDefault();
+      const name = document.getElementById("ssoName").value.trim();
+      if (!name) return;
+      const studentNo = document.getElementById("ssoNo").value.trim();
+      const department = document.getElementById("ssoDept").value.trim();
+      gStore.set("active_student", { id: "std_" + Date.now(), name, studentNo, department });
+      toast("Hoş geldiniz, " + name + "!");
+      renderStage();
+    }
+    function logoutStudent() {
+      gStore.set("active_student", null);
+      renderStage();
+    }
+
+    function toggleModule(key) {
+      if (collapsedSet.has(key)) collapsedSet.delete(key);
+      else collapsedSet.add(key);
+      renderStage();
+    }
+    function toggleAllModules() {
+      allCollapsed = !allCollapsed;
+      if (allCollapsed) MODULES.forEach(m => collapsedSet.add(m.key));
+      else collapsedSet.clear();
+      document.getElementById("expandCollapseBtn").textContent = allCollapsed ? "Tümünü Genişlet" : "Tümünü Daralt";
+      renderStage();
+    }
+
+    function setActiveNav(tab) {
+      document.querySelectorAll(".course-nav-item button, .global-btn").forEach(b => b.classList.remove("active"));
+      const n = document.getElementById("nav-" + tab); if (n) n.classList.add("active");
+      const g = document.getElementById("gbtn-" + tab); if (g) g.classList.add("active");
+      const labels = { modules: "Modüller", syllabus: "Ders İzlencesi", assessments: "Sınavlar & Vakalar", conferences: "Zoom & MS Teams", teacher: "Sınıf Takibi (Hoca Masası)" };
+      document.getElementById("crumbCurrent").textContent = labels[tab] || "Modüller";
+      document.getElementById("expandCollapseBtn").style.display = tab === "modules" ? "" : "none";
+    }
+
+    function showTab(tab) {
+      currentTab = tab;
+      setActiveNav(tab);
+      renderStage();
+    }
+
+    function renderModulesTab() {
+      const sum = getStudentSummary();
+      const filtered = MODULES.filter(m => {
+        if (phaseFilter === "ara" && m.phase !== "ara") return false;
+        if (phaseFilter === "final" && m.phase !== "final") return false;
+        if (phaseFilter === "done" && (sum[m.key]?.progressPct || 0) < 80) return false;
+        if (searchQuery) {
+          const hay = (m.week + " " + m.title + " " + m.desc + " " + (m.tags || []).join(" ")).toLocaleLowerCase("tr");
+          if (!hay.includes(searchQuery.toLocaleLowerCase("tr"))) return false;
+        }
+        return true;
+      });
+
+      const boxes = filtered.map(m => {
+        const st = sum[m.key] || {};
+        const pct = st.progressPct || 0;
+        const best = st.quizBest || 0;
+        const isCol = collapsedSet.has(m.key);
+        const phaseTxt = m.phase === "ara" ? "Ara Sınav" : "Final";
+        return `<section class="canvas-module ${isCol ? "collapsed" : ""}">
+          <div class="module-header" onclick="toggleModule('${m.key}')">
+            <div class="module-title-wrap">
+              <span class="caret">▼</span>
+              <span>${esc(m.week)} · ${esc(m.title)}</span>
+            </div>
+            <div class="module-meta-right">
+              <span class="badge-phase ${m.phase === "final" ? "final" : ""}">${phaseTxt}</span>
+              ${pct > 0 ? `<span class="score-pill">%${pct}</span>` : ""}
+              <span class="pub-icon" title="Yayında">✓</span>
+            </div>
+          </div>
+          <div class="module-items">
+            <a class="module-item-row" href="${buildModuleLink(m.path)}">
+              <div class="item-left">
+                <svg class="item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7"/></svg>
+                <div>
+                  <div class="item-link">Ders Modülü, Kaynaklar ve 12 Slaytlık Sunum</div>
+                  <div class="item-submeta">${esc(m.desc)}</div>
+                </div>
+              </div>
+              <span class="pub-icon">✓</span>
+            </a>
+            <a class="module-item-row indent-1" href="${buildModuleLink(m.path, "video")}">
+              <div class="item-left">
+                <svg class="item-icon video" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></svg>
+                <div>
+                  <div class="item-link">Sesli Video Özeti (Doğal Türkçe MP3 · Altyazılı)</div>
+                  <div class="item-submeta">Otomatik slayt geçişli nöral Türkçe ders anlatımı</div>
+                </div>
+              </div>
+              <span class="pub-icon">✓</span>
+            </a>
+            <a class="module-item-row indent-1" href="${buildModuleLink(m.path, "audio")}">
+              <div class="item-left">
+                <svg class="item-icon audio" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></svg>
+                <div>
+                  <div class="item-link">Sesli Ders Anlatımı (Podcast MP3)</div>
+                  <div class="item-submeta">Hız ayarlı, bölüm takipli dinleme</div>
+                </div>
+              </div>
+              <span class="pub-icon">✓</span>
+            </a>
+            <a class="module-item-row indent-1" href="${buildModuleLink(m.path, "lab")}">
+              <div class="item-left">
+                <svg class="item-icon lab" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6A2 2 0 0 0 19 18l-5-9V3"/></svg>
+                <div>
+                  <div class="item-link">Etkileşimli Uygulama Laboratuvarı &amp; Saha Vaka Oyunu</div>
+                  <div class="item-submeta">${(m.tags || []).slice(0, 3).map(esc).join(" · ")}</div>
+                </div>
+              </div>
+              <span class="pub-icon">✓</span>
+            </a>
+            <a class="module-item-row indent-1" href="${buildModuleLink(m.path, "quiz")}">
+              <div class="item-left">
+                <svg class="item-icon quiz" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14M12 17.5v.01"/></svg>
+                <div>
+                  <div class="item-link">${esc(m.week)} Konu Sınavı (${m.quizTotal} Soru · 5 Şıklı)</div>
+                  <div class="item-submeta">Çalışma ve Sınav modu · Anında geri bildirim</div>
+                </div>
+              </div>
+              <div>${best > 0 ? `<span class="score-pill">${best} / ${m.quizTotal}</span>` : `<span class="pub-icon">✓</span>`}</div>
+            </a>
+          </div>
+        </section>`;
+      }).join("");
+
+      return renderSsoBanner() + `
+        <div class="modules-toolbar">
+          <div class="filter-pills">
+            <button class="pill ${phaseFilter==="all"?"active":""}" onclick="phaseFilter='all';renderStage()">Tümü (14)</button>
+            <button class="pill ${phaseFilter==="ara"?"active":""}" onclick="phaseFilter='ara';renderStage()">Ara Sınav (Hafta 1–7)</button>
+            <button class="pill ${phaseFilter==="final"?"active":""}" onclick="phaseFilter='final';renderStage()">Final (Hafta 8–14)</button>
+            <button class="pill ${phaseFilter==="done"?"active":""}" onclick="phaseFilter='done';renderStage()">Tamamlananlar</button>
+          </div>
+          <input class="search-input" value="${esc(searchQuery)}" oninput="searchQuery=this.value;renderStage()" placeholder="Konu, kanun veya kavram ara..." />
+        </div>
+        ${boxes || '<div class="canvas-card">Aramanızla eşleşen hafta bulunamadı.</div>'}
+      `;
+    }
+
+    function renderSyllabusTab() {
+      return `<div class="canvas-card">
+        <h2 style="margin-top:0;">${esc(COURSE_CFG.code)} – ${esc(COURSE_CFG.name)} · 14 Haftalık Ders İzlencesi</h2>
+        <p style="color:var(--canvas-muted);margin-bottom:16px;">Eskişehir Teknik Üniversitesi · ${esc(COURSE_CFG.semester)} · 6331, 5510 ve 4857 sayılı Kanunlar ile güncel İSG yönetmelikleri temel alınarak hazırlanmıştır.</p>
+        <table class="canvas-table">
+          <thead><tr><th>Hafta</th><th>Dönem</th><th>Konu Başlığı</th><th>Kapsam Özeti</th><th>Soru</th></tr></thead>
+          <tbody>
+            ${MODULES.map(m => `<tr>
+              <td><strong>${esc(m.week)}</strong></td>
+              <td><span class="badge-phase ${m.phase==="final"?"final":""}">${m.phase==="ara"?"Ara Sınav":"Final"}</span></td>
+              <td><a href="${buildModuleLink(m.path)}" style="color:var(--canvas-blue);font-weight:600;text-decoration:none;">${esc(m.title)}</a></td>
+              <td style="font-size:12.5px;color:var(--canvas-muted);">${esc(m.desc)}</td>
+              <td><strong>${m.quizTotal}</strong></td>
+            </tr>`).join("")}
+          </tbody>
         </table>
-      </div>
-    </div>
+      </div>`;
+    }
 
-    <div style="display:${tab === "pin" ? "block" : "none"}">
-      <div style="padding:14px;border-radius:12px;border:1px solid var(--line);background:var(--surface-2)">
-        <h4 style="margin:0 0 6px">Öğretim Elemanı PIN Şifresini Değiştir</h4>
-        <div style="display:flex;gap:8px;max-width:380px">
-          <input class="inp" id="newGlobalPin" type="password" placeholder="Yeni PIN girin">
-          <button class="btn primary sm" id="saveGlobalPinBtn">Güncelle</button>
+    function renderAssessmentsTab() {
+      const sum = getStudentSummary();
+      return `<div class="canvas-card">
+        <h2 style="margin-top:0;">Haftalık Konu Sınavları ve Saha Vaka Simülasyonları</h2>
+        <p style="color:var(--canvas-muted);">Her haftanın 5 şıklı konu sınavına ve saha karar simülasyonuna doğrudan aşağıdan ulaşabilirsiniz.</p>
+        <table class="canvas-table">
+          <thead><tr><th>Hafta</th><th>Sınav / Konu</th><th>Soru Sayısı</th><th>En İyi Notunuz</th><th>İşlem</th></tr></thead>
+          <tbody>
+            ${MODULES.map(m => {
+              const best = sum[m.key]?.quizBest || 0;
+              return `<tr>
+                <td><strong>${esc(m.week)}</strong></td>
+                <td>${esc(m.title)}</td>
+                <td>${m.quizTotal} Soru</td>
+                <td>${best > 0 ? `<span class="score-pill">${best} / ${m.quizTotal}</span>` : '<span style="color:#94a3b8;">Henüz çözülmedi</span>'}</td>
+                <td style="display:flex;gap:6px;">
+                  <a class="btn btn-primary" href="${buildModuleLink(m.path, "quiz")}">Sınava Gir</a>
+                  <a class="btn" href="${buildModuleLink(m.path, "case")}">Vaka</a>
+                </td>
+              </tr>`;
+            }).join("")}
+          </tbody>
+        </table>
+      </div>`;
+    }
+
+    function renderConferencesTab() {
+      const list = gStore.get("live_sessions", [
+        { title: COURSE_CFG.code + " Haftalık Canlı Ders & Soru-Cevap", platform: "Microsoft Teams (ESTÜ M365)", time: "Haftalık Ders Programına Göre", url: "https://teams.microsoft.com" },
+        { title: COURSE_CFG.code + " Sınav Öncesi Genel Tekrar Oturumu", platform: "Zoom Meetings", time: "Ara Sınav & Final Öncesi", url: "https://zoom.us" }
+      ]);
+      return `<div class="canvas-card">
+        <h2 style="margin-top:0;">Canlı Dersler (Zoom &amp; Microsoft Teams)</h2>
+        <p style="color:var(--canvas-muted);">Eskişehir Teknik Üniversitesi çevrim içi ders oturumları ve danışmanlık saatleri.</p>
+        <table class="canvas-table">
+          <thead><tr><th>Oturum</th><th>Platform</th><th>Zaman</th><th>Bağlantı</th></tr></thead>
+          <tbody>
+            ${list.map(x => `<tr>
+              <td><strong>${esc(x.title)}</strong></td>
+              <td>${esc(x.platform)}</td>
+              <td>${esc(x.time)}</td>
+              <td><a class="btn btn-primary" href="${esc(x.url)}" target="_blank" rel="noopener">Oturuma Katıl ↗</a></td>
+            </tr>`).join("")}
+          </tbody>
+        </table>
+      </div>`;
+    }
+
+    function renderTeacherTab() {
+      const cloudUrl = gStore.get("cloud_sync_url", "");
+      return `<div class="canvas-card">
+        <h2 style="margin-top:0;">🎓 Hoca Masası · Canlı Google E-Tablo Sınıf Takibi</h2>
+        <p style="color:var(--canvas-muted);">Google Apps Script Web Uygulaması URL'sini aşağıya yapıştırıp kaydettiğinizde, öğrencilerin tüm 14 haftadaki ilerleme ve sınav puanları canlı olarak çekilir.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;">
+          <input id="cloudUrlInp" class="search-input" style="flex:1;min-width:280px;" value="${esc(cloudUrl)}" placeholder="https://script.google.com/macros/s/.../exec" />
+          <button class="btn btn-primary" onclick="saveCloudUrl()">Kaydet</button>
+          <button class="btn btn-success" onclick="fetchCloudData()">🔄 Canlı Veriyi Çek</button>
+          <button class="btn" onclick="exportCsv()">⬇ CSV İndir</button>
         </div>
-      </div>
-    </div>
-  `, () => {
-    $("#exitTeacherBtn").onclick = () => { gStore.set("user_role", "student"); closeDlg(); renderAll(); toast("Öğrenci görünümüne geçildi."); };
-    $("#tTabCloud").onclick = () => openTeacherCenterModal("cloud");
-    $("#tTabList").onclick = () => openTeacherCenterModal("list");
-    $("#tTabPin").onclick = () => openTeacherCenterModal("pin");
+        <div id="cloudStatus" class="item-submeta" style="margin-bottom:12px;">${remoteRecords.length ? remoteRecords.length + " kayıt yüklendi." : "Henüz canlı veri çekilmedi."}</div>
+        <table class="canvas-table">
+          <thead><tr><th>Öğrenci No</th><th>Ad Soyad</th><th>Ders/Hafta</th><th>İlerleme</th><th>Test</th><th>Son Ziyaret</th></tr></thead>
+          <tbody>
+            ${remoteRecords.length ? remoteRecords.map(r => `<tr>
+              <td>${esc(r.studentNo || "—")}</td>
+              <td><strong>${esc(r.name)}</strong></td>
+              <td>${esc(r.classCode)}</td>
+              <td>%${r.progressPct || 0}</td>
+              <td>${r.quizBest || 0} / ${r.quizTotal || 20}</td>
+              <td>${esc(r.lastVisit || "—")}</td>
+            </tr>`).join("") : '<tr><td colspan="6" style="text-align:center;color:#94a3b8;padding:20px;">Canlı verileri görmek için Apps Script URL kaydedip "Canlı Veriyi Çek" butonuna basın.</td></tr>'}
+          </tbody>
+        </table>
+      </div>`;
+    }
 
-    const saveCloudBtn = $("#saveCloudBtn");
-    if (saveCloudBtn) saveCloudBtn.onclick = () => {
-      const u = $("#portalCloudUrl").value.trim();
+    function saveCloudUrl() {
+      const u = document.getElementById("cloudUrlInp").value.trim();
       gStore.set("cloud_sync_url", u);
-      renderAll();
-      openTeacherCenterModal("cloud");
-      toast(u ? "Google E-Tablo adresi kaydedildi ve öğrenci linkine eklendi!" : "Bulut adresi temizlendi.");
-    };
+      toast("Google E-Tablo bağlantısı kaydedildi.");
+    }
 
-    const testCloudBtn = $("#testCloudBtn");
-    if (testCloudBtn) testCloudBtn.onclick = async () => {
-      const u = $("#portalCloudUrl").value.trim();
-      if (!u) { toast("Önce Apps Script Web Uygulaması URL'sini yapıştırın."); return; }
-      await fetch(u, {
-        method: "POST",
-        mode: "no-cors",
-        headers: { "Content-Type": "text/plain;charset=utf-8" },
-        body: JSON.stringify({
-          classCode: "ISG4003-TEST",
-          name: "Öğretim Elemanı Bağlantı Testi",
-          studentNo: "ESTU-TEST",
-          department: "İSG Koordinatörlüğü",
-          progressPct: 100,
-          quizBest: 20,
-          quizTotal: 20,
-          timeSpentMinutes: 1
-        })
-      });
-      toast("Test kaydı gönderildi! Google E-Tablonuzdaki 'ISG4003-TEST' sekmesini kontrol edin.");
-    };
+    async function fetchCloudData() {
+      const u = gStore.get("cloud_sync_url", "");
+      if (!u) { toast("Önce Apps Script URL giriniz."); return; }
+      const st = document.getElementById("cloudStatus");
+      if (st) st.textContent = "Veriler çekiliyor...";
+      try {
+        const res = await fetch(u + (u.includes("?") ? "&" : "?") + "class=ALL");
+        const data = await res.json();
+        remoteRecords = Array.isArray(data) ? data : [];
+        renderStage();
+        toast(remoteRecords.length + " öğrenci kaydı güncellendi.");
+      } catch (e) {
+        if (st) st.textContent = "Veri çekilemedi: " + e.message;
+        toast("Bağlantı hatası!");
+      }
+    }
 
-    const copyGsBtn = $("#copyGsCodeBtn");
-    if (copyGsBtn) copyGsBtn.onclick = () => {
-      navigator.clipboard.writeText(APPS_SCRIPT_TEMPLATE).then(() => toast("Google Apps Script kodu panoya kopyalandı!"));
-    };
-
-    const copyStuBtn = $("#copyStudentLinkBtn");
-    if (copyStuBtn) copyStuBtn.onclick = () => {
-      navigator.clipboard.writeText($("#studentShareUrlInp").value).then(() => toast("7/24 güvenli öğrenci linki kopyalandı!"));
-    };
-
-    const fetchBtn = $("#tFetchCloudBtn");
-    if (fetchBtn) fetchBtn.onclick = async () => {
-      toast("Google E-Tablodan güncel liste çekiliyor...");
-      await fetchAllCloudRecords();
-      openTeacherCenterModal("list");
-      toast("Liste güncellendi ✓");
-    };
-
-    const searchInp = $("#tSearchStu");
-    if (searchInp) searchInp.oninput = () => {
-      const q = searchInp.value.toLocaleLowerCase("tr");
-      $("#tAllTable").querySelectorAll("tbody tr").forEach(tr => {
-        tr.style.display = tr.textContent.toLocaleLowerCase("tr").includes(q) ? "" : "none";
-      });
-    };
-
-    const csvBtn = $("#tExportAllCsvBtn");
-    if (csvBtn) csvBtn.onclick = () => {
-      if (!combined.length) { toast("İndirilecek kayıt yok."); return; }
-      let csv = "\uFEFFModül Kodu,Öğrenci No,Ad Soyad,Bölüm,İlerleme (%),Test Notu,Test Toplam,Süre (Dk),Son Giriş\n";
-      combined.forEach(r => {
-        csv += `"${r.classCode}","${(r.studentNo||"").replace(/"/g,'""')}","${(r.name||"").replace(/"/g,'""')}","${(r.department||"").replace(/"/g,'""')}",${r.progressPct||0},${r.quizBest||0},${r.quizTotal||20},${r.timeSpentMinutes||0},"${r.lastVisit||""}"\n`;
-      });
-      const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+    function exportCsv() {
+      if (!remoteRecords.length) { toast("Dışa aktarılacak kayıt yok."); return; }
+      const hdr = ["OgrenciNo", "AdSoyad", "Bolum", "HaftaKodu", "IlerlemePct", "TestNotu", "TestToplam", "SonZiyaret"];
+      const lines = [hdr.join(",")].concat(remoteRecords.map(r =>
+        [r.studentNo, r.name, r.department, r.classCode, r.progressPct, r.quizBest, r.quizTotal, r.lastVisit]
+          .map(v => '"' + String(v ?? "").replace(/"/g, '""') + '"').join(",")
+      ));
+      const blob = new Blob(["\uFEFF" + lines.join("\n")], { type: "text/csv;charset=utf-8;" });
       const a = document.createElement("a");
       a.href = URL.createObjectURL(blob);
-      a.download = `ESTU_ISG4003_Sinif_Listesi_${new Date().toISOString().slice(0,10)}.csv`;
+      a.download = COURSE_CFG.code.replace(/\s+/g, "_") + "_Sinif_Takibi.csv";
       a.click();
-      toast("Excel (CSV) dosyası indirildi.");
-    };
+    }
 
-    const pinSave = $("#saveGlobalPinBtn");
-    if (pinSave) pinSave.onclick = () => {
-      const v = $("#newGlobalPin").value.trim();
-      if (v) { gStore.set("teacher_pin", v); toast("Hoca PIN şifresi güncellendi."); }
-    };
-  });
-}
+    function renderStage() {
+      const stage = document.getElementById("mainStage");
+      if (currentTab === "modules") stage.innerHTML = renderModulesTab();
+      else if (currentTab === "syllabus") stage.innerHTML = renderSyllabusTab();
+      else if (currentTab === "assessments") stage.innerHTML = renderAssessmentsTab();
+      else if (currentTab === "conferences") stage.innerHTML = renderConferencesTab();
+      else if (currentTab === "teacher") stage.innerHTML = renderTeacherTab();
+    }
 
-function openSharePortalModal() {
-  const shareUrl = buildPortalShareUrl();
-  const active = gStore.get("active_student", null);
-  let msg = `🎓 ESTÜ ISG 4003 · İş Sağlığı ve Güvenliği Dijital Ders Portalı\n`;
-  if (active && active.name) {
-    msg += `👤 Öğrenci: ${active.name} (${active.studentNo || "—"})\n`;
-    MODULES.forEach(m => {
-      const st = getModuleStatsForStudent(m, active);
-      if (st.progressPct > 0 || st.quizBest > 0) {
-        msg += `• ${m.course} ${m.week}: %${st.progressPct} İlerleme | Test: ${st.quizBest}/${m.quizTotal}\n`;
-      }
-    });
-  }
-  msg += `🔗 7/24 Giriş Bağlantısı: ${shareUrl}`;
-
-  showDlg(`
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
-      <h3>Portal Bağlantısını & Raporu Paylaş</h3>
-      <button class="icon-btn" data-close aria-label="Kapat"><svg class="i"><use href="#i-close"/></svg></button>
-    </div>
-    <div style="display:grid;gap:10px">
-      <div style="display:flex;gap:8px">
-        <input class="inp" value="${esc(shareUrl)}" readonly style="font-family:var(--f-mono);font-size:.8rem">
-        <button class="btn primary sm" id="cpShareUrl">Linki Kopyala</button>
-      </div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-        <a class="btn" href="https://api.whatsapp.com/send?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">💬 WhatsApp ile Gönder</a>
-        <a class="btn" href="mailto:?subject=${encodeURIComponent("ESTÜ ISG 4003 Ders Portalı")}&body=${encodeURIComponent(msg)}">✉️ E-posta Gönder</a>
-      </div>
-      <pre class="code-block" style="white-space:pre-wrap">${esc(msg)}</pre>
-    </div>
-  `, () => {
-    $("#cpShareUrl").onclick = () => navigator.clipboard.writeText(shareUrl).then(() => toast("Portal bağlantısı kopyalandı!"));
-  });
-}
-
-/* Olay Dinleyicileri */
-$("#roleBtn").onclick = () => {
-  if (isTeacher()) {
-    gStore.set("user_role", "student");
-    renderAll();
-    toast("Öğrenci görünümüne geçildi.");
-  } else {
-    promptTeacherPin();
-  }
-};
-$("#cloudBadge").onclick = () => {
-  if (isTeacher()) openTeacherCenterModal("cloud");
-  else toast("Hoca modunda Google E-Tablo canlı senkronizasyonu yapılandırılabilir.");
-};
-$("#dashboardBtn").onclick = () => {
-  if (isTeacher()) openTeacherCenterModal("list");
-  else openStudentTranscriptModal();
-};
-$("#sharePortalBtn").onclick = () => openSharePortalModal();
-
-document.querySelectorAll("[data-filter]").forEach(btn => {
-  btn.onclick = () => {
-    activeFilter = btn.dataset.filter;
-    document.querySelectorAll("[data-filter]").forEach(b => b.classList.toggle("active", b === btn));
-    renderCourses();
-  };
-});
-$("#courseSearch").oninput = e => {
-  searchQuery = e.target.value;
-  renderCourses();
-};
-
-function renderAll() {
-  renderHeader();
-  renderStudentHero();
-  renderCourses();
-}
-
-initFromUrl();
-renderAll();
-if (gStore.get("cloud_sync_url", "") && isTeacher()) {
-  fetchAllCloudRecords();
-}
-</script>
+    updateRoleBtn();
+    setActiveNav("modules");
+    renderStage();
+  </script>
 </body>
 </html>
