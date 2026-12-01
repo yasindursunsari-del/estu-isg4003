@@ -178,7 +178,7 @@
 
     /* Ders Yan Menüsü */
     .course-nav {
-      width: 220px;
+      width: 225px;
       padding: 18px 12px 24px 18px;
       border-right: 1px solid var(--canvas-border-light);
       flex-shrink: 0;
@@ -237,7 +237,7 @@
     .content-stage {
       flex: 1;
       padding: 22px 30px 48px;
-      max-width: 1100px;
+      max-width: 1120px;
       min-width: 0;
     }
 
@@ -267,11 +267,11 @@
       border: 1px solid var(--canvas-border);
       border-radius: 4px;
       font-size: 13px;
-      min-width: 150px;
+      min-width: 140px;
       background: #fff;
     }
     .prog-track {
-      width: 180px;
+      width: 170px;
       height: 8px;
       background: #e2e8f0;
       border-radius: 99px;
@@ -299,7 +299,7 @@
       border: 1px solid var(--canvas-border);
       border-radius: 4px;
       font-size: 13px;
-      min-width: 260px;
+      min-width: 240px;
       background: #fff;
     }
     .filter-pills {
@@ -450,6 +450,16 @@
       border: 1px solid #bbf7d0;
       white-space: nowrap;
     }
+    .warn-pill {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #fde68a;
+      white-space: nowrap;
+    }
 
     /* Tablolar ve Kartlar */
     .canvas-card {
@@ -468,6 +478,7 @@
       padding: 10px 12px;
       border-bottom: 1px solid var(--canvas-border-light);
       text-align: left;
+      vertical-align: middle;
     }
     .canvas-table th {
       background: var(--canvas-surface);
@@ -476,16 +487,43 @@
     }
     .canvas-table tr:hover td { background: #f8fafc; }
 
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .kpi-box {
+      background: var(--canvas-surface);
+      border: 1px solid var(--canvas-border-light);
+      border-radius: 5px;
+      padding: 12px 14px;
+    }
+    .kpi-box .kv { font-size: 20px; font-weight: 800; color: var(--canvas-navy); }
+    .kpi-box .kl { font-size: 12px; color: var(--canvas-muted); margin-top: 2px; }
+
+    .field-label { display: block; font-weight: 600; font-size: 13px; margin: 10px 0 4px; }
+    .field-area {
+      width: 100%;
+      padding: 9px 11px;
+      border: 1px solid var(--canvas-border);
+      border-radius: 4px;
+      font: inherit;
+      font-size: 13.5px;
+      resize: vertical;
+    }
+
     /* Modal */
     dialog {
       border: 1px solid var(--canvas-border);
       border-radius: 8px;
       padding: 0;
-      max-width: 520px;
-      width: 92%;
-      box-shadow: 0 20px 40px rgba(0,0,0,0.22);
+      max-width: 540px;
+      width: 94%;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.24);
     }
-    dialog::backdrop { background: rgba(15, 23, 42, 0.5); }
+    dialog.wide { max-width: 900px; }
+    dialog::backdrop { background: rgba(15, 23, 42, 0.52); }
     .modal-header {
       padding: 15px 20px;
       background: var(--canvas-surface);
@@ -495,13 +533,14 @@
       align-items: center;
       font-weight: 700;
     }
-    .modal-body { padding: 18px 20px; font-size: 14px; line-height: 1.55; }
+    .modal-body { padding: 18px 20px; font-size: 14px; line-height: 1.55; max-height: 75vh; overflow-y: auto; }
     .modal-footer {
       padding: 12px 20px;
       border-top: 1px solid var(--canvas-border-light);
       display: flex;
       justify-content: flex-end;
       gap: 8px;
+      flex-wrap: wrap;
     }
 
     .toast {
@@ -540,17 +579,17 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
       Müfredat
     </button>
+    <button class="global-btn" id="gbtn-homework" onclick="showTab('homework')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9 15 12 12 15 15"/></svg>
+      Ödev
+    </button>
     <button class="global-btn" id="gbtn-assessments" onclick="showTab('assessments')">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 9h6M9 13h6M9 17h4"/></svg>
       Sınavlar
     </button>
-    <button class="global-btn" id="gbtn-conferences" onclick="showTab('conferences')">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></svg>
-      Canlı
-    </button>
     <button class="global-btn" id="gbtn-teacher" onclick="openTeacherOrTab()">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-      Hoca
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+      Dosyalar
     </button>
   </aside>
 
@@ -576,9 +615,10 @@
         <ul class="course-nav-list">
           <li class="course-nav-item"><button id="nav-modules" class="active" onclick="showTab('modules')"><span>Modüller</span><span class="nav-count">14</span></button></li>
           <li class="course-nav-item"><button id="nav-syllabus" onclick="showTab('syllabus')"><span>Ders İzlencesi</span></button></li>
+          <li class="course-nav-item"><button id="nav-homework" onclick="showTab('homework')"><span>Ödev Teslimi</span><span class="nav-count" style="background:#dcfce7;color:#166534;">Açık</span></button></li>
           <li class="course-nav-item"><button id="nav-assessments" onclick="showTab('assessments')"><span>Sınavlar &amp; Vakalar</span><span class="nav-count">14</span></button></li>
           <li class="course-nav-item"><button id="nav-conferences" onclick="showTab('conferences')"><span>Zoom &amp; MS Teams</span><span class="nav-count" style="background:#dbeafe;color:#1d4ed8;">Canlı</span></button></li>
-          <li class="course-nav-item"><button id="nav-teacher" onclick="openTeacherOrTab()"><span>Sınıf Takibi</span><span class="nav-count" id="teacherNavBadge">Hoca</span></button></li>
+          <li class="course-nav-item"><button id="nav-teacher" onclick="openTeacherOrTab()"><span>Öğrenci Dosyaları</span><span class="nav-count" style="background:#fef3c7;color:#92400e;">🔒 Hoca</span></button></li>
         </ul>
       </nav>
 
@@ -590,16 +630,42 @@
   <!-- Hoca PIN Modalı -->
   <dialog id="pinModal">
     <div class="modal-header">
-      <span>🎓 Öğretim Elemanı Girişi</span>
+      <span>🔒 Öğretim Elemanı Girişi (Yalnız Hoca Erişimi)</span>
       <button class="btn" onclick="document.getElementById('pinModal').close()">✕</button>
     </div>
     <div class="modal-body">
-      <p style="margin-top:0;">Sınıf takip masasına ve Google E-Tablo ayarlarına erişmek için öğretim elemanı PIN kodunuzu giriniz.</p>
+      <p style="margin-top:0;">Bireysel öğrenci kayıt dosyalarına (devam, ödev, sınav ve değerlendirme notları) yalnızca öğretim elemanı erişebilir. Lütfen PIN kodunuzu giriniz.</p>
       <input id="pinInput" type="password" class="search-input" style="width:100%;text-align:center;letter-spacing:3px;" placeholder="PIN kodunu giriniz" />
     </div>
     <div class="modal-footer">
       <button class="btn" onclick="document.getElementById('pinModal').close()">Vazgeç</button>
       <button class="btn btn-primary" onclick="submitPin()">Giriş Yap</button>
+    </div>
+  </dialog>
+
+  <!-- Bireysel Öğrenci Kayıt Dosyası Modalı (Yalnız Hoca) -->
+  <dialog id="dossierModal" class="wide">
+    <div class="modal-header">
+      <span id="dossierTitle">📂 Öğrenci Kayıt Dosyası</span>
+      <button class="btn" onclick="document.getElementById('dossierModal').close()">✕</button>
+    </div>
+    <div class="modal-body" id="dossierBody"></div>
+    <div class="modal-footer" id="dossierFooter"></div>
+  </dialog>
+
+  <!-- Apps Script Kurulum Kodu Modalı (Yalnız Hoca) -->
+  <dialog id="scriptModal" class="wide">
+    <div class="modal-header">
+      <span>⚙ Güvenli Google E-Tablo Apps Script Kodu</span>
+      <button class="btn" onclick="document.getElementById('scriptModal').close()">✕</button>
+    </div>
+    <div class="modal-body">
+      <p style="margin-top:0;">Yeni bir Google E-Tablo açıp <strong>Uzantılar → Apps Script</strong> bölümüne bu kodu yapıştırın ve <strong>Web Uygulaması (Herkes / Anyone)</strong> olarak dağıtın. Her öğrenci için otomatik ayrı kayıt sekmesi (<code>OGR_&lt;No&gt;_&lt;AdSoyad&gt;</code>) açılır ve okuma işlemi yalnızca <code>TEACHER_SECRET</code> ile çalışır.</p>
+      <textarea id="scriptCodeArea" class="field-area" rows="14" readonly style="font-family:Consolas,monospace;font-size:12px;"></textarea>
+    </div>
+    <div class="modal-footer">
+      <button class="btn" onclick="document.getElementById('scriptModal').close()">Kapat</button>
+      <button class="btn btn-primary" onclick="copyAppsScript()">📋 Kodu Kopyala</button>
     </div>
   </dialog>
 
@@ -873,6 +939,7 @@
     ]
   }
 ];
+    const APPS_SCRIPT_SOURCE = "// ============================================================================\n// ESTÜ İSG 2001 & İSG 4003 — Güvenli Bireysel Öğrenci Kayıt Dosyası Sistemi\n// Google Apps Script (Google E-Tablo + Google Drive Arşiv Motoru)\n//\n// KURULUM (2 Dakika):\n// 1. Yeni bir Google E-Tablo açın (ör. \"ESTU_ISG_Ogrenci_Kayit_Dosyalari\").\n// 2. Uzantılar > Apps Script menüsüne tıklayın, bu kodun tamamını yapıştırın.\n// 3. Aşağıdaki TEACHER_SECRET değerini kendi hoca PIN'inizle eşleştirin (varsayılan: \"4003\").\n// 4. Dağıt > Yeni Dağıtım > Web Uygulaması > Erişim: \"Herkes (Anyone)\" > Dağıt.\n// 5. Verilen Web Uygulaması URL'sini Portal > Hoca Modu > Sınıf Takibi alanına yapıştırın.\n//\n// GÜVENLİK:\n// - Öğrenciler YALNIZCA kendi giriş (devam), ilerleme ve ödev kayıtlarını YAZABİLİR.\n// - Okuma (doGet) ve Hoca değerlendirme/notlandırma işlemleri TEACHER_SECRET\n//   doğrulaması olmadan KESİNLİKLE reddedilir (Yalnız Hoca Erişimi).\n// - Her yeni öğrenci için otomatik olarak kendi adına ayrı bir kayıt sekmesi\n//   (OGR_<OgrenciNo>_<AdSoyad>) açılır ve tüm devam/ödev/sınav geçmişi orada saklanır.\n// ============================================================================\n\nvar TEACHER_SECRET = \"4003\"; // Hoca PIN'inizle aynı tutun (dilerseniz değiştirin)\n\nfunction jsonOut(obj) {\n  return ContentService.createTextOutput(JSON.stringify(obj))\n    .setMimeType(ContentService.MimeType.JSON);\n}\n\nfunction nowTr() {\n  return Utilities.formatDate(new Date(), \"Europe/Istanbul\", \"dd.MM.yyyy HH:mm\");\n}\n\nfunction todayTr() {\n  return Utilities.formatDate(new Date(), \"Europe/Istanbul\", \"dd.MM.yyyy\");\n}\n\nfunction sanitizeSheetName(studentNo, name) {\n  var raw = \"OGR_\" + String(studentNo || \"NOYOK\").trim() + \"_\" + String(name || \"OGRENCI\").trim();\n  var clean = raw.replace(/[\\\\\\/\\?\\*\\[\\]:]/g, \"_\").replace(/\\s+/g, \"_\");\n  return clean.slice(0, 85);\n}\n\nfunction getOrCreateMasterSheet(ss) {\n  var sh = ss.getSheetByName(\"Ogrenci_Kayit_Listesi\");\n  if (!sh) {\n    sh = ss.insertSheet(\"Ogrenci_Kayit_Listesi\");\n    sh.appendRow([\n      \"Öğrenci No\", \"Ad Soyad\", \"Bölüm\", \"E-posta\", \"Ders Kodu\",\n      \"İlk Giriş\", \"Son Giriş\", \"Devam Sayısı (Gün)\", \"Teslim Edilen Ödev\",\n      \"Ortalama İlerleme (%)\", \"Toplam Çalışma (Dk)\", \"Hoca Notu\", \"Dosya Sekmesi\"\n    ]);\n    sh.getRange(1, 1, 1, 13).setFontWeight(\"bold\").setBackground(\"#e2e8f0\");\n    sh.setFrozenRows(1);\n  }\n  return sh;\n}\n\nfunction getOrCreateStudentFileSheet(ss, studentNo, name, department, email, courseCode) {\n  var tabName = sanitizeSheetName(studentNo, name);\n  var sh = ss.getSheetByName(tabName);\n  if (!sh) {\n    sh = ss.insertSheet(tabName);\n    sh.appendRow([\"BÖLÜM\", \"TARİH / SAAT\", \"HAFTA / DERS\", \"BAŞLIK / KONU\", \"DEĞER / PUAN\", \"AÇIKLAMA / İÇERİK\"]);\n    sh.getRange(1, 1, 1, 6).setFontWeight(\"bold\").setBackground(\"#2d3b45\").setFontColor(\"#ffffff\");\n    sh.appendRow([\"KIMLIK\", nowTr(), courseCode || \"\", \"Öğrenci Kayıt Dosyası Açıldı\", studentNo || \"\", name + \" | \" + (department || \"\") + \" | \" + (email || \"\")]);\n    sh.setFrozenRows(1);\n  }\n  return sh;\n}\n\nfunction upsertMasterRow(ss, info) {\n  var sh = getOrCreateMasterSheet(ss);\n  var vals = sh.getDataRange().getValues();\n  var stuNo = String(info.studentNo || \"\").trim();\n  var stuName = String(info.name || \"\").trim();\n  var tabName = sanitizeSheetName(stuNo, stuName);\n  var rowIdx = -1;\n\n  for (var i = 1; i < vals.length; i++) {\n    var rNo = String(vals[i][0] || \"\").trim();\n    var rName = String(vals[i][1] || \"\").trim().toLowerCase();\n    if ((stuNo && rNo === stuNo) || (!stuNo && stuName && rName === stuName.toLowerCase())) {\n      rowIdx = i + 1;\n      break;\n    }\n  }\n\n  var now = nowTr();\n  if (rowIdx > 0) {\n    var cur = vals[rowIdx - 1];\n    var devCount = Number(cur[7]) || 0;\n    var hwCount = Number(cur[8]) || 0;\n    var avgProg = Number(cur[9]) || 0;\n    var totMin = Number(cur[10]) || 0;\n    var teacherNote = cur[11] || \"\";\n\n    if (info.incAttendance) devCount += 1;\n    if (info.incHomework) hwCount += 1;\n    if (info.progressPct !== undefined) avgProg = Math.max(avgProg, Number(info.progressPct) || 0);\n    if (info.timeSpentMinutes !== undefined) totMin = Math.max(totMin, Number(info.timeSpentMinutes) || 0);\n    if (info.teacherNote !== undefined) teacherNote = String(info.teacherNote);\n\n    sh.getRange(rowIdx, 1, 1, 13).setValues([[\n      stuNo || cur[0],\n      stuName || cur[1],\n      info.department || cur[2],\n      info.email || cur[3],\n      info.courseCode || cur[4],\n      cur[5] || now,\n      now,\n      devCount,\n      hwCount,\n      avgProg,\n      totMin,\n      teacherNote,\n      tabName\n    ]]);\n  } else {\n    sh.appendRow([\n      stuNo,\n      stuName,\n      info.department || \"\",\n      info.email || \"\",\n      info.courseCode || \"\",\n      now,\n      now,\n      info.incAttendance ? 1 : 0,\n      info.incHomework ? 1 : 0,\n      Number(info.progressPct) || 0,\n      Number(info.timeSpentMinutes) || 0,\n      info.teacherNote || \"\",\n      tabName\n    ]);\n  }\n  return tabName;\n}\n\nfunction doPost(e) {\n  var lock = LockService.getScriptLock();\n  lock.tryLock(10000);\n  try {\n    var data = JSON.parse(e.postData.contents);\n    var ss = SpreadsheetApp.getActiveSpreadsheet();\n    var action = data.action || \"student_progress\";\n\n    // 1) Hoca Özel İşlemleri (Notlandırma, Devam Ekleme, Hoca Notu) — YALNIZ HOCA ERİŞİMİ\n    if (action === \"teacher_grade\" || action === \"teacher_note\" || action === \"teacher_attendance\") {\n      if (String(data.teacherKey || \"\").trim() !== TEACHER_SECRET) {\n        return jsonOut({ ok: false, error: \"Yetkisiz erişim: Geçersiz hoca anahtarı.\" });\n      }\n      var stuSheet = getOrCreateStudentFileSheet(ss, data.studentNo, data.name, data.department, data.email, data.courseCode);\n      if (action === \"teacher_grade\") {\n        stuSheet.appendRow([\"ODEV_NOTU\", nowTr(), data.week || \"\", data.hwTitle || \"Ödev Değerlendirmesi\", String(data.grade || \"\"), data.feedback || \"\"]);\n      } else if (action === \"teacher_note\") {\n        stuSheet.appendRow([\"HOCA_NOTU\", nowTr(), data.courseCode || \"\", \"Öğretim Elemanı Değerlendirme Notu\", \"\", data.teacherNote || \"\"]);\n        upsertMasterRow(ss, { studentNo: data.studentNo, name: data.name, teacherNote: data.teacherNote });\n      } else if (action === \"teacher_attendance\") {\n        stuSheet.appendRow([\"DEVAM\", nowTr(), data.week || \"\", \"Hoca Tarafından İşlenen Devam\", data.status || \"Var\", data.note || \"\"]);\n        upsertMasterRow(ss, { studentNo: data.studentNo, name: data.name, incAttendance: data.status === \"Var\" });\n      }\n      return jsonOut({ ok: true });\n    }\n\n    // 2) Öğrenci Giriş / Devam Kaydı (Write-Only)\n    if (action === \"student_login\") {\n      var stSh = getOrCreateStudentFileSheet(ss, data.studentNo, data.name, data.department, data.email, data.courseCode);\n      // Aynı gün mükerrer devam sayılmasını önle\n      var rows = stSh.getDataRange().getValues();\n      var today = todayTr();\n      var alreadyToday = false;\n      for (var i = 1; i < rows.length; i++) {\n        if (rows[i][0] === \"DEVAM\" && String(rows[i][1]).indexOf(today) === 0) {\n          alreadyToday = true;\n          break;\n        }\n      }\n      if (!alreadyToday) {\n        stSh.appendRow([\"DEVAM\", nowTr(), data.courseCode || \"\", \"Portal Girişi (Otomatik Devam)\", \"Var\", data.department || \"\"]);\n      }\n      upsertMasterRow(ss, {\n        studentNo: data.studentNo, name: data.name, department: data.department,\n        email: data.email, courseCode: data.courseCode, incAttendance: !alreadyToday\n      });\n      return jsonOut({ ok: true });\n    }\n\n    // 3) Öğrenci Ödev Teslimi (Write-Only)\n    if (action === \"submit_homework\") {\n      var hwSh = getOrCreateStudentFileSheet(ss, data.studentNo, data.name, data.department, data.email, data.courseCode);\n      hwSh.appendRow([\n        \"ODEV\", nowTr(), data.week || \"\", data.hwTitle || \"Haftalık Ödev\",\n        \"Teslim Edildi\", (data.hwContent || \"\") + (data.hwLink ? \" | Bağlantı: \" + data.hwLink : \"\")\n      ]);\n      upsertMasterRow(ss, {\n        studentNo: data.studentNo, name: data.name, department: data.department,\n        email: data.email, courseCode: data.courseCode, incHomework: true\n      });\n      return jsonOut({ ok: true });\n    }\n\n    // 4) Haftalık Modül İlerleme & Sınav Kaydı (Mevcut modüllerle %100 uyumlu)\n    var pSh = getOrCreateStudentFileSheet(ss, data.studentNo, data.name, data.department, data.email, data.classCode);\n    pSh.appendRow([\n      \"MODUL_SINAV\", nowTr(), data.classCode || \"\", \"Haftalık İlerleme & Sınav\",\n      \"%\" + (Number(data.progressPct) || 0) + \" | Test: \" + (Number(data.quizBest) || 0) + \"/\" + (Number(data.quizTotal) || 20),\n      \"Süre: \" + (Number(data.timeSpentMinutes) || 0) + \" dk | Vaka: \" + (data.caseCompleted || \"—\")\n    ]);\n    upsertMasterRow(ss, {\n      studentNo: data.studentNo, name: data.name, department: data.department,\n      courseCode: data.classCode, progressPct: data.progressPct, timeSpentMinutes: data.timeSpentMinutes\n    });\n    return jsonOut({ ok: true });\n  } catch (err) {\n    return jsonOut({ ok: false, error: String(err) });\n  } finally {\n    lock.releaseLock();\n  }\n}\n\n// OKUMA (doGet) — YALNIZCA HOCA ANAHTARI İLE ERİŞİLEBİLİR!\nfunction doGet(e) {\n  var key = (e && e.parameter && e.parameter.teacherKey) ? String(e.parameter.teacherKey).trim() : \"\";\n  if (key !== TEACHER_SECRET) {\n    return jsonOut({ ok: false, error: \"Yetkisiz erişim: Öğrenci kayıt dosyalarına yalnızca öğretim elemanı erişebilir.\" });\n  }\n\n  var ss = SpreadsheetApp.getActiveSpreadsheet();\n  var mode = (e && e.parameter && e.parameter.mode) ? String(e.parameter.mode) : \"roster\";\n\n  // Tek bir öğrencinin tam kayıt dosyasını getir\n  if (mode === \"dossier\") {\n    var tabName = e.parameter.tab || sanitizeSheetName(e.parameter.studentNo, e.parameter.name);\n    var sh = ss.getSheetByName(tabName);\n    if (!sh) return jsonOut({ ok: true, tab: tabName, entries: [] });\n    var vals = sh.getDataRange().getValues();\n    var entries = [];\n    for (var i = 1; i < vals.length; i++) {\n      entries.push({\n        type: String(vals[i][0] || \"\"),\n        date: String(vals[i][1] || \"\"),\n        week: String(vals[i][2] || \"\"),\n        title: String(vals[i][3] || \"\"),\n        value: String(vals[i][4] || \"\"),\n        detail: String(vals[i][5] || \"\")\n      });\n    }\n    return jsonOut({ ok: true, tab: tabName, entries: entries });\n  }\n\n  // Tüm kayıtlı öğrencilerin özet listesi (Master Roster)\n  var master = getOrCreateMasterSheet(ss);\n  var rows = master.getDataRange().getValues();\n  var out = [];\n  for (var r = 1; r < rows.length; r++) {\n    if (!rows[r][1]) continue;\n    out.push({\n      studentNo: String(rows[r][0] || \"\"),\n      name: String(rows[r][1] || \"\"),\n      department: String(rows[r][2] || \"\"),\n      email: String(rows[r][3] || \"\"),\n      courseCode: String(rows[r][4] || \"\"),\n      firstVisit: String(rows[r][5] || \"\"),\n      lastVisit: String(rows[r][6] || \"\"),\n      attendanceCount: Number(rows[r][7]) || 0,\n      homeworkCount: Number(rows[r][8]) || 0,\n      progressPct: Number(rows[r][9]) || 0,\n      timeSpentMinutes: Number(rows[r][10]) || 0,\n      teacherNote: String(rows[r][11] || \"\"),\n      tabName: String(rows[r][12] || \"\")\n    });\n  }\n  return jsonOut({ ok: true, students: out });\n}\n";
 
     const gStore = {
       get(k, d) {
@@ -884,23 +951,26 @@
     };
 
     const esc = t => String(t ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+    const nowStr = () => new Date().toLocaleDateString("tr-TR") + " " + new Date().toLocaleTimeString("tr-TR", { hour: "2-digit", minute: "2-digit" });
+    const todayStr = () => new Date().toLocaleDateString("tr-TR");
+
     function toast(msg) {
       const d = document.createElement("div");
       d.className = "toast"; d.textContent = msg;
       document.body.appendChild(d);
-      setTimeout(() => d.remove(), 2500);
+      setTimeout(() => d.remove(), 2600);
     }
 
     function studentKey(s) {
       return s ? String(s.studentNo || s.name || "guest").trim().toLowerCase().replace(/\s+/g, "_") : "guest";
     }
     function isTeacher() { return gStore.get("user_role", "student") === "teacher"; }
+    function getTeacherKey() { return gStore.get("teacher_pin", "4003"); }
     function verifyPin(p) {
       p = String(p || "").trim();
-      return p === gStore.get("teacher_pin", "4003") || p === "4003" || p === "isg4003" || p === "isg2001";
+      return p === getTeacherKey() || p === "4003" || p === "isg4003" || p === "isg2001";
     }
 
-    // URL parametrelerini işle (?role=student, ?sheet=...)
     try {
       const sp = new URLSearchParams(window.location.search);
       if (sp.get("role") === "student") gStore.set("user_role", "student");
@@ -912,10 +982,61 @@
     let searchQuery = "";
     let allCollapsed = false;
     let collapsedSet = new Set();
-    let remoteRecords = [];
+    let cloudRoster = [];
 
-    function getStudentSummary() {
-      const s = gStore.get("active_student", null);
+    /* Bireysel Öğrenci Kayıt Dosyası Yerel Deposu (Bulutla Senkronize) */
+    function getLocalDossiers() { return gStore.get("student_dossiers", {}); }
+    function saveLocalDossiers(obj) { gStore.set("student_dossiers", obj); }
+
+    function ensureStudentDossier(s) {
+      const k = studentKey(s);
+      const all = getLocalDossiers();
+      if (!all[k]) {
+        all[k] = {
+          key: k,
+          studentNo: s.studentNo || "",
+          name: s.name || "",
+          department: s.department || "",
+          email: s.email || "",
+          courseCode: COURSE_CFG.code,
+          firstVisit: nowStr(),
+          lastVisit: nowStr(),
+          attendance: [],
+          homeworks: [],
+          teacherNote: ""
+        };
+      } else {
+        all[k].name = s.name || all[k].name;
+        if (s.studentNo) all[k].studentNo = s.studentNo;
+        if (s.department) all[k].department = s.department;
+        if (s.email) all[k].email = s.email;
+        all[k].lastVisit = nowStr();
+      }
+      // Bugün için otomatik devam kaydı (mükerrer olmadan)
+      const td = todayStr();
+      if (!all[k].attendance.some(a => a.day === td)) {
+        all[k].attendance.unshift({ day: td, date: nowStr(), week: COURSE_CFG.code, status: "Var", note: "Portal Girişi (Otomatik)" });
+      }
+      saveLocalDossiers(all);
+      return all[k];
+    }
+
+    async function postToCloud(payload) {
+      const u = gStore.get("cloud_sync_url", "");
+      if (!u) return null;
+      try {
+        await fetch(u, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify(payload)
+        });
+        return true;
+      } catch (e) { return false; }
+    }
+
+    function getStudentSummary(sObj) {
+      const s = sObj || gStore.get("active_student", null);
       if (!s) return {};
       return gStore.get("summary_" + studentKey(s), {});
     }
@@ -963,12 +1084,13 @@
       const p = document.getElementById("pinInput").value;
       if (verifyPin(p)) {
         gStore.set("user_role", "teacher");
+        gStore.set("active_teacher_key", String(p).trim());
         document.getElementById("pinModal").close();
         updateRoleBtn();
         showTab("teacher");
-        toast("Hoca Modu açıldı.");
+        toast("Hoca Modu açıldı. Öğrenci kayıt dosyalarına erişebilirsiniz.");
       } else {
-        toast("Hatalı PIN!");
+        toast("Hatalı PIN! Öğrenci kayıt dosyalarına yalnızca hoca erişebilir.");
       }
     }
     document.getElementById("pinInput").addEventListener("keydown", e => { if (e.key === "Enter") submitPin(); });
@@ -985,24 +1107,25 @@
       if (!s || !s.name) {
         return `<div class="sso-bar">
           <div>
-            <strong>Öğrenci Tek Giriş (SSO)</strong>
-            <div class="item-submeta">Bir kez giriş yapın; tüm 14 haftadaki ilerlemeniz ve sınav notlarınız otomatik kaydedilsin.</div>
+            <strong>Öğrenci Girişi &amp; Otomatik Devam Kaydı</strong>
+            <div class="item-submeta">Giriş yaptığınızda adınıza kayıt dosyası açılır; devam, ödev ve sınav puanlarınız yalnızca öğretim elemanına iletilir.</div>
           </div>
           <form class="sso-form" onsubmit="loginStudent(event)">
             <input id="ssoName" class="sso-input" placeholder="Adınız Soyadınız *" required />
-            <input id="ssoNo" class="sso-input" placeholder="Öğrenci No" />
+            <input id="ssoNo" class="sso-input" placeholder="Öğrenci No *" required />
             <input id="ssoDept" class="sso-input" placeholder="Bölüm" />
+            <input id="ssoEmail" class="sso-input" type="email" placeholder="ESTÜ E-posta" />
             <button type="submit" class="btn btn-primary">Giriş Yap</button>
           </form>
         </div>`;
       }
-      const sum = getStudentSummary();
+      const sum = getStudentSummary(s);
       const doneMods = MODULES.filter(m => (sum[m.key]?.progressPct || 0) >= 80).length;
       const avgPct = Math.round(MODULES.reduce((a, m) => a + (sum[m.key]?.progressPct || 0), 0) / MODULES.length);
       return `<div class="sso-bar">
         <div>
           <strong>👤 ${esc(s.name)}</strong> ${s.studentNo ? `<span class="nav-count">${esc(s.studentNo)}</span>` : ""}
-          <div class="item-submeta">${esc(s.department || "ESTÜ Öğrencisi")} · ${doneMods}/14 Hafta Tamamlandı</div>
+          <div class="item-submeta">${esc(s.department || "ESTÜ Öğrencisi")} · Bugünkü devamınız kaydedildi ✓ · ${doneMods}/14 Hafta Tamamlandı</div>
         </div>
         <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
           <div>
@@ -1017,11 +1140,15 @@
     function loginStudent(e) {
       e.preventDefault();
       const name = document.getElementById("ssoName").value.trim();
-      if (!name) return;
       const studentNo = document.getElementById("ssoNo").value.trim();
+      if (!name || !studentNo) return;
       const department = document.getElementById("ssoDept").value.trim();
-      gStore.set("active_student", { id: "std_" + Date.now(), name, studentNo, department });
-      toast("Hoş geldiniz, " + name + "!");
+      const email = document.getElementById("ssoEmail").value.trim();
+      const stu = { id: "std_" + Date.now(), name, studentNo, department, email };
+      gStore.set("active_student", stu);
+      ensureStudentDossier(stu);
+      postToCloud({ action: "student_login", courseCode: COURSE_CFG.code, studentNo, name, department, email });
+      toast("Hoş geldiniz " + name + "! Kayıt dosyanız ve bugünkü devamınız işlendi.");
       renderStage();
     }
     function logoutStudent() {
@@ -1046,17 +1173,26 @@
       document.querySelectorAll(".course-nav-item button, .global-btn").forEach(b => b.classList.remove("active"));
       const n = document.getElementById("nav-" + tab); if (n) n.classList.add("active");
       const g = document.getElementById("gbtn-" + tab); if (g) g.classList.add("active");
-      const labels = { modules: "Modüller", syllabus: "Ders İzlencesi", assessments: "Sınavlar & Vakalar", conferences: "Zoom & MS Teams", teacher: "Sınıf Takibi (Hoca Masası)" };
+      const labels = {
+        modules: "Modüller",
+        syllabus: "Ders İzlencesi",
+        homework: "Ödev Teslimi",
+        assessments: "Sınavlar & Vakalar",
+        conferences: "Zoom & MS Teams",
+        teacher: "Bireysel Öğrenci Kayıt Dosyaları (Yalnız Hoca)"
+      };
       document.getElementById("crumbCurrent").textContent = labels[tab] || "Modüller";
       document.getElementById("expandCollapseBtn").style.display = tab === "modules" ? "" : "none";
     }
 
     function showTab(tab) {
+      if (tab === "teacher" && !isTeacher()) { toggleTeacherMode(); return; }
       currentTab = tab;
       setActiveNav(tab);
       renderStage();
     }
 
+    /* 1) MODÜLLER */
     function renderModulesTab() {
       const sum = getStudentSummary();
       const filtered = MODULES.filter(m => {
@@ -1157,6 +1293,79 @@
       `;
     }
 
+    /* 2) ÖDEV TESLİMİ (ÖĞRENCİ) */
+    function renderHomeworkTab() {
+      const s = gStore.get("active_student", null);
+      if (!s || !s.name) {
+        return renderSsoBanner() + '<div class="canvas-card">Ödev gönderebilmek için lütfen yukarıdaki formdan adınız ve öğrenci numaranızla giriş yapınız.</div>';
+      }
+      const dossier = ensureStudentDossier(s);
+      const myHws = dossier.homeworks || [];
+      return renderSsoBanner() + `
+        <div class="canvas-card">
+          <h2 style="margin-top:0;">📤 Haftalık Ödev Teslimi</h2>
+          <p style="color:var(--canvas-muted);margin-top:4px;">Gönderdiğiniz ödev doğrudan sizin adınıza açılan kayıt dosyasına kaydedilir ve yalnızca dersin öğretim elemanı tarafından görüntülenir.</p>
+          <form onsubmit="submitStudentHomework(event)">
+            <label class="field-label">İlgili Hafta</label>
+            <select id="hwWeek" class="search-input" style="width:100%;">
+              ${MODULES.map(m => `<option value="${esc(m.week)}">${esc(m.week)} · ${esc(m.title)}</option>`).join("")}
+            </select>
+            <label class="field-label">Ödev Başlığı *</label>
+            <input id="hwTitle" class="search-input" style="width:100%;" placeholder="Ör. Risk Değerlendirmesi Saha Gözlem Raporu" required />
+            <label class="field-label">Ödev Metni / Açıklama *</label>
+            <textarea id="hwContent" class="field-area" rows="5" placeholder="Ödev cevabınızı veya özetini buraya yazınız..." required></textarea>
+            <label class="field-label">Dosya Bağlantısı (Google Drive / OneDrive PDF Linki – Opsiyonel)</label>
+            <input id="hwLink" class="search-input" style="width:100%;" type="url" placeholder="https://..." />
+            <div style="margin-top:14px;">
+              <button type="submit" class="btn btn-success">✓ Ödevi Kayıt Dosyama Gönder</button>
+            </div>
+          </form>
+        </div>
+        <div class="canvas-card">
+          <h3 style="margin-top:0;">Gönderdiğiniz Ödevler (${myHws.length})</h3>
+          ${myHws.length ? `<table class="canvas-table">
+            <thead><tr><th>Tarih</th><th>Hafta</th><th>Başlık</th><th>Durum</th></tr></thead>
+            <tbody>${myHws.map(h => `<tr>
+              <td>${esc(h.date)}</td>
+              <td><strong>${esc(h.week)}</strong></td>
+              <td>${esc(h.title)}</td>
+              <td><span class="score-pill">${h.grade ? "Not: " + esc(h.grade) : "Teslim Edildi ✓"}</span></td>
+            </tr>`).join("")}</tbody>
+          </table>` : '<p class="item-submeta">Henüz gönderilmiş ödeviniz bulunmuyor.</p>'}
+        </div>
+      `;
+    }
+
+    function submitStudentHomework(e) {
+      e.preventDefault();
+      const s = gStore.get("active_student", null);
+      if (!s) return;
+      const week = document.getElementById("hwWeek").value;
+      const title = document.getElementById("hwTitle").value.trim();
+      const content = document.getElementById("hwContent").value.trim();
+      const link = document.getElementById("hwLink").value.trim();
+      if (!title || !content) return;
+
+      const all = getLocalDossiers();
+      const d = ensureStudentDossier(s);
+      all[d.key] = d;
+      all[d.key].homeworks.unshift({ id: "hw_" + Date.now(), date: nowStr(), week, title, content, link, grade: "", feedback: "" });
+      saveLocalDossiers(all);
+
+      postToCloud({
+        action: "submit_homework",
+        courseCode: COURSE_CFG.code,
+        studentNo: s.studentNo,
+        name: s.name,
+        department: s.department,
+        email: s.email,
+        week, hwTitle: title, hwContent: content, hwLink: link
+      });
+      toast("Ödeviniz başarıyla kayıt dosyanıza eklendi!");
+      renderStage();
+    }
+
+    /* 3) MÜFREDAT */
     function renderSyllabusTab() {
       return `<div class="canvas-card">
         <h2 style="margin-top:0;">${esc(COURSE_CFG.code)} – ${esc(COURSE_CFG.name)} · 14 Haftalık Ders İzlencesi</h2>
@@ -1176,13 +1385,13 @@
       </div>`;
     }
 
+    /* 4) SINAVLAR & VAKALAR */
     function renderAssessmentsTab() {
       const sum = getStudentSummary();
       return `<div class="canvas-card">
         <h2 style="margin-top:0;">Haftalık Konu Sınavları ve Saha Vaka Simülasyonları</h2>
-        <p style="color:var(--canvas-muted);">Her haftanın 5 şıklı konu sınavına ve saha karar simülasyonuna doğrudan aşağıdan ulaşabilirsiniz.</p>
         <table class="canvas-table">
-          <thead><tr><th>Hafta</th><th>Sınav / Konu</th><th>Soru Sayısı</th><th>En İyi Notunuz</th><th>İşlem</th></tr></thead>
+          <thead><tr><th>Hafta</th><th>Sınav / Konu</th><th>Soru</th><th>En İyi Notunuz</th><th>İşlem</th></tr></thead>
           <tbody>
             ${MODULES.map(m => {
               const best = sum[m.key]?.quizBest || 0;
@@ -1202,6 +1411,7 @@
       </div>`;
     }
 
+    /* 5) CANLI DERS */
     function renderConferencesTab() {
       const list = gStore.get("live_sessions", [
         { title: COURSE_CFG.code + " Haftalık Canlı Ders & Soru-Cevap", platform: "Microsoft Teams (ESTÜ M365)", time: "Haftalık Ders Programına Göre", url: "https://teams.microsoft.com" },
@@ -1209,7 +1419,6 @@
       ]);
       return `<div class="canvas-card">
         <h2 style="margin-top:0;">Canlı Dersler (Zoom &amp; Microsoft Teams)</h2>
-        <p style="color:var(--canvas-muted);">Eskişehir Teknik Üniversitesi çevrim içi ders oturumları ve danışmanlık saatleri.</p>
         <table class="canvas-table">
           <thead><tr><th>Oturum</th><th>Platform</th><th>Zaman</th><th>Bağlantı</th></tr></thead>
           <tbody>
@@ -1224,68 +1433,310 @@
       </div>`;
     }
 
+    /* 6) BİREYSEL ÖĞRENCİ KAYIT DOSYALARI (YALNIZ HOCA ERİŞİMİ) */
+    function getMergedStudentList() {
+      const map = {};
+      const locals = getLocalDossiers();
+      Object.values(locals).forEach(d => {
+        const k = d.key || studentKey(d);
+        map[k] = {
+          key: k,
+          studentNo: d.studentNo || "",
+          name: d.name || "",
+          department: d.department || "",
+          email: d.email || "",
+          firstVisit: d.firstVisit || "",
+          lastVisit: d.lastVisit || "",
+          attendanceCount: (d.attendance || []).length,
+          homeworkCount: (d.homeworks || []).length,
+          teacherNote: d.teacherNote || "",
+          source: "Yerel",
+          tabName: ""
+        };
+      });
+      cloudRoster.forEach(c => {
+        const k = studentKey(c);
+        map[k] = {
+          key: k,
+          studentNo: c.studentNo || map[k]?.studentNo || "",
+          name: c.name || map[k]?.name || "",
+          department: c.department || map[k]?.department || "",
+          email: c.email || map[k]?.email || "",
+          firstVisit: c.firstVisit || map[k]?.firstVisit || "",
+          lastVisit: c.lastVisit || map[k]?.lastVisit || "",
+          attendanceCount: Math.max(c.attendanceCount || 0, map[k]?.attendanceCount || 0),
+          homeworkCount: Math.max(c.homeworkCount || 0, map[k]?.homeworkCount || 0),
+          progressPct: c.progressPct || 0,
+          teacherNote: c.teacherNote || map[k]?.teacherNote || "",
+          source: "Bulut (Google)",
+          tabName: c.tabName || ""
+        };
+      });
+      return Object.values(map);
+    }
+
     function renderTeacherTab() {
+      if (!isTeacher()) return '<div class="canvas-card">Yetkisiz erişim.</div>';
       const cloudUrl = gStore.get("cloud_sync_url", "");
-      return `<div class="canvas-card">
-        <h2 style="margin-top:0;">🎓 Hoca Masası · Canlı Google E-Tablo Sınıf Takibi</h2>
-        <p style="color:var(--canvas-muted);">Google Apps Script Web Uygulaması URL'sini aşağıya yapıştırıp kaydettiğinizde, öğrencilerin tüm 14 haftadaki ilerleme ve sınav puanları canlı olarak çekilir.</p>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;">
-          <input id="cloudUrlInp" class="search-input" style="flex:1;min-width:280px;" value="${esc(cloudUrl)}" placeholder="https://script.google.com/macros/s/.../exec" />
-          <button class="btn btn-primary" onclick="saveCloudUrl()">Kaydet</button>
-          <button class="btn btn-success" onclick="fetchCloudData()">🔄 Canlı Veriyi Çek</button>
-          <button class="btn" onclick="exportCsv()">⬇ CSV İndir</button>
+      const students = getMergedStudentList();
+      const totalAtt = students.reduce((a, s) => a + (s.attendanceCount || 0), 0);
+      const totalHw = students.reduce((a, s) => a + (s.homeworkCount || 0), 0);
+
+      return `
+        <div class="canvas-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
+            <div>
+              <h2 style="margin:0;">🔒 Bireysel Öğrenci Kayıt Dosyaları (Yalnız Hoca Erişimi)</h2>
+              <div class="item-submeta">Giriş yapan her öğrenci için otomatik kayıt dosyası açılır; devam, ödev, sınav ve hoca notları burada saklanır.</div>
+            </div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <button class="btn" onclick="openScriptModal()">⚙ Apps Script Kodu</button>
+              <button class="btn" onclick="exportAllCsv()">⬇ Tüm Sınıf CSV</button>
+            </div>
+          </div>
+
+          <div class="kpi-grid">
+            <div class="kpi-box"><div class="kv">${students.length}</div><div class="kl">Kayıtlı Öğrenci Dosyası</div></div>
+            <div class="kpi-box"><div class="kv">${totalAtt}</div><div class="kl">Toplam Devam Kaydı</div></div>
+            <div class="kpi-box"><div class="kv">${totalHw}</div><div class="kl">Teslim Edilen Ödev</div></div>
+            <div class="kpi-box"><div class="kv">${cloudUrl ? "Bağlı ✓" : "Yerel Mod"}</div><div class="kl">Google E-Tablo Arşivi</div></div>
+          </div>
+
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;">
+            <input id="cloudUrlInp" class="search-input" style="flex:1;min-width:260px;" value="${esc(cloudUrl)}" placeholder="Google Apps Script Web Uygulaması URL'si (https://script.google.com/macros/s/.../exec)" />
+            <button class="btn btn-primary" onclick="saveCloudUrl()">Kaydet</button>
+            <button class="btn btn-success" onclick="fetchCloudRoster()">🔄 Buluttan Öğrenci Dosyalarını Çek</button>
+          </div>
+
+          <table class="canvas-table">
+            <thead>
+              <tr><th>Öğrenci No</th><th>Ad Soyad</th><th>Bölüm</th><th>Devam</th><th>Ödev</th><th>Son Giriş</th><th>Kayıt Dosyası</th></tr>
+            </thead>
+            <tbody>
+              ${students.length ? students.map(st => `<tr>
+                <td><strong>${esc(st.studentNo || "—")}</strong></td>
+                <td>${esc(st.name)}</td>
+                <td>${esc(st.department || "—")}</td>
+                <td><span class="score-pill">${st.attendanceCount} Gün</span></td>
+                <td><span class="warn-pill">${st.homeworkCount} Ödev</span></td>
+                <td style="font-size:12px;">${esc(st.lastVisit || "—")}</td>
+                <td><button class="btn btn-primary" onclick="openStudentDossier('${esc(st.key)}','${esc(st.tabName)}')">📂 Dosyayı Aç</button></td>
+              </tr>`).join("") : '<tr><td colspan="7" style="text-align:center;color:#94a3b8;padding:24px;">Henüz giriş yapan öğrenci yok. Öğrenciler giriş yaptıkça her biri için burada ayrı kayıt dosyası otomatik oluşacaktır.</td></tr>'}
+            </tbody>
+          </table>
         </div>
-        <div id="cloudStatus" class="item-submeta" style="margin-bottom:12px;">${remoteRecords.length ? remoteRecords.length + " kayıt yüklendi." : "Henüz canlı veri çekilmedi."}</div>
-        <table class="canvas-table">
-          <thead><tr><th>Öğrenci No</th><th>Ad Soyad</th><th>Ders/Hafta</th><th>İlerleme</th><th>Test</th><th>Son Ziyaret</th></tr></thead>
-          <tbody>
-            ${remoteRecords.length ? remoteRecords.map(r => `<tr>
-              <td>${esc(r.studentNo || "—")}</td>
-              <td><strong>${esc(r.name)}</strong></td>
-              <td>${esc(r.classCode)}</td>
-              <td>%${r.progressPct || 0}</td>
-              <td>${r.quizBest || 0} / ${r.quizTotal || 20}</td>
-              <td>${esc(r.lastVisit || "—")}</td>
-            </tr>`).join("") : '<tr><td colspan="6" style="text-align:center;color:#94a3b8;padding:20px;">Canlı verileri görmek için Apps Script URL kaydedip "Canlı Veriyi Çek" butonuna basın.</td></tr>'}
-          </tbody>
-        </table>
-      </div>`;
+      `;
+    }
+
+    function openScriptModal() {
+      document.getElementById("scriptCodeArea").value = APPS_SCRIPT_SOURCE;
+      document.getElementById("scriptModal").showModal();
+    }
+    function copyAppsScript() {
+      navigator.clipboard.writeText(APPS_SCRIPT_SOURCE).then(() => toast("Apps Script kodu kopyalandı!"));
     }
 
     function saveCloudUrl() {
       const u = document.getElementById("cloudUrlInp").value.trim();
       gStore.set("cloud_sync_url", u);
-      toast("Google E-Tablo bağlantısı kaydedildi.");
+      toast("Google E-Tablo URL'si kaydedildi.");
+      renderStage();
     }
 
-    async function fetchCloudData() {
+    async function fetchCloudRoster() {
       const u = gStore.get("cloud_sync_url", "");
-      if (!u) { toast("Önce Apps Script URL giriniz."); return; }
-      const st = document.getElementById("cloudStatus");
-      if (st) st.textContent = "Veriler çekiliyor...";
+      if (!u) { toast("Önce Apps Script Web Uygulaması URL'sini giriniz."); return; }
+      const key = gStore.get("active_teacher_key", getTeacherKey());
       try {
-        const res = await fetch(u + (u.includes("?") ? "&" : "?") + "class=ALL");
+        const sep = u.includes("?") ? "&" : "?";
+        const res = await fetch(u + sep + "mode=roster&teacherKey=" + encodeURIComponent(key));
         const data = await res.json();
-        remoteRecords = Array.isArray(data) ? data : [];
+        if (!data.ok) { toast(data.error || "Yetkisiz erişim!"); return; }
+        cloudRoster = data.students || [];
         renderStage();
-        toast(remoteRecords.length + " öğrenci kaydı güncellendi.");
+        toast(cloudRoster.length + " öğrenci kayıt dosyası buluttan çekildi.");
       } catch (e) {
-        if (st) st.textContent = "Veri çekilemedi: " + e.message;
-        toast("Bağlantı hatası!");
+        toast("Bulut bağlantısı kurulamadı: " + e.message);
       }
     }
 
-    function exportCsv() {
-      if (!remoteRecords.length) { toast("Dışa aktarılacak kayıt yok."); return; }
-      const hdr = ["OgrenciNo", "AdSoyad", "Bolum", "HaftaKodu", "IlerlemePct", "TestNotu", "TestToplam", "SonZiyaret"];
-      const lines = [hdr.join(",")].concat(remoteRecords.map(r =>
-        [r.studentNo, r.name, r.department, r.classCode, r.progressPct, r.quizBest, r.quizTotal, r.lastVisit]
+    async function openStudentDossier(key, tabName) {
+      if (!isTeacher()) { toast("Yalnızca öğretim elemanı erişebilir."); return; }
+      const merged = getMergedStudentList().find(x => x.key === key);
+      if (!merged) return;
+      const localD = getLocalDossiers()[key] || { attendance: [], homeworks: [], teacherNote: "" };
+      const modSum = getStudentSummary({ studentNo: merged.studentNo, name: merged.name });
+
+      // Bulut bağlıysa o öğrencinin bireysel sekmesinden de tüm satırları çek
+      let cloudEntries = [];
+      const u = gStore.get("cloud_sync_url", "");
+      if (u && tabName) {
+        try {
+          const tKey = gStore.get("active_teacher_key", getTeacherKey());
+          const sep = u.includes("?") ? "&" : "?";
+          const res = await fetch(u + sep + "mode=dossier&tab=" + encodeURIComponent(tabName) + "&teacherKey=" + encodeURIComponent(tKey));
+          const jd = await res.json();
+          if (jd.ok) cloudEntries = jd.entries || [];
+        } catch (e) {}
+      }
+
+      document.getElementById("dossierTitle").textContent = "📂 Öğrenci Kayıt Dosyası · " + merged.name + (merged.studentNo ? " (" + merged.studentNo + ")" : "");
+      const body = document.getElementById("dossierBody");
+      const attList = localD.attendance || [];
+      const hwList = localD.homeworks || [];
+
+      body.innerHTML = `
+        <div class="kpi-grid">
+          <div class="kpi-box"><div class="kv">${esc(merged.studentNo || "—")}</div><div class="kl">Öğrenci Numarası</div></div>
+          <div class="kpi-box"><div class="kv">${esc(merged.department || "—")}</div><div class="kl">Bölüm</div></div>
+          <div class="kpi-box"><div class="kv">${merged.attendanceCount} Gün</div><div class="kl">Toplam Devam</div></div>
+          <div class="kpi-box"><div class="kv">${merged.homeworkCount}</div><div class="kl">Teslim Edilen Ödev</div></div>
+        </div>
+
+        <h3>1. Devam Çizelgesi</h3>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+          <select id="attWeekInp" class="sso-input">${MODULES.map(m => `<option>${esc(m.week)}</option>`).join("")}</select>
+          <select id="attStatusInp" class="sso-input"><option value="Var">Var</option><option value="Yok">Yok</option><option value="İzinli/Raporlu">İzinli/Raporlu</option></select>
+          <input id="attNoteInp" class="sso-input" style="flex:1;" placeholder="Açıklama (opsiyonel)" />
+          <button class="btn btn-primary" onclick="addTeacherAttendance('${esc(key)}')">+ Devam İşle</button>
+        </div>
+        <table class="canvas-table" style="margin-bottom:16px;">
+          <thead><tr><th>Tarih / Saat</th><th>Ders / Hafta</th><th>Durum</th><th>Not</th></tr></thead>
+          <tbody>
+            ${attList.length ? attList.map(a => `<tr><td>${esc(a.date)}</td><td>${esc(a.week)}</td><td><span class="score-pill">${esc(a.status)}</span></td><td>${esc(a.note || "")}</td></tr>`).join("") : '<tr><td colspan="4" style="color:#94a3b8;">Yerel devam kaydı yok.</td></tr>'}
+          </tbody>
+        </table>
+
+        <h3>2. Ödevler ve Notlandırma</h3>
+        ${hwList.length ? hwList.map((h, idx) => `<div style="border:1px solid var(--canvas-border-light);border-radius:5px;padding:12px;margin-bottom:10px;background:#f8fafc;">
+          <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;">
+            <strong>${esc(h.week)} · ${esc(h.title)}</strong>
+            <span class="item-submeta">${esc(h.date)}</span>
+          </div>
+          <p style="margin:6px 0;white-space:pre-wrap;">${esc(h.content)}</p>
+          ${h.link ? `<div style="margin-bottom:8px;"><a href="${esc(h.link)}" target="_blank" rel="noopener" style="color:var(--canvas-blue);">🔗 Ekli Ödev Bağlantısını Aç ↗</a></div>` : ""}
+          <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+            <input id="hwGr_${idx}" class="sso-input" style="width:95px;min-width:80px;" placeholder="Puan (0-100)" value="${esc(h.grade || "")}" />
+            <input id="hwFb_${idx}" class="sso-input" style="flex:1;" placeholder="Hoca geri bildirimi" value="${esc(h.feedback || "")}" />
+            <button class="btn btn-success" onclick="saveHomeworkGrade('${esc(key)}',${idx})">Notu Kaydet</button>
+          </div>
+        </div>`).join("") : '<p class="item-submeta" style="margin-bottom:16px;">Henüz teslim edilmiş ödev yok.</p>'}
+
+        <h3>3. 14 Haftalık Modül ve Sınav Karnesi</h3>
+        <table class="canvas-table" style="margin-bottom:16px;">
+          <thead><tr><th>Hafta</th><th>Konu</th><th>İlerleme</th><th>En İyi Test</th></tr></thead>
+          <tbody>
+            ${MODULES.map(m => {
+              const ms = modSum[m.key] || {};
+              return `<tr><td>${esc(m.week)}</td><td>${esc(m.title)}</td><td>%${ms.progressPct || 0}</td><td>${ms.quizBest || 0} / ${m.quizTotal}</td></tr>`;
+            }).join("")}
+          </tbody>
+        </table>
+
+        ${cloudEntries.length ? `<h3>4. Google E-Tablo Bireysel Sekme Kayıtları (${esc(tabName)})</h3>
+        <table class="canvas-table" style="margin-bottom:16px;">
+          <thead><tr><th>Tür</th><th>Tarih</th><th>Hafta</th><th>Başlık</th><th>Değer</th><th>Detay</th></tr></thead>
+          <tbody>${cloudEntries.map(ce => `<tr><td><strong>${esc(ce.type)}</strong></td><td>${esc(ce.date)}</td><td>${esc(ce.week)}</td><td>${esc(ce.title)}</td><td>${esc(ce.value)}</td><td>${esc(ce.detail)}</td></tr>`).join("")}</tbody>
+        </table>` : ""}
+
+        <h3>Hoca Özel Değerlendirme Notu (Yalnız Hoca Görür)</h3>
+        <textarea id="teacherNoteInp" class="field-area" rows="3" placeholder="Bu öğrenciye ait değerlendirme notunuz...">${esc(localD.teacherNote || merged.teacherNote || "")}</textarea>
+        <div style="margin-top:8px;">
+          <button class="btn btn-primary" onclick="saveTeacherNote('${esc(key)}')">💾 Hoca Notunu Kaydet</button>
+        </div>
+      `;
+
+      document.getElementById("dossierFooter").innerHTML = `
+        <button class="btn" onclick="downloadStudentHtml('${esc(key)}')">📄 Öğrenci Dosyasını İndir (.html)</button>
+        <button class="btn" onclick="downloadStudentJson('${esc(key)}')">💾 JSON Yedek İndir</button>
+        <button class="btn btn-primary" onclick="document.getElementById('dossierModal').close()">Kapat</button>
+      `;
+      document.getElementById("dossierModal").showModal();
+    }
+
+    function addTeacherAttendance(key) {
+      const all = getLocalDossiers();
+      if (!all[key]) return;
+      const week = document.getElementById("attWeekInp").value;
+      const status = document.getElementById("attStatusInp").value;
+      const note = document.getElementById("attNoteInp").value.trim();
+      all[key].attendance = all[key].attendance || [];
+      all[key].attendance.unshift({ day: todayStr(), date: nowStr(), week, status, note: note || "Hoca kaydı" });
+      saveLocalDossiers(all);
+      postToCloud({
+        action: "teacher_attendance", teacherKey: gStore.get("active_teacher_key", getTeacherKey()),
+        courseCode: COURSE_CFG.code, studentNo: all[key].studentNo, name: all[key].name, week, status, note
+      });
+      toast("Devam kaydı işlendi.");
+      openStudentDossier(key, "");
+      renderStage();
+    }
+
+    function saveHomeworkGrade(key, idx) {
+      const all = getLocalDossiers();
+      if (!all[key] || !all[key].homeworks[idx]) return;
+      const grade = document.getElementById("hwGr_" + idx).value.trim();
+      const feedback = document.getElementById("hwFb_" + idx).value.trim();
+      all[key].homeworks[idx].grade = grade;
+      all[key].homeworks[idx].feedback = feedback;
+      saveLocalDossiers(all);
+      postToCloud({
+        action: "teacher_grade", teacherKey: gStore.get("active_teacher_key", getTeacherKey()),
+        courseCode: COURSE_CFG.code, studentNo: all[key].studentNo, name: all[key].name,
+        week: all[key].homeworks[idx].week, hwTitle: all[key].homeworks[idx].title, grade, feedback
+      });
+      toast("Ödev notu kaydedildi.");
+    }
+
+    function saveTeacherNote(key) {
+      const all = getLocalDossiers();
+      const note = document.getElementById("teacherNoteInp").value.trim();
+      if (all[key]) {
+        all[key].teacherNote = note;
+        saveLocalDossiers(all);
+        postToCloud({
+          action: "teacher_note", teacherKey: gStore.get("active_teacher_key", getTeacherKey()),
+          courseCode: COURSE_CFG.code, studentNo: all[key].studentNo, name: all[key].name, teacherNote: note
+        });
+      }
+      toast("Hoca özel notu kaydedildi.");
+    }
+
+    function downloadStudentJson(key) {
+      const d = getLocalDossiers()[key];
+      if (!d) return;
+      const payload = { ...d, moduleSummary: getStudentSummary(d), exportedAt: nowStr() };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json;charset=utf-8;" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "OGR_" + (d.studentNo || "NO") + "_" + (d.name || "Ogrenci").replace(/\s+/g, "_") + ".json";
+      a.click();
+    }
+
+    function downloadStudentHtml(key) {
+      const d = getLocalDossiers()[key];
+      if (!d) return;
+      const modSum = getStudentSummary(d);
+      const html = `<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><title>Öğrenci Kayıt Dosyası · ${esc(d.name)}</title><style>body{font-family:Segoe UI,Arial,sans-serif;max-width:860px;margin:24px auto;color:#1e293b;line-height:1.5}table{width:100%;border-collapse:collapse;margin:12px 0 22px}th,td{border:1px solid #cbd5e1;padding:8px 10px;text-align:left;font-size:13.5px}th{background:#f1f5f9}</style></head><body><h1>ESTÜ ${esc(COURSE_CFG.code)} · Bireysel Öğrenci Kayıt Dosyası</h1><p><strong>Ad Soyad:</strong> ${esc(d.name)} &nbsp;|&nbsp; <strong>Öğrenci No:</strong> ${esc(d.studentNo)} &nbsp;|&nbsp; <strong>Bölüm:</strong> ${esc(d.department || "—")} &nbsp;|&nbsp; <strong>Oluşturma:</strong> ${esc(nowStr())}</p><h2>Devam Kayıtları (${(d.attendance||[]).length})</h2><table><tr><th>Tarih</th><th>Hafta</th><th>Durum</th><th>Açıklama</th></tr>${(d.attendance||[]).map(a=>`<tr><td>${esc(a.date)}</td><td>${esc(a.week)}</td><td>${esc(a.status)}</td><td>${esc(a.note||"")}</td></tr>`).join("")}</table><h2>Ödevler (${(d.homeworks||[]).length})</h2><table><tr><th>Tarih</th><th>Hafta</th><th>Başlık</th><th>Puan</th><th>İçerik / Geri Bildirim</th></tr>${(d.homeworks||[]).map(h=>`<tr><td>${esc(h.date)}</td><td>${esc(h.week)}</td><td>${esc(h.title)}</td><td>${esc(h.grade||"—")}</td><td>${esc(h.content)} ${h.feedback ? " | Hoca: " + esc(h.feedback) : ""}</td></tr>`).join("")}</table><h2>14 Haftalık Sınav Karnesi</h2><table><tr><th>Hafta</th><th>Konu</th><th>İlerleme</th><th>En İyi Test</th></tr>${MODULES.map(m=>{const ms=modSum[m.key]||{};return `<tr><td>${esc(m.week)}</td><td>${esc(m.title)}</td><td>%${ms.progressPct||0}</td><td>${ms.quizBest||0}/${m.quizTotal}</td></tr>`;}).join("")}</table><h2>Hoca Özel Notu</h2><p>${esc(d.teacherNote || "—")}</p></body></html>`;
+      const blob = new Blob([html], { type: "text/html;charset=utf-8;" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "OGR_" + (d.studentNo || "NO") + "_" + (d.name || "Ogrenci").replace(/\s+/g, "_") + ".html";
+      a.click();
+    }
+
+    function exportAllCsv() {
+      const list = getMergedStudentList();
+      if (!list.length) { toast("Dışa aktarılacak öğrenci kaydı yok."); return; }
+      const hdr = ["OgrenciNo", "AdSoyad", "Bolum", "Eposta", "DevamGun", "OdevSayisi", "SonGiris", "HocaNotu"];
+      const lines = [hdr.join(",")].concat(list.map(r =>
+        [r.studentNo, r.name, r.department, r.email, r.attendanceCount, r.homeworkCount, r.lastVisit, r.teacherNote]
           .map(v => '"' + String(v ?? "").replace(/"/g, '""') + '"').join(",")
       ));
       const blob = new Blob(["\uFEFF" + lines.join("\n")], { type: "text/csv;charset=utf-8;" });
       const a = document.createElement("a");
       a.href = URL.createObjectURL(blob);
-      a.download = COURSE_CFG.code.replace(/\s+/g, "_") + "_Sinif_Takibi.csv";
+      a.download = COURSE_CFG.code.replace(/\s+/g, "_") + "_Ogrenci_Kayit_Dosyalari.csv";
       a.click();
     }
 
@@ -1293,6 +1744,7 @@
       const stage = document.getElementById("mainStage");
       if (currentTab === "modules") stage.innerHTML = renderModulesTab();
       else if (currentTab === "syllabus") stage.innerHTML = renderSyllabusTab();
+      else if (currentTab === "homework") stage.innerHTML = renderHomeworkTab();
       else if (currentTab === "assessments") stage.innerHTML = renderAssessmentsTab();
       else if (currentTab === "conferences") stage.innerHTML = renderConferencesTab();
       else if (currentTab === "teacher") stage.innerHTML = renderTeacherTab();
