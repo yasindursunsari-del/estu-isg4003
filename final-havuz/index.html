@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ISG 4003 · Dönem Sonu 100 Soruluk Hazırlık Modülü · ESTÜ</title>
+  <style>
+    :root {
+      --navy: #2d3b45;
+      --blue: #0374b5;
+      --blue-h: #025b8e;
+      --green: #0b874b;
+      --red: #c62828;
+      --amber: #b45309;
+      --bg: #f5f6f7;
+      --surface: #ffffff;
+      --border: #c7cdd1;
+      --border-l: #e2e6ea;
+      --text: #2d3b45;
+      --muted: #5c6b77;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .topbar {
+      background: var(--navy);
+      color: #fff;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .topbar a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 13.5px;
+      padding: 6px 12px;
+      border-radius: 4px;
+      background: rgba(255,255,255,0.12);
+    }
+    .topbar a:hover { background: rgba(255,255,255,0.22); }
+    .wrap {
+      max-width: 980px;
+      margin: 22px auto 48px;
+      padding: 0 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 20px 24px;
+      margin-bottom: 16px;
+    }
+    .mode-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+    .btn {
+      border: 1px solid var(--border);
+      background: #f5f6f7;
+      color: var(--text);
+      padding: 8px 14px;
+      font-size: 13.5px;
+      font-weight: 600;
+      border-radius: 4px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn:hover { background: #e8ecef; }
+    .btn.primary { background: var(--blue); border-color: var(--blue); color: #fff; }
+    .btn.primary:hover { background: var(--blue-h); }
+    .btn.success { background: var(--green); border-color: var(--green); color: #fff; }
+    .btn.danger { background: #fdeaea; border-color: #f5c2c7; color: var(--red); }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+      gap: 10px;
+      margin: 14px 0 4px;
+    }
+    .kpi {
+      background: #f8fafc;
+      border: 1px solid var(--border-l);
+      border-radius: 5px;
+      padding: 10px 12px;
+    }
+    .kpi b { font-size: 20px; display: block; color: var(--navy); }
+    .kpi span { font-size: 12px; color: var(--muted); }
+    .pills { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+    .pill {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--muted);
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .pill.active { background: var(--navy); border-color: var(--navy); color: #fff; font-weight: 600; }
+    .opt {
+      width: 100%;
+      text-align: left;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 11px 14px;
+      margin: 7px 0;
+      cursor: pointer;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      font-size: 14.5px;
+      color: var(--text);
+      transition: border-color 0.12s, background 0.12s;
+    }
+    .opt:hover:not(:disabled) { border-color: var(--blue); background: #f8fafc; }
+    .opt b { min-width: 22px; color: var(--blue); }
+    .opt.sel { border-color: var(--blue); background: #e0f2fe; }
+    .opt.ok { border-color: var(--green); background: #dcfce7; }
+    .opt.ok b { color: var(--green); }
+    .opt.bad { border-color: var(--red); background: #fdeaea; }
+    .opt.bad b { color: var(--red); }
+    .explain {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 6px;
+      background: #f0f9ff;
+      border-left: 4px solid var(--blue);
+      font-size: 13.5px;
+    }
+    .nav-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+    }
+    .prog-bar { height: 7px; background: #e2e8f0; border-radius: 99px; overflow: hidden; margin: 10px 0 14px; }
+    .prog-fill { height: 100%; background: var(--green); transition: width 0.2s; }
+    .timer-badge {
+      font-family: Consolas, monospace;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #fde68a;
+    }
+    .q-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-top: 14px;
+    }
+    .q-dot {
+      width: 30px;
+      height: 28px;
+      border: 1px solid var(--border);
+      background: #fff;
+      border-radius: 4px;
+      font-size: 11.5px;
+      cursor: pointer;
+    }
+    .q-dot.cur { border: 2px solid var(--blue); font-weight: 700; }
+    .q-dot.ok { background: #dcfce7; border-color: var(--green); color: #166534; }
+    .q-dot.bad { background: #fdeaea; border-color: var(--red); color: var(--red); }
+    .q-dot.sel { background: #e0f2fe; border-color: var(--blue); }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div style="display:flex;align-items:center;gap:12px;">
+      <a href="../index.html">← ISG 4003 Canvas Portalına Dön</a>
+      <strong>🎯 ISG 4003 · Dönem Sonu 100 Soruluk Hazırlık Modülü (8–14. Haftalar)</strong>
+    </div>
+    <div id="stuBadge" style="font-size:13px;opacity:.9;"></div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2 style="margin:0 0 4px;">ISG 4003 – İş Sağlığı ve Güvenliği III · 100 Soruluk Final Hazırlık Havuzu</h2>
+      <div style="font-size:13.5px;color:var(--muted);">8–14. haftaların tamamını kapsayan 100 soruluk resmi çalışma havuzu. Çalışma modunda açıklamalı tekrar yapabilir veya 20 soruluk rastgele deneme sınavına girebilirsiniz.</div>
+      <div class="kpi-grid" id="kpiGrid"></div>
+      <div class="mode-tabs">
+        <button class="btn primary" id="mStudy" onclick="setMode('study')">📖 Çalışma Modu (100 Soru)</button>
+        <button class="btn success" id="mExam" onclick="setMode('exam20')">⏱ 20 Soruluk Rastgele Deneme Sınavı</button>
+        <button class="btn danger" id="mWrong" onclick="setMode('wrong')">❌ Yanlışlarımı Tekrar Et</button>
+        <button class="btn" onclick="resetProgress()">↺ İlerlemeyi Sıfırla</button>
+      </div>
+    </section>
+
+    <section class="card" id="stageCard"></section>
+  </main>
+
+  <script>
+    const CFG = {"code":"ISG 4003","globalNs":"estu_isg4003_global.","localNs":"isg4003_pool100.","weeks":[8,9,10,11,12,13,14]};
+    const QUESTIONS = [{"id":1,"week":8,"topic":"Termal Konfor ve Aydınlatma","q":"Termal konforu etkileyen faktörler dikkate alındığında, aşağıdakilerden hangisi çevresel (ortam) faktörlerden biri değildir?","o":["Hava sıcaklığı","Bağıl nem","Hava akım hızı","Termal radyasyon (radyan ısı)","Giysi yalıtım değeri (clo)"],"a":4,"w":""},{"id":2,"week":8,"topic":"Termal Konfor ve Aydınlatma","q":"Sıcak çalışma ortamlarında ısı stresinin değerlendirilmesinde TS EN ISO 7243 standardına göre kullanılan temel indeks aşağıdakilerden hangisidir?","o":["WBGT (Islak Termometre Küre Sıcaklığı)","SNR (Tek Sayı Derecelendirmesi)","LEL (Patlama Alt Sınırı)","UGR (Birleşik Kamaşma Oranı)","İKSH (İş Kazası Sıklık Hızı)"],"a":0,"w":""},{"id":3,"week":8,"topic":"Termal Konfor ve Aydınlatma","q":"Güneş yükünün bulunmadığı iç mekânlarda WBGT ısı stresi indeksi aşağıdaki formüllerden hangisi ile hesaplanır?","o":["0,5·Tnw + 0,5·Ta","0,7·Tnw + 0,3·Tg","0,3·Tnw + 0,7·Tg","0,8·Ta + 0,2·Tg","0,6·Tnw + 0,4·Ta"],"a":1,"w":""},{"id":4,"week":8,"topic":"Termal Konfor ve Aydınlatma","q":"Güneş ışığına doğrudan maruz kalınan dış mekânlarda WBGT ısı stresi indeksi hesaplanırken doğal ıslak termometre (Tnw), küre sıcaklığı (Tg) ve kuru termometre (Ta) katsayıları sırasıyla kaçtır?","o":["0,5 – 0,3 – 0,2","0,6 – 0,3 – 0,1","0,7 – 0,2 – 0,1","0,8 – 0,1 – 0,1","0,4 – 0,4 – 0,2"],"a":2,"w":""},{"id":5,"week":8,"topic":"Termal Konfor ve Aydınlatma","q":"Genel çalışma ortamlarında termal konfor açısından önerilen ideal bağıl nem aralığı aşağıdakilerden hangisidir?","o":["%5 – %15","%15 – %25","%30 – %65","%70 – %85","%85 – %95"],"a":2,"w":""},{"id":6,"week":8,"topic":"Termal Konfor ve Aydınlatma","q":"Termal konfor ölçümlerinde ortamın hava akım hızını ve bağıl nemini ölçen cihazlar sırasıyla hangi seçenekte doğru verilmiştir?","o":["Lüksmetre – Barometre","Sonometre – Termokupl","İvmeölçer – Psikrometre","Anemometre – Higrometre","Dozimetre – Pitot tüpü"],"a":3,"w":""},{"id":7,"week":8,"topic":"Termal Konfor ve Aydınlatma","q":"TS EN ISO 7730 standardında yer alan PMV (Tahmini Ortalama Oy) ve PPD (Tahmini Memnuniyetsiz Yüzdesi) değerlendirmesinde termal konforlu kabul edilen PPD üst sınırı aşağıdakilerden hangisidir?","o":["%1","%10","%25","%40","%50"],"a":1,"w":""},{"id":8,"week":8,"topic":"Termal Konfor ve Aydınlatma","q":"Aşırı sıcak çalışma ortamında vücut iç sıcaklığının 40 °C'nin üzerine çıkması, terlemenin durması, kuru-sıcak cilt ve bilinç bulanıklığı ile seyreden acil tıbbi tablo aşağıdakilerden hangisidir?","o":["Isı krampı","Isı döküntüsü","Isı senkobu","Isı çarpması","Hipotermi"],"a":3,"w":""},{"id":9,"week":8,"topic":"Termal Konfor ve Aydınlatma","q":"Soğuk hava depoları veya açık kış şartlarında çalışırken vücut iç sıcaklığının 35 °C'nin altına düşmesiyle ortaya çıkan sağlık durumu aşağıdakilerden hangisidir?","o":["Hipotermi","Hipertermi","Isı bitkinliği","Presbiakuzi","Siderozis"],"a":0,"w":""},{"id":10,"week":8,"topic":"Termal Konfor ve Aydınlatma","q":"Termal radyasyon (radyan ısı) bulunan bir dökümhanede ısıyı doğrudan ölçmek amacıyla kullanılan cihaz aşağıdakilerden hangisidir?","o":["Lüksmetre","Siyah küre (glob) termometre","Anemometre","Akustik kalibratör","Fotoiyonizasyon dedektörü"],"a":1,"w":""},{"id":11,"week":8,"topic":"Termal Konfor ve Aydınlatma","q":"I. Radyan ısı kaynağı ile çalışan arasına yansıtıcı ısı kalkanı konulması / II. Sıcak ortamda iş-dinlenme rejimi uygulanması / III. Çalışanlara serin su ve elektrolit desteği sağlanması — Sıcak ortamlarda ısı stresini azaltmaya yönelik yukarıdaki önlemlerden hangisi veya hangileri mühendislik kontrolü kapsamında yer alır?","o":["Yalnız I","Yalnız II","I ve II","II ve III","I, II ve III"],"a":0,"w":""},{"id":12,"week":8,"topic":"Termal Konfor ve Aydınlatma","q":"İşyerlerinde aydınlatma şiddetinin birimi ve ölçüm cihazı hangi seçenekte doğru verilmiştir?","o":["Desibel – Sonometre","Lüks – Lüksmetre","Watt – Anemometre","Hertz – İvmeölçer","Paskal – Manometre"],"a":1,"w":""},{"id":13,"week":8,"topic":"Termal Konfor ve Aydınlatma","q":"TS EN 12464-1 standardına göre genel büro, yazı yazma ve ekranlı araç (bilgisayar) çalışması yapılan alanlarda asgari aydınlatma düzeyi kaç lüks (lux) olmalıdır?","o":["50","100","200","500","1500"],"a":3,"w":""},{"id":14,"week":8,"topic":"Termal Konfor ve Aydınlatma","q":"TS EN 12464-1 standardına göre depo, koridor ve genel geçiş yolları için asgari aydınlatma düzeyi yaklaşık kaç lüks (lux) olmalıdır?","o":["10","50","100","500","1000"],"a":2,"w":""},{"id":15,"week":8,"topic":"Termal Konfor ve Aydınlatma","q":"Alternatif akımla beslenen deşarjlı lambaların titreşimi nedeniyle torna veya testere gibi dönen makine parçalarının duruyormuş ya da ters dönüyormuş gibi algılanmasına ne ad verilir?","o":["Kamaşma","Adaptasyon","Stroboskopik etki","Rezonans","Kontrast kaybı"],"a":2,"w":""},{"id":16,"week":8,"topic":"Termal Konfor ve Aydınlatma","q":"Ekranlı araçlarla çalışmalarda pencerelerden gelen gün ışığının ekranda yansıma ve gözde kamaşma oluşturmasını önlemek için ekranlar pencereye göre nasıl konumlandırılmalıdır?","o":["Pencereye dik (90°)","Pencereye tam paralel (sırt pencereye dönük)","Doğrudan pencerenin önüne (yüz pencereye dönük)","Tavana 45° eğik","Tamamen penceresiz karanlık odada"],"a":0,"w":""},{"id":17,"week":8,"topic":"Termal Konfor ve Aydınlatma","q":"İşyeri aydınlatması ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?","o":["İşyerlerinin gün ışığıyla yeter derecede aydınlatılmış olması esastır.","Aydınlatma çalışma yüzeyinde gölge ve kamaşma oluşturmayacak biçimde homojen dağıtılmalıdır.","Elektrik kesintisi hâlinde kaçış yollarını aydınlatacak bağımsız acil durum aydınlatması bulunmalıdır.","Hassas kalite kontrol ve teknik çizim işlerinde 750–1000 lux düzeyi gerekir.","Duvar ve tavanların mat siyah renge boyanması ortam aydınlatma verimini artırır."],"a":4,"w":""},{"id":18,"week":9,"topic":"Kimyasal Riskler ve Maruziyet Yönetimi","q":"Kimyasal Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik'e göre, kurşun ve iyonik bileşikleri için bağlayıcı biyolojik sınır değeri (BLV) 100 mL kanda kaç mikrogram (µg) kurşundur?","o":["10","30","40","70","100"],"a":3,"w":""},{"id":19,"week":9,"topic":"Kimyasal Riskler ve Maruziyet Yönetimi","q":"Kimyasal Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik'e göre, kurşun maruziyetinde çalışanların kanda kurşun düzeyi 100 mL kanda kaç mikrogramı (µg) aştığında tıbbi gözetim (sağlık takibi) zorunlu hâle gelir?","o":["10","20","40","70","90"],"a":2,"w":""},{"id":20,"week":9,"topic":"Kimyasal Riskler ve Maruziyet Yönetimi","q":"Kanserojen veya Mutajen Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik'e göre, benzen için mesleki maruziyet sınır değeri (8 saatlik TWA) kaç ppm'dir?","o":["0,1","1","5","10","50"],"a":1,"w":""},{"id":21,"week":9,"topic":"Kimyasal Riskler ve Maruziyet Yönetimi","q":"Güvenlik Bilgi Formları (GBF / SDS) ile ilgili SEA/KKDİK mevzuatına göre, bir GBF kaç standart bölümden oluşur ve hangi dilde hazırlanmak zorundadır?","o":["8 bölüm – İngilizce","10 bölüm – Türkçe","12 bölüm – İngilizce veya Türkçe","16 bölüm – Türkçe","20 bölüm – Türkçe"],"a":3,"w":""},{"id":22,"week":9,"topic":"Kimyasal Riskler ve Maruziyet Yönetimi","q":"16 bölümlük Güvenlik Bilgi Formu'nda (GBF) 'Maruz Kalma Kontrolleri / Kişisel Korunma' (mesleki maruziyet sınır değerleri ve uygun KKD seçimi) hangi bölümde yer alır?","o":["Bölüm 1","Bölüm 4","Bölüm 8","Bölüm 12","Bölüm 16"],"a":2,"w":""},{"id":23,"week":9,"topic":"Kimyasal Riskler ve Maruziyet Yönetimi","q":"GHS (Küresel Uyumlaştırılmış Sistem) ve SEA Yönetmeliği kapsamında tehlikeli kimyasalların etiketlenmesinde kaç adet standart tehlike piktogramı (kırmızı kenarlı eşkenar dörtgen) kullanılır?","o":["5","7","9","12","16"],"a":2,"w":""},{"id":24,"week":9,"topic":"Kimyasal Riskler ve Maruziyet Yönetimi","q":"GHS etiketlemesinde kanserojenlik, mutajenlik, üreme toksisitesi ve solunum duyarlılaştırıcılığı gibi kronik ciddi sağlık tehlikelerini gösteren piktogram aşağıdakilerden hangisidir?","o":["Ünlem işareti (GHS07)","Sağlık tehlikesi / göğüste yıldız (GHS08)","Alev (GHS02)","Çevre / ölü balık ve ağaç (GHS09)","Gaz tüpü (GHS04)"],"a":1,"w":""},{"id":25,"week":9,"topic":"Kimyasal Riskler ve Maruziyet Yönetimi","q":"GHS etiketlemesinde iki uyarı kelimesinden daha yüksek tehlike düzeyini ifade eden uyarı kelimesi aşağıdakilerden hangisidir?","o":["Dikkat","Uyarı","Tehlike","Bilgi","Yasak"],"a":2,"w":""},{"id":26,"week":9,"topic":"Kimyasal Riskler ve Maruziyet Yönetimi","q":"Kimyasal depolama matrisi kurallarına göre, aşağıdaki madde çiftlerinden hangisi birlikte aynı dolapta kesinlikle depolanmamalıdır?","o":["İnert su bazlı boyalar ve saf su","Kuvvetli asitler ve siyanür / sülfür tuzları","Aynı sınıftaki nötr tuzlar","Kuru silika jel ve cam şişeler","Katı polietilen granüller ve karton kutular"],"a":1,"w":""},{"id":27,"week":9,"topic":"Kimyasal Riskler ve Maruziyet Yönetimi","q":"Kimyasal maddelerin depolanmasında sızıntı veya dökülme durumunda çevreye yayılımı önlemek amacıyla kullanılan mühendislik önlemi aşağıdakilerden hangisidir?","o":["İkincil muhafaza / dökülme havuzu (taşma tavası)","Akustik kabin","Lüksmetre","İvmeölçer","Kulağa tam oturan tıkaç"],"a":0,"w":""},{"id":28,"week":9,"topic":"Kimyasal Riskler ve Maruziyet Yönetimi","q":"Aynı ortamda hem yüksek gürültüye hem de toluen, stiren veya ksilen gibi ototoksik çözücülere maruz kalınması hâlinde işitme kaybının tekil etkilerin toplamından çok daha hızlı gelişmesi hangi etki türüne örnektir?","o":["Antagonistik etki","Sinerjik etki","Bağımsız etki","İnert etki","Plasebo etki"],"a":1,"w":""},{"id":29,"week":9,"topic":"Kimyasal Riskler ve Maruziyet Yönetimi","q":"Lokal egzoz havalandırma (LEV) sisteminin verimli çalışabilmesi için emiş davlumbazı (hood) kirletici kaynağına göre nasıl konumlandırılmalıdır?","o":["Kaynaktan mümkün olduğunca uzağa, tavana yakın","Kirleticiyi çalışanın solunum bölgesinden geçirecek şekilde arkasına","Kaynağa mümkün olduğunca yakın ve kirleticiyi solunum bölgesinden uzaklaştıracak yönde","Yalnızca kapı dışına","Zemin seviyesinde çalışanların ayaklarının altına"],"a":2,"w":""},{"id":30,"week":9,"topic":"Kimyasal Riskler ve Maruziyet Yönetimi","q":"Kanserojen veya Mutajen Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik'e göre, bu maddelere maruz kalan çalışanların kayıtları maruziyetin sona ermesinden sonra en az kaç yıl saklanmalıdır?","o":["5","10","15","25","40"],"a":4,"w":""},{"id":31,"week":9,"topic":"Kimyasal Riskler ve Maruziyet Yönetimi","q":"Aşağıdaki kimyasal madde – tehlike kodu / sınıfı eşleştirmelerinden hangisi doğrudur?","o":["H350 – Kanser yapabilir (Kanserojen)","H220 – Çevreye zararsızdır","P102 – Ateşe yaklaştırınız","GHS09 – Basınçlı gaz","GHS01 – Aşındırıcı değil"],"a":0,"w":""},{"id":32,"week":9,"topic":"Kimyasal Riskler ve Maruziyet Yönetimi","q":"I. Tehlikeli kimyasal yerine daha az tehlikeli olanın kullanılması (ikame) / II. Prosesin kapalı sistem içine alınması / III. Çalışanlara uygun kimyasal koruyucu eldiven ve maske verilmesi — Kimyasal risklerle mücadelede yukarıdaki önlemlerin öncelik sırası aşağıdakilerden hangisidir?","o":["III – II – I","II – III – I","I – II – III","I – III – II","II – I – III"],"a":2,"w":""},{"id":33,"week":9,"topic":"Kimyasal Riskler ve Maruziyet Yönetimi","q":"Bir boyahanede aynı hedef organı etkileyen üç organik çözücü ölçülmüştür: C1/T1 = 0,40; C2/T2 = 0,35; C3/T3 = 0,45. Karışımın additif maruziyet indeksi ve sonucu aşağıdakilerden hangisidir?","o":["0,45 – Sınır aşılmamıştır.","0,85 – Sınır aşılmamıştır.","1,00 – Tam sınırdadır.","1,20 – Sınır değer aşılmıştır.","1,50 – Sınır aşılmıştır."],"a":3,"w":""},{"id":34,"week":9,"topic":"Kimyasal Riskler ve Maruziyet Yönetimi","q":"Kimyasal madde içeren kapların başka kaplara aktarılması (etiketsiz şişelere doldurulması) konusunda aşağıdakilerden hangisi doğrudur?","o":["Su şişelerine konulup çalışma tezgâhında bırakılabilir.","Aktarılan her kap mutlaka içeriğini ve tehlike piktogramlarını gösterecek şekilde etiketlenmelidir.","Yalnızca kokusundan tanınabiliyorsa etikete gerek yoktur.","Sadece asitler etiketlenir, bazlar etiketlenmez.","Etiketleme yalnızca 100 litreden büyük tanklar için geçerlidir."],"a":1,"w":""},{"id":35,"week":10,"topic":"Toz ve Zararlı Gazlar","q":"Akciğerlerin en derin gaz değişim bölgesi olan alveollere kadar ulaşarak pnömokonyoz oluşturabilen solunabilir (respirabl) toz fraksiyonunun aerodinamik çapı genellikle kaç mikrometreden (µm) küçüktür?","o":["5","20","50","100","250"],"a":0,"w":""},{"id":36,"week":10,"topic":"Toz ve Zararlı Gazlar","q":"Burun ve ağızdan solunum sistemine girebilen toplam toz fraksiyonuna (yaklaşık <100 µm) ne ad verilir?","o":["İnhalabl (solunabilen) toz","Sadece alveoler toz","İnert gaz","Buhar fazı","Sis fraksiyonu"],"a":0,"w":""},{"id":37,"week":10,"topic":"Toz ve Zararlı Gazlar","q":"Kömür madenlerinde uzun süre kömür tozu solunmasına bağlı olarak gelişen pnömokonyoz türü aşağıdakilerden hangisidir?","o":["Silikozis","Bisinoz","Asbestoz","Antrakozis","Siderozis"],"a":3,"w":""},{"id":38,"week":10,"topic":"Toz ve Zararlı Gazlar","q":"Demir oksit tozlarının akciğerlerde birikmesiyle oluşan ve genellikle belirgin fibrozis yapmayan iyi huylu pnömokonyoz aşağıdakilerden hangisidir?","o":["Silikozis","Siderozis","Asbestoz","Bisinoz","Berilyoz"],"a":1,"w":""},{"id":39,"week":10,"topic":"Toz ve Zararlı Gazlar","q":"Hafta sonu tatilinden sonra işe dönülen ilk iş gününde göğüs sıkışması ve nefes darlığı ('Pazartesi Ateşi') ile karakterize, pamuk ve keten tozlarına bağlı meslek hastalığı aşağıdakilerden hangisidir?","o":["Antrakozis","Siderozis","Silikozis","Bisinoz","Saturnizm"],"a":3,"w":""},{"id":40,"week":10,"topic":"Toz ve Zararlı Gazlar","q":"Tozla Mücadele Yönetmeliği uyarınca, tozlu işyerlerinde çalışanların akciğer grafileri hangi uluslararası sınıflandırmaya göre yetkili okuyucular tarafından değerlendirilir?","o":["GHS Sınıflandırması","ILO Uluslararası Pnömokonyoz Radyografileri Sınıflandırması","NFPA 704 Sistemi","ISO 14001 Standardı","ATEX Direktifi"],"a":1,"w":""},{"id":41,"week":10,"topic":"Toz ve Zararlı Gazlar","q":"Taş kesme, kumlama ve maden delme işlerinde kristal silika tozunun havaya yayılmasını kaynağında engellemenin en etkili mühendislik yöntemlerinden biri aşağıdakilerden hangisidir?","o":["Kuru süpürme yapmak","Basınçlı hava ile tozları üflemek","Islak (sulu) çalışma ve lokal emiş uygulamak","Sadece pencereleri kapatmak","Kuru bezle silmek"],"a":2,"w":""},{"id":42,"week":10,"topic":"Toz ve Zararlı Gazlar","q":"Tozlu bir üretim alanında zemine çökmüş ince tozların temizlenmesinde aşağıdakilerden hangisi kesinlikle yapılmamalıdır?","o":["HEPA filtreli endüstriyel vakum süpürgesi kullanmak","Islak paspaslama yapmak","Zemindeki tozları basınçlı hava tabancası ile üfleyerek temizlemek","Toz tutucu kapalı sistem kullanmak","Merkezi vakum hattı kullanmak"],"a":2,"w":""},{"id":43,"week":10,"topic":"Toz ve Zararlı Gazlar","q":"Kapalı bir alana (tank, silo, menhol) giriş öncesinde yapılan atmosfer ölçümünde güvenli çalışma için oksijen (O₂) konsantrasyonu hangi aralıkta olmalıdır?","o":["%12,0 – %16,0","%16,0 – %18,5","%19,5 – %23,5","%24,0 – %28,0","%28,0 – %35,0"],"a":2,"w":""},{"id":44,"week":10,"topic":"Toz ve Zararlı Gazlar","q":"Kapalı bir alanda oksijen konsantrasyonunun %23,5'in üzerine çıkması (oksijen zenginleşmesi) aşağıdakilerden hangisine yol açar?","o":["Ani yangın ve patlama riskinde ciddi artış","Solunum konforunda iyileşme","Yanıcı gazların tamamen zararsız hâle gelmesi","Gürültü düzeyinin azalması","Sıcaklığın sıfıra düşmesi"],"a":0,"w":""},{"id":45,"week":10,"topic":"Toz ve Zararlı Gazlar","q":"Yanıcı bir gaz veya buharın hava ile karışımında tutuşma kaynağı bulunduğunda patlayabileceği en düşük ve en yüksek hacimsel konsantrasyon sınırları sırasıyla hangi kısaltmalarla gösterilir?","o":["TWA – STEL","LEL – UEL","PEL – REL","PMV – PPD","RR – OR"],"a":1,"w":""},{"id":46,"week":10,"topic":"Toz ve Zararlı Gazlar","q":"Hava içinde ölçülen yanıcı gaz konsantrasyonu LEL değerinin %10'unu (ör. %18 LEL) aştığında kapalı alan girişi ve sıcak çalışma konusunda doğru karar hangisidir?","o":["Giriş ve sıcak çalışma derhâl durdurulur, cebri havalandırma yapılıp yeniden ölçülür.","Yalnızca toz maskesi takılarak kaynak yapılabilir.","Oksijen %20 ise kaynak çalışmasına devam edilir.","Kısa süreli (5 dakikalık) sıcak çalışmaya izin verilir.","Sadece uyarı levhası asılıp çalışılır."],"a":0,"w":""},{"id":47,"week":10,"topic":"Toz ve Zararlı Gazlar","q":"Suda düşük çözünürlüğe sahip oldukları için üst solunum yollarında hemen şiddetli tahriş uyarısı vermeden derin alveollere ulaşabilen ve saatler sonra gecikmiş akciğer ödemine yol açabilen gaz grubu aşağıdakilerden hangisidir?","o":["Azot ve Argon","Amonyak ve Helyum","Fosgen (COCl₂), Azot dioksit (NO₂) ve Ozon (O₃)","Metan ve Propan","Karbon dioksit ve Neon"],"a":2,"w":""},{"id":48,"week":10,"topic":"Toz ve Zararlı Gazlar","q":"Suda yüksek çözünürlüğe sahip olduğu için maruziyet anında göz, burun ve boğazda derhâl keskin yanma ve tahriş uyarısı veren gaz aşağıdakilerden hangisidir?","o":["Amonyak (NH₃)","Azot (N₂)","Metan (CH₄)","Karbon monoksit (CO)","Helyum (He)"],"a":0,"w":""},{"id":49,"week":10,"topic":"Toz ve Zararlı Gazlar","q":"Hücre düzeyinde sitokrom oksidaz enzimini bloke ederek dokuların oksijeni kullanmasını engelleyen ve hızla ölüme yol açabilen kimyasal boğucu gaz aşağıdakilerden hangisidir?","o":["Azot","Argon","Helyum","Hidrojen siyanür (HCN)","Metan"],"a":3,"w":""},{"id":50,"week":10,"topic":"Toz ve Zararlı Gazlar","q":"I. Azot (N₂) / II. Metan (CH₄) / III. Karbon monoksit (CO) — Yukarıdaki gazlardan hangileri basit boğucu (asfiksan) gazlar grubunda yer alır?","o":["Yalnız I","I ve II","I ve III","II ve III","I, II ve III"],"a":1,"w":""},{"id":51,"week":10,"topic":"Toz ve Zararlı Gazlar","q":"Kapalı bir menhole giriş yapılmadan önce gaz ölçümlerinin üst, orta ve alt seviyelerde ayrı ayrı yapılmasının temel nedeni aşağıdakilerden hangisidir?","o":["Sıcaklığın her yerde aynı olması","Farklı gazların havadan hafif (ör. metan) veya havadan ağır (ör. H₂S, CO₂) olması nedeniyle farklı katmanlarda birikmesi","Oksijenin yalnızca zeminde bulunması","Dedektör pilini test etmek","Aydınlatma düzeyini ölçmek"],"a":1,"w":""},{"id":52,"week":11,"topic":"Biyolojik Riskler","q":"Biyolojik Etkenlere Maruziyet Risklerinin Önlenmesi Hakkında Yönetmelik'e göre biyolojik etkenler enfeksiyon risk düzeyine göre kaç risk grubunda sınıflandırılır?","o":["2","3","4","5","6"],"a":2,"w":""},{"id":53,"week":11,"topic":"Biyolojik Riskler","q":"İnsanda hastalığa yol açma ihtimali bulunmayan biyolojik etkenler hangi risk grubunda yer alır?","o":["Grup 1","Grup 2","Grup 3","Grup 4","Grup 5"],"a":0,"w":""},{"id":54,"week":11,"topic":"Biyolojik Riskler","q":"İnsanda hastalığa neden olabilen, çalışanlara zarar verebilecek ancak topluma yayılma olasılığı olmayan ve genellikle etkili korunma veya tedavi imkânı bulunan biyolojik etkenler hangi gruptadır?","o":["Grup 1","Grup 2","Grup 3","Grup 4","Tanımsız grup"],"a":1,"w":""},{"id":55,"week":11,"topic":"Biyolojik Riskler","q":"İnsanda ağır hastalıklara neden olan, çalışanlar için ciddi tehlike oluşturan, topluma yayılma riski bulunabilen ancak genellikle etkili korunma veya tedavi imkânı olan biyolojik etkenler hangi gruptadır?","o":["Grup 1","Grup 2","Grup 3","Grup 4","Grup 0"],"a":2,"w":""},{"id":56,"week":11,"topic":"Biyolojik Riskler","q":"İnsanda ağır hastalıklara neden olan, topluma yayılma riski yüksek olan ve etkili korunma veya tedavi yöntemi bulunmayan biyolojik etkenler (ör. Ebola, Marburg, Kırım-Kongo Kanamalı Ateşi) hangi risk grubundadır?","o":["Grup 1","Grup 2","Grup 3","Grup 4","Grup 2A"],"a":3,"w":""},{"id":57,"week":11,"topic":"Biyolojik Riskler","q":"Aşağıdaki etkenlerden hangisi Grup 3 biyolojik etkenlere örnektir?","o":["Ekmek mayası (Saccharomyces cerevisiae)","Tüberküloz (Mycobacterium tuberculosis) ve Hepatit B virüsü","Ebola virüsü","Marburg virüsü","Kırım-Kongo Kanamalı Ateşi virüsü"],"a":1,"w":""},{"id":58,"week":11,"topic":"Biyolojik Riskler","q":"Biyolojik Etkenlere Maruziyet Risklerinin Önlenmesi Hakkında Yönetmelik'e göre, Grup 2, Grup 3 ve Grup 4 biyolojik etkenlerin ilk kez kullanımında işin başlamasından en az kaç gün önce Bakanlığa (ilgili birime) ön bildirim yapılmalıdır?","o":["3","7","15","30","60"],"a":3,"w":""},{"id":59,"week":11,"topic":"Biyolojik Riskler","q":"Yönetmeliğe göre, Grup 3 ve Grup 4 biyolojik etkenlere maruz kalan çalışanların listesi maruziyetin sona ermesinden sonra standart olarak en az kaç yıl saklanmalıdır?","o":["2","5","10","15","20"],"a":3,"w":""},{"id":60,"week":11,"topic":"Biyolojik Riskler","q":"Kalıcı veya gizli enfeksiyona neden olabilen, uzun kuluçka dönemli ya da yıllar sonra tekrarlayabilen biyolojik etkenlere maruziyet kayıtları bilinen son maruziyetten sonra en az kaç yıl saklanmalıdır?","o":["5","10","15","25","40"],"a":4,"w":""},{"id":61,"week":11,"topic":"Biyolojik Riskler","q":"Hayvancılık, mezbaha ve süt ürünleri sektörlerinde enfekte hayvanlarla temas veya çiğ süt ürünleriyle çalışanlara bulaşabilen bakteriyel meslek hastalığı (zoonoz) aşağıdakilerden hangisidir?","o":["Bruselloz","Silikozis","Bisinoz","Saturnizm","Presbiakuzi"],"a":0,"w":""},{"id":62,"week":11,"topic":"Biyolojik Riskler","q":"Bina su tesisatları, soğutma kuleleri ve havalandırma sistemlerinden yayılan su damlacıklarının (aerosol) solunmasıyla ağır zatürreye yol açabilen biyolojik etken aşağıdakilerden hangisidir?","o":["Tetanoz","Legionella pneumophila","Kuduz virüsü","Sıtma paraziti","Hepatit C"],"a":1,"w":""},{"id":63,"week":11,"topic":"Biyolojik Riskler","q":"Sağlık çalışanlarında kesici-delici alet yaralanmasıyla kan yoluyla bulaşma riski en yüksek olan etkenler aşağıdakilerden hangisidir?","o":["Hepatit B (HBV), Hepatit C (HCV) ve HIV","Silika ve Asbest","Karbon monoksit ve Metan","Kurşun ve Cıva","Gürültü ve Titreşim"],"a":0,"w":""},{"id":64,"week":11,"topic":"Biyolojik Riskler","q":"Hastane ve laboratuvarlarda kullanılmış enjektör iğnelerine bağlı yaralanmaları önlemek için uygulanması gereken temel güvenli davranış aşağıdakilerden hangisidir?","o":["İğnenin kapağını iki elle kapatıp çöpe atmak","İğneyi kapağını geri kapatmadan doğrudan delinmez tıbbi atık kutusuna atmak","İğneyi elle bükerek kırmak","İğneyi normal kâğıt çöpüne atmak","İğneyi yıkayıp yeniden kullanmak"],"a":1,"w":""},{"id":65,"week":11,"topic":"Biyolojik Riskler","q":"Biyolojik etkenlere karşı bağışıklığı olmayan çalışanlara etkili aşısı mevcut olan hastalıklar (Hepatit B, tetanoz vb.) için aşılama yapılması konusunda aşağıdakilerden hangisi doğrudur?","o":["Aşı ücreti çalışanın maaşından kesilir.","İşveren aşılamayı ücretsiz sağlamakla yükümlüdür; maliyet çalışana yansıtılamaz.","Aşılama yalnızca yönetici kadroya yapılır.","Aşılama zorunluluğu yalnız Grup 1 etkenler için geçerlidir.","Aşı yaptıran çalışana yıllık izin verilmez."],"a":1,"w":""},{"id":66,"week":11,"topic":"Biyolojik Riskler","q":"Yüksek riskli (BSL-3 ve BSL-4) mikrobiyoloji laboratuvarlarında enfeksiyöz aerosollerin dış ortama kaçışını önlemek için uygulanan temel mühendislik kontrolü aşağıdakilerden hangisidir?","o":["Pozitif basınçlı genel seyreltme havalandırması ve kaba toz filtresi","Negatif basınç kontrolü, biyogüvenlik kabini ve HEPA filtrasyon","Doğal pencere havalandırması ve tavan tipi sirkülasyon fanı","Yalnızca ortam sıcaklığının ve bağıl nemin düşürülmesi","Çalışma alanında yalnızca ultraviyole lamba ve uyarı levhası kullanımı"],"a":1,"w":""},{"id":67,"week":11,"topic":"Biyolojik Riskler","q":"I. Atık su arıtma tesisleri / II. Tarım ve hayvancılık işletmeleri / III. Sağlık kuruluşları ve klinik laboratuvarlar — Yukarıdaki işkollarından hangilerinde biyolojik risk etmenlerine maruziyet söz konusudur?","o":["Yalnız I","Yalnız III","I ve III","II ve III","I, II ve III"],"a":4,"w":""},{"id":68,"week":11,"topic":"Biyolojik Riskler","q":"Biyolojik etkenlerle çalışılan alanlarda kullanılması gereken sağlık ve güvenlik uyarı işareti aşağıdakilerden hangisidir?","o":["Mavi daire içinde beyaz eldiven","Sarı üçgen zemin üzerinde siyah biyotehlike (biohazard) sembolü","Yeşil kare içinde beyaz haç","Kırmızı daire içinde yanan kibrit","Kırmızı kare içinde yangın hortumu"],"a":1,"w":""},{"id":69,"week":12,"topic":"Hijyen Uygulamaları ve Sağlık Gözetimi","q":"6331 sayılı İSG Kanunu'nun 15. maddesine göre aşağıdakilerden hangisi çalışanların sağlık muayenesinin yapılmasını gerektiren hâllerden biri değildir?","o":["İşe girişlerinde","İş değişikliğinde","İş kazası, meslek hastalığı veya sağlık nedeniyle tekrarlanan işten uzaklaşmalarından sonra işe dönüşlerinde talep etmeleri hâlinde","İşin devamı süresince tehlike sınıfına göre belirlenen düzenli aralıklarla","Çalışanın yalnızca yıllık ücretli izinden her dönüşünde"],"a":4,"w":""},{"id":70,"week":12,"topic":"Hijyen Uygulamaları ve Sağlık Gözetimi","q":"İşyeri Hekimi ve Diğer Sağlık Personelinin Görev, Yetki, Sorumluluk ve Eğitimleri Hakkında Yönetmelik'e göre, çok tehlikeli sınıfta yer alan işyerlerinde yetişkin çalışanların periyodik sağlık muayeneleri en geç hangi aralıkla yapılmalıdır?","o":["Yılda bir","2 yılda bir","3 yılda bir","4 yılda bir","5 yılda bir"],"a":0,"w":""},{"id":71,"week":12,"topic":"Hijyen Uygulamaları ve Sağlık Gözetimi","q":"İşyeri Hekimi ve Diğer Sağlık Personelinin Görev, Yetki, Sorumluluk ve Eğitimleri Hakkında Yönetmelik'e göre, çocuk, genç ve gebe çalışanların periyodik sağlık muayeneleri en geç hangi aralıkla tekrarlanmalıdır?","o":["Ayda bir","3 ayda bir","6 ayda bir","Yılda bir","2 yılda bir"],"a":2,"w":""},{"id":72,"week":12,"topic":"Hijyen Uygulamaları ve Sağlık Gözetimi","q":"Çalışanların kişisel sağlık dosyaları işten ayrılma tarihinden itibaren genel olarak en az kaç yıl süreyle işveren tarafından saklanmalıdır?","o":["3","5","10","15","20"],"a":3,"w":""},{"id":73,"week":12,"topic":"Hijyen Uygulamaları ve Sağlık Gözetimi","q":"6331 sayılı Kanun'a göre, çalışanların sağlık muayenelerinden elde edilen tıbbi verilerin gizliliği ile ilgili aşağıdaki ifadelerden hangisi doğrudur?","o":["Çalışanın özel hayatı ve itibarının korunması açısından gizli tutulur.","İşyeri ilan panosunda tüm çalışanlara duyurulur.","Bölüm amirlerine tanı detaylarıyla toplu olarak gönderilir.","Gizlilik yalnızca iş kazası geçirenler için geçerlidir.","İşten ayrılan çalışanın sağlık dosyası derhâl yakılır."],"a":0,"w":""},{"id":74,"week":12,"topic":"Hijyen Uygulamaları ve Sağlık Gözetimi","q":"Tehlikeli ve çok tehlikeli sınıfta yer alan işlerde çalışacaklar için sağlık raporu ile ilgili aşağıdakilerden hangisi doğrudur?","o":["İşe başladıktan 6 ay sonra alınabilir.","Yapacakları işe uygun olduklarını belirten sağlık raporu olmadan işe başlatılamazlar.","Yalnızca çalışanın sözlü beyanı yeterlidir.","Sağlık raporu yalnızca gece vardiyası için gereklidir.","Rapor ücreti çalışandan tahsil edilir."],"a":1,"w":""},{"id":75,"week":12,"topic":"Hijyen Uygulamaları ve Sağlık Gözetimi","q":"Kurşun, asbest veya pestisit gibi tehlikeli maddelerle çalışılan işyerlerinde çalışanlara 'çift bölmeli dolap' verilmesinin ve iş kıyafetlerinin eve götürülmemesinin temel amacı aşağıdakilerden hangisidir?","o":["Soyunma odası kurulum ve bakım maliyetlerini azaltmak","Tehlikeli toz ve kimyasalların ev ortamına taşınıp aile bireylerini etkilemesini (ikincil maruziyeti) önlemek","Çalışanların vardiya giriş-çıkış saatlerinin takibini kolaylaştırmak","İş kıyafetlerinin yalnızca yıpranma ve renk solma süresini uzatmak","Üretim alanındaki ortam gürültü ve sıcaklık düzeyini düşürmek"],"a":1,"w":""},{"id":76,"week":12,"topic":"Hijyen Uygulamaları ve Sağlık Gözetimi","q":"Kimyasal maddelerle veya yoğun tozla çalışılan üretim alanlarında kişisel hijyen açısından aşağıdakilerden hangisi kesinlikle yasaklanmalıdır?","o":["El yıkama lavabosu bulundurmak","Çalışma tezgâhında yemek yemek, içecek içmek ve sigara kullanmak","Acil göz ve vücut duşu kurmak","İş kıyafetlerini işyerinde yıkamak","Soyunma odasını üretimden ayırmak"],"a":1,"w":""},{"id":77,"week":12,"topic":"Hijyen Uygulamaları ve Sağlık Gözetimi","q":"Asit veya kostik gibi aşındırıcı kimyasallarla çalışılan laboratuvar ve üretim alanlarında, olası göz/cilt sıçramalarına karşı ilk 10–15 saniyede ulaşılabilir mesafede bulunması gereken donanım aşağıdakilerden hangisidir?","o":["Acil göz ve vücut duşu","Akustik kabin","Lüksmetre","Kişisel gürültü dozimetresi","Anemometre"],"a":0,"w":""},{"id":78,"week":12,"topic":"Hijyen Uygulamaları ve Sağlık Gözetimi","q":"Benzen maruziyeti bulunan çalışanların periyodik sağlık gözetiminde kemik iliği toksisitesini erken yakalamak amacıyla yapılan temel laboratuvar testi aşağıdakilerden hangisidir?","o":["Odyometri","Tam kan sayımı (hemogram)","Görme keskinliği testi","Titreşim eşiği testi","EKG"],"a":1,"w":""},{"id":79,"week":12,"topic":"Hijyen Uygulamaları ve Sağlık Gözetimi","q":"Tozlu işyerlerinde çalışanların solunum sistemi sağlığını izlemek için sağlık gözetiminde temel olarak kullanılan iki inceleme aşağıdakilerden hangisidir?","o":["Odyometri ve göz dibi muayenesi","Solunum Fonksiyon Testi (SFT) ve ILO standartlı akciğer grafisi","Kan şekeri ve idrar kültürü","Tansiyon ve boy-kilo ölçümü","Ağız-diş muayenesi ve EKG"],"a":1,"w":""},{"id":80,"week":12,"topic":"Hijyen Uygulamaları ve Sağlık Gözetimi","q":"Biyolojik izlemenin (kan, idrar veya soluk havasında madde/metabolit ölçümü) ortam havası ölçümüne göre en önemli üstünlüğü aşağıdakilerden hangisidir?","o":["Yalnızca gürültü düzeyini ölçmesi","Solunum, deri ve sindirim yollarının tamamından vücuda giren toplam iç dozu yansıtması","Ölçüm cihazı gerektirmemesi","Mühendislik kontrollerini tamamen gereksiz kılması","Yalnızca ofis çalışanlarına uygulanması"],"a":1,"w":""},{"id":81,"week":12,"topic":"Hijyen Uygulamaları ve Sağlık Gözetimi","q":"Birincil, ikincil ve üçüncül koruma basamakları dikkate alındığında, işyerinde meslek hastalığını henüz klinik belirti vermeden erken evrede yakalamak amacıyla yapılan periyodik tarama muayeneleri (odyometri, SFT vb.) hangi koruma düzeyidir?","o":["Birincil koruma","İkincil koruma","Üçüncül koruma","Dördüncül koruma","Hukuki koruma"],"a":1,"w":""},{"id":82,"week":12,"topic":"Hijyen Uygulamaları ve Sağlık Gözetimi","q":"Çalışanların el hijyeni konusunda aşağıdakilerden hangisi doğrudur?","o":["Kimyasal eldiven çıkarıldıktan sonra ellerin yıkanmasına gerek yoktur.","Yemekten önce, tuvalet sonrası ve kimyasal/biyolojik temastan sonra eller su ve sabunla en az 20 saniye yıkanmalıdır.","Solvent/tiner ile el temizlemek cilt sağlığı için en iyi yöntemdir.","Ortak tek bir kumaş havlu kullanımı hijyen açısından önerilir.","Eldiven varken çatlak veya yaralı cilt korunmasız bırakılabilir."],"a":1,"w":""},{"id":83,"week":12,"topic":"Hijyen Uygulamaları ve Sağlık Gözetimi","q":"İşyerinde meslek hastalığı şüphesi taşıyan bir çalışanı işyeri hekimi kesin tanı ve maluliyet değerlendirmesi için nereye sevk eder?","o":["Herhangi bir özel polikliniğe","Meslek hastalıkları hastaneleri, eğitim ve araştırma hastaneleri veya devlet üniversitesi hastanelerine (yetkili sağlık hizmeti sunucuları)","Belediye zabıtasına","Noterliğe","İş mahkemesine"],"a":1,"w":""},{"id":84,"week":12,"topic":"Hijyen Uygulamaları ve Sağlık Gözetimi","q":"I. İşyeri içme suyunun periyodik mikrobiyolojik ve kimyasal analizlerinin yapılması / II. Yemekhane ve tuvaletlerin düzenli dezenfeksiyonu / III. Haşere ve kemirgen kontrolü — Yukarıdakilerden hangileri işyeri sanitasyonu uygulamaları kapsamındadır?","o":["Yalnız I","Yalnız II","I ve II","II ve III","I, II ve III"],"a":4,"w":""},{"id":85,"week":13,"topic":"Epidemiyoloji ve İş Sağlığı","q":"Belirli bir zaman diliminde, risk altındaki sağlam çalışan nüfusunda ortaya çıkan yeni hastalık veya kaza vakalarının oranına ne ad verilir?","o":["Prevalans","İnsidans","Odds oranı","Fatalite hızı","Mortalite"],"a":1,"w":""},{"id":86,"week":13,"topic":"Epidemiyoloji ve İş Sağlığı","q":"Belirli bir anda veya dönemde çalışan grubunda bulunan (eski ve yeni) TOPLAM vaka sayısının incelenen nüfusa oranına ne ad verilir?","o":["İnsidans","Prevalans","Rölatif risk","Atfedilen risk","Kuluçka süresi"],"a":1,"w":""},{"id":87,"week":13,"topic":"Epidemiyoloji ve İş Sağlığı","q":"Sağlam çalışanları belirli bir etkenle maruz kalan ve kalmayan gruplara ayırıp zaman içinde hastalık gelişimini (nedenden sonuca) izleyen epidemiyolojik araştırma tasarımı aşağıdakilerden hangisidir?","o":["Kesitsel çalışma","Vaka-kontrol çalışması","Kohort çalışması","Vaka raporu","Ekolojik çalışma"],"a":2,"w":""},{"id":88,"week":13,"topic":"Epidemiyoloji ve İş Sağlığı","q":"Belirli bir meslek hastalığına yakalanmış kişiler (vakalar) ile bu hastalığa yakalanmamış kişilerin (kontroller) geçmişteki mesleki maruziyetlerini karşılaştıran (sonuçtan nedene) çalışma türü aşağıdakilerden hangisidir?","o":["Vaka-kontrol çalışması","Prospektif kohort çalışması","Kesitsel çalışma","Randomize kontrollü deney","Sürveyans"],"a":0,"w":""},{"id":89,"week":13,"topic":"Epidemiyoloji ve İş Sağlığı","q":"Çok nadir görülen ve 20–30 yıl gibi uzun kuluçka süresi bulunan mezotelyoma gibi meslek kanserlerinin nedenlerini araştırmada en pratik ve ekonomik epidemiyolojik tasarım aşağıdakilerden hangisidir?","o":["Prospektif kohort çalışması","Vaka-kontrol çalışması","Kesitsel prevalans araştırması","Randomize kontrollü klinik deney","Ekolojik korelasyon çalışması"],"a":1,"w":""},{"id":90,"week":13,"topic":"Epidemiyoloji ve İş Sağlığı","q":"Maruziyet ve hastalık durumunun aynı anda (anlık bir fotoğraf gibi) ölçüldüğü ve doğrudan prevalans veren epidemiyolojik araştırma tasarımı aşağıdakilerden hangisidir?","o":["Kohort","Vaka-kontrol","Kesitsel çalışma","Müdahale çalışması","Meta-analiz"],"a":2,"w":""},{"id":91,"week":13,"topic":"Epidemiyoloji ve İş Sağlığı","q":"Kohort çalışmalarında maruz kalan gruptaki hastalık insidansının maruz kalmayan gruptaki insidansa bölünmesiyle elde edilen ve risk artış katını gösteren ölçüt aşağıdakilerden hangisidir?","o":["Prevalans","Rölatif Risk (RR)","Standart sapma","Medyan","Korele olmayan oran"],"a":1,"w":""},{"id":92,"week":13,"topic":"Epidemiyoloji ve İş Sağlığı","q":"Vaka-kontrol çalışmalarında maruziyet–hastalık ilişkisinin gücünü tahmin etmek amacıyla 2×2 tablodan (a·d)/(b·c) formülüyle hesaplanan ölçüt aşağıdakilerden hangisidir?","o":["İnsidans hızı","Odds Oranı (OR)","Prevalans","İKSH","WBGT"],"a":1,"w":""},{"id":93,"week":13,"topic":"Epidemiyoloji ve İş Sağlığı","q":"Bir kohort çalışmasında solvente maruz kalan 200 işçinin 30'unda (%15), maruz kalmayan 200 işçinin ise 10'unda (%5) nöropati gelişmiştir. Bu çalışmada Rölatif Risk (RR) kaçtır?","o":["0,33","1,00","2,00","3,00","5,00"],"a":3,"w":""},{"id":94,"week":13,"topic":"Epidemiyoloji ve İş Sağlığı","q":"Bir vaka-kontrol çalışmasının 2×2 tablosunda a = 20 (maruz+hasta), b = 40 (maruz+sağlam), c = 10 (maruz yok+hasta) ve d = 80 (maruz yok+sağlam) olarak bulunmuştur. Odds Oranı (OR) kaçtır?","o":["0,25","1,00","2,00","4,00","8,00"],"a":3,"w":""},{"id":95,"week":13,"topic":"Epidemiyoloji ve İş Sağlığı","q":"İşe alınan çalışanların genel topluma kıyasla daha sağlıklı ve genç bireylerden seçilmesi nedeniyle çalışanlardaki hastalık ve ölüm oranlarının genel nüfusa göre yapay olarak daha düşük görünmesine yol açan yanlılık aşağıdakilerden hangisidir?","o":["Hatırlama yanlılığı","Sağlıklı İşçi Etkisi (Healthy Worker Effect)","Yayın yanlılığı","Ölçüm hatası","Stroboskopik etki"],"a":1,"w":""},{"id":96,"week":13,"topic":"Epidemiyoloji ve İş Sağlığı","q":"Silika maruziyeti ile akciğer kanseri arasındaki ilişkiyi inceleyen bir çalışmada, hem maruziyetle hem de hastalıkla ilişkili olup gerçek etkiyi saptırabilen sigara kullanımı epidemiyolojide ne olarak adlandırılır?","o":["Karıştırıcı (confounder) faktör","İnsidans hızı","Koruyucu aşı","Sürveyans ölçütü","Bağımlı değişken"],"a":0,"w":""},{"id":97,"week":13,"topic":"Epidemiyoloji ve İş Sağlığı","q":"Bradford Hill nedensellik kriterleri içinde bir maruziyetin hastalığa neden olduğunu söyleyebilmek için mutlaka sağlanması gereken (olmazsa olmaz) kriter aşağıdakilerden hangisidir?","o":["Zamansallık (maruziyetin hastalıktan önce gerçekleşmiş olması)","Örneklem büyüklüğünün 10'dan az olması","Tek bir ülkede yapılmış olması","Düşük maliyetli olması","Yalnızca anketle ölçülmesi"],"a":0,"w":""},{"id":98,"week":13,"topic":"Epidemiyoloji ve İş Sağlığı","q":"İş kazaları ve meslek hastalıklarına ilişkin verilerin sürekli, sistematik olarak toplanması, analiz edilmesi ve önleyici eylemler için ilgili birimlere geri bildirilmesi sürecine ne ad verilir?","o":["Sürveyans","Rücu","Denkleştirme","Telafi çalışması","Akreditasyon"],"a":0,"w":""},{"id":99,"week":14,"topic":"Genel Değerlendirme ve Tekrar","q":"Bir epidemiyolojik araştırmada Rölatif Risk (RR) = 0,60 (ve %95 güven aralığı 0,40–0,85) olarak bulunmuştur. Bu sonuç nasıl yorumlanır?","o":["İncelenen etken hastalık riskini artırmaktadır.","İncelenen etken ile hastalık arasında hiçbir ilişki yoktur.","İncelenen etken (ör. aşılama veya koruyucu önlem) hastalık riskini azaltan koruyucu bir faktördür.","Hesaplama kesinlikle geçersizdir.","Prevalans %60 artmıştır."],"a":2,"w":""},{"id":100,"week":14,"topic":"Genel Değerlendirme ve Tekrar","q":"I. Termal konfor ve aydınlatma (WBGT, 500 lux) / II. Kimyasal ve toz/gaz maruziyeti (GBF, LEV, O₂ %19,5–23,5) / III. Biyolojik riskler, sağlık gözetimi ve epidemiyoloji (Grup 1–4, 15/40 yıl kayıt, RR/OR) — ISG 4003 kapsamında bütüncül bir iş sağlığı yönetim programında yukarıdaki alanlardan hangileri birlikte değerlendirilmelidir?","o":["Yalnız I","Yalnız II","I ve II","II ve III","I, II ve III"],"a":4,"w":""}];
+    const LETTERS = ["A", "B", "C", "D", "E"];
+
+    const gStore = {
+      get(k, d) { try { const v = localStorage.getItem(CFG.globalNs + k); return v !== null ? JSON.parse(v) : d; } catch (e) { return d; } },
+      set(k, v) { try { localStorage.setItem(CFG.globalNs + k, JSON.stringify(v)); } catch (e) {} }
+    };
+    const pStore = {
+      get(k, d) { try { const v = localStorage.getItem(CFG.localNs + k); return v !== null ? JSON.parse(v) : d; } catch (e) { return d; } },
+      set(k, v) { try { localStorage.setItem(CFG.localNs + k, JSON.stringify(v)); } catch (e) {} }
+    };
+    const esc = t => String(t ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+    function logActivity(eventType, detail, score = "") {
+      const s = gStore.get("active_student", null);
+      if (!s || !s.name) return;
+      const nowStr = new Date().toLocaleDateString("tr-TR") + " " + new Date().toLocaleTimeString("tr-TR", { hour: "2-digit", minute: "2-digit" });
+      const rec = { date: nowStr, course: CFG.code, week: "Final Havuzu", studentNo: s.studentNo || "", name: s.name, eventType, detail, score: String(score || "") };
+      const logs = gStore.get("activity_log", []);
+      logs.unshift(rec);
+      if (logs.length > 1000) logs.length = 1000;
+      gStore.set("activity_log", logs);
+
+      const k = String(s.studentNo || s.name).trim().toLowerCase().replace(/\s+/g, "_");
+      const dos = gStore.get("student_dossiers", {});
+      if (dos[k]) {
+        dos[k].activities = dos[k].activities || [];
+        dos[k].activities.unshift(rec);
+        dos[k].lastVisit = nowStr;
+        gStore.set("student_dossiers", dos);
+      }
+      const cloudUrl = gStore.get("cloud_sync_url", "");
+      if (cloudUrl) {
+        fetch(cloudUrl, {
+          method: "POST", mode: "no-cors",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify({ action: "activity_event", courseCode: CFG.code, week: "Final Havuzu", studentNo: s.studentNo || "", name: s.name, department: s.department || "", email: s.email || "", eventType, detail, score: String(score || "") })
+        }).catch(() => {});
+      }
+    }
+
+    let studyAns = pStore.get("study_ans", {});
+    let bestExam20 = pStore.get("best_exam20", 0);
+    let mode = "study";
+    let weekFilter = "all";
+    let curIdx = 0;
+
+    // 20 soruluk deneme durumu
+    let examList = [];
+    let examAns = {};
+    let examFinished = false;
+    let examSecs = 1800;
+    let timerId = null;
+
+    function stopTimer() { if (timerId) { clearInterval(timerId); timerId = null; } }
+
+    function updateHeaderAndKpis() {
+      const s = gStore.get("active_student", null);
+      document.getElementById("stuBadge").textContent = s && s.name ? ("👤 " + s.name + (s.studentNo ? " (" + s.studentNo + ")" : "")) : "Misafir Modu";
+      const answeredIds = Object.keys(studyAns);
+      const correctCnt = answeredIds.filter(id => {
+        const q = QUESTIONS.find(x => String(x.id) === String(id));
+        return q && studyAns[id] === q.a;
+      }).length;
+      const wrongCnt = answeredIds.length - correctCnt;
+      document.getElementById("kpiGrid").innerHTML = `
+        <div class="kpi"><b>${answeredIds.length} / 100</b><span>Çözülen Havuz Sorusu</span></div>
+        <div class="kpi"><b style="color:var(--green)">${correctCnt}</b><span>Doğru Yanıt</span></div>
+        <div class="kpi"><b style="color:var(--red)">${wrongCnt}</b><span>Yanlış (Tekrar Listesi)</span></div>
+        <div class="kpi"><b style="color:var(--blue)">${bestExam20} / 20</b><span>En İyi Deneme Sınavı</span></div>
+      `;
+      ["mStudy", "mExam", "mWrong"].forEach(id => document.getElementById(id).classList.remove("primary"));
+      if (mode === "study") document.getElementById("mStudy").classList.add("primary");
+      else if (mode === "exam20") document.getElementById("mExam").classList.add("primary");
+      else if (mode === "wrong") document.getElementById("mWrong").classList.add("primary");
+    }
+
+    function getStudyList() {
+      if (mode === "wrong") {
+        return QUESTIONS.filter(q => (q.id in studyAns) && studyAns[q.id] !== q.a);
+      }
+      return weekFilter === "all" ? QUESTIONS : QUESTIONS.filter(q => q.week === weekFilter);
+    }
+
+    function startRandomExam20() {
+      stopTimer();
+      const shuffled = [...QUESTIONS].sort(() => Math.random() - 0.5);
+      examList = shuffled.slice(0, 20);
+      examAns = {};
+      examFinished = false;
+      curIdx = 0;
+      examSecs = 1800;
+      logActivity("DENEME_SINAVI_BASLAT", "100 Soruluk Havuzdan 20 Soruluk Deneme");
+      timerId = setInterval(() => {
+        examSecs--;
+        const el = document.getElementById("examTimer");
+        if (el) el.textContent = "⏱ " + String(Math.floor(examSecs / 60)).padStart(2, "0") + ":" + String(examSecs % 60).padStart(2, "0");
+        if (examSecs <= 0) finishExam20();
+      }, 1000);
+      render();
+    }
+
+    function finishExam20() {
+      stopTimer();
+      examFinished = true;
+      const c = examList.filter((q, i) => examAns[i] === q.a).length;
+      const pct = Math.round((c / examList.length) * 100);
+      if (c > bestExam20) { bestExam20 = c; pStore.set("best_exam20", bestExam20); }
+      // Yanlışları çalışma tekrar listesine de işle
+      examList.forEach((q, i) => {
+        if (examAns[i] !== undefined) studyAns[q.id] = examAns[i];
+      });
+      pStore.set("study_ans", studyAns);
+      logActivity("DENEME_SINAVI_TAMAMLA", "20 Soruluk Rastgele Final Denemesi", c + "/20 (%" + pct + ")");
+      render();
+    }
+
+    function setMode(m) {
+      mode = m;
+      curIdx = 0;
+      if (m === "exam20") { startRandomExam20(); return; }
+      stopTimer();
+      if (m === "study") logActivity("HAVUZ_CALISMA", "100 Soruluk Final Havuzu Çalışma Modu");
+      render();
+    }
+
+    function resetProgress() {
+      if (!confirm("100 soruluk havuzdaki tüm çalışma yanıtlarınız sıfırlansın mı?")) return;
+      studyAns = {};
+      pStore.set("study_ans", studyAns);
+      curIdx = 0;
+      render();
+    }
+
+    function pickStudy(qId, optIdx) {
+      studyAns[qId] = optIdx;
+      pStore.set("study_ans", studyAns);
+      render();
+    }
+
+    function pickExam(idx, optIdx) {
+      examAns[idx] = optIdx;
+      render();
+    }
+
+    function render() {
+      updateHeaderAndKpis();
+      const stage = document.getElementById("stageCard");
+
+      if (mode === "exam20") {
+        if (examFinished) {
+          const c = examList.filter((q, i) => examAns[i] === q.a).length;
+          const pct = Math.round((c / examList.length) * 100);
+          stage.innerHTML = `
+            <div style="text-align:center;padding:14px 0 20px;border-bottom:1px solid var(--border-l);">
+              <h2 style="margin:0;font-size:2rem;color:${pct>=70?"var(--green)":"var(--amber)"}">${c} / 20 (%${pct})</h2>
+              <p style="color:var(--muted);">${pct>=80?"Harika! Dönem sonu sınavına hazırsınız.":pct>=60?"İyi düzeyde; yanlış yaptığınız soruları aşağıdan inceleyip tekrar edin.":"Çalışma modunda 100 soruluk havuzu tekrar çözmeniz önerilir."}</p>
+              <button class="btn success" onclick="startRandomExam20()">🔄 Yeni 20 Soruluk Deneme Başlat</button>
+            </div>
+            <div style="margin-top:16px;display:grid;gap:10px;">
+              ${examList.map((q, i) => {
+                const ok = examAns[i] === q.a;
+                return `<div style="padding:12px 14px;border-radius:6px;background:#f8fafc;border-left:4px solid ${ok?"var(--green)":"var(--red)"}">
+                  <strong>${i+1}.</strong> ${esc(q.q)} <span style="font-size:12px;color:var(--muted);">(${q.week}. Hafta)</span><br>
+                  <div style="margin-top:4px;font-size:13px;">Doğru Cevap: <strong>${LETTERS[q.a]}) ${esc(q.o[q.a])}</strong>${!ok && examAns[i]!==undefined ? " · Sizin Cevabınız: " + LETTERS[examAns[i]] : ""}</div>
+                  ${q.w ? `<div style="margin-top:4px;font-size:12.5px;color:var(--muted);">${esc(q.w)}</div>` : ""}
+                </div>`;
+              }).join("")}
+            </div>
+          `;
+          return;
+        }
+        const q = examList[curIdx];
+        const answeredCount = Object.keys(examAns).length;
+        stage.innerHTML = `
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+            <strong>Deneme Sorusu ${curIdx+1} / 20 · (${q.week}. Hafta)</strong>
+            <div style="display:flex;gap:8px;align-items:center;">
+              <span style="font-size:13px;color:var(--muted);">Yanıtlanan: ${answeredCount}/20</span>
+              <span class="timer-badge" id="examTimer">⏱ ${String(Math.floor(examSecs/60)).padStart(2,"0")}:${String(examSecs%60).padStart(2,"0")}</span>
+            </div>
+          </div>
+          <div class="prog-bar"><div class="prog-fill" style="width:${Math.round((answeredCount/20)*100)}%"></div></div>
+          <h3 style="margin:0 0 12px;font-size:17px;">${curIdx+1}. ${esc(q.q)}</h3>
+          <div>
+            ${q.o.map((opt, j) => `<button class="opt ${examAns[curIdx]===j?"sel":""}" onclick="pickExam(${curIdx},${j})"><b>${LETTERS[j]})</b><span>${esc(opt)}</span></button>`).join("")}
+          </div>
+          <div class="nav-row">
+            <button class="btn" onclick="curIdx=Math.max(0,curIdx-1);render()" ${curIdx===0?"disabled":""}>← Önceki</button>
+            <div style="display:flex;gap:8px;">
+              <button class="btn success" onclick="finishExam20()">✓ Sınavı Bitir &amp; Notumu Gör</button>
+              <button class="btn primary" onclick="curIdx=Math.min(19,curIdx+1);render()" ${curIdx===19?"disabled":""}>Sonraki →</button>
+            </div>
+          </div>
+          <div class="q-grid">
+            ${examList.map((_, i) => `<button class="q-dot ${i===curIdx?"cur":""} ${examAns[i]!==undefined?"sel":""}" onclick="curIdx=${i};render()">${i+1}</button>`).join("")}
+          </div>
+        `;
+        return;
+      }
+
+      // ÇALIŞMA MODU & YANLIŞLARIM MODU
+      const list = getStudyList();
+      if (!list.length) {
+        stage.innerHTML = mode === "wrong"
+          ? '<p style="text-align:center;color:var(--green);font-weight:700;padding:24px;">🎉 Harika! Tekrar listenizde yanlış yaptığınız soru bulunmuyor.</p>'
+          : '<p>Bu filtrede soru bulunamadı.</p>';
+        return;
+      }
+      if (curIdx >= list.length) curIdx = 0;
+      const q = list[curIdx];
+      const chosen = studyAns[q.id];
+      const answered = chosen !== undefined;
+
+      const filterPills = mode === "study" ? `
+        <div class="pills">
+          <button class="pill ${weekFilter==="all"?"active":""}" onclick="weekFilter='all';curIdx=0;render()">Tümü (100)</button>
+          ${CFG.weeks.map(w => `<button class="pill ${weekFilter===w?"active":""}" onclick="weekFilter=${w};curIdx=0;render()">${w}. Hafta (${QUESTIONS.filter(x=>x.week===w).length})</button>`).join("")}
+        </div>` : '<div style="margin-bottom:10px;font-weight:700;color:var(--red);">❌ Yanlış Yaptığınız Sorular (' + list.length + ' Soru)</div>';
+
+      stage.innerHTML = `
+        ${filterPills}
+        <div style="display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted);">
+          <span><strong>Soru #${q.id}</strong> · ${q.week}. Hafta · ${esc(q.topic)}</span>
+          <span>Görünüm: ${curIdx+1} / ${list.length}</span>
+        </div>
+        <div class="prog-bar"><div class="prog-fill" style="width:${Math.round(((curIdx+1)/list.length)*100)}%"></div></div>
+        <h3 style="margin:0 0 12px;font-size:17px;">${q.id}. ${esc(q.q)}</h3>
+        <div>
+          ${q.o.map((opt, j) => {
+            let cls = "";
+            if (answered) {
+              if (j === q.a) cls = "ok";
+              else if (j === chosen) cls = "bad";
+            }
+            return `<button class="opt ${cls}" onclick="pickStudy(${q.id},${j})"><b>${LETTERS[j]})</b><span>${esc(opt)}</span></button>`;
+          }).join("")}
+        </div>
+        ${answered ? `<div class="explain"><strong>${chosen===q.a?"✅ Doğru!":"❌ Yanlış · Doğru Cevap: " + LETTERS[q.a]}</strong>${q.w ? "<br>" + esc(q.w) : ""}</div>` : ""}
+        <div class="nav-row">
+          <button class="btn" onclick="curIdx=Math.max(0,curIdx-1);render()" ${curIdx===0?"disabled":""}>← Önceki Soru</button>
+          <button class="btn primary" onclick="curIdx=Math.min(${list.length-1},curIdx+1);render()" ${curIdx===list.length-1?"disabled":""}>Sonraki Soru →</button>
+        </div>
+        <div class="q-grid">
+          ${list.map((item, i) => {
+            const a = studyAns[item.id];
+            const st = a === undefined ? "" : (a === item.a ? "ok" : "bad");
+            return `<button class="q-dot ${i===curIdx?"cur":""} ${st}" onclick="curIdx=${i};render()">${item.id}</button>`;
+          }).join("")}
+        </div>
+      `;
+    }
+
+    // URL ?mode=exam20 veya ?mode=wrong desteği
+    try {
+      const m = new URLSearchParams(window.location.search).get("mode");
+      if (m === "exam20") startRandomExam20();
+      else if (m === "wrong") { mode = "wrong"; render(); }
+      else { logActivity("HAVUZ_CALISMA", "100 Soruluk Final Havuzu Açıldı"); render(); }
+    } catch (e) { render(); }
+  </script>
+</body>
+</html>
