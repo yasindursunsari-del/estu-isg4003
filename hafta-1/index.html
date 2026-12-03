@@ -519,6 +519,7 @@ function openCase(){
     if(idx >= DATA.caseStages.length){
       if(prog.caseScore === null || score > prog.caseScore){ prog.caseScore = score; store.set("prog", prog); }
       markDone("case");
+      logActivity("VAKA_TAMAMLA", MODULE_META.title, score + "/" + (DATA.caseStages.length * 10));
       if(typeof StudentTracker !== "undefined"){ StudentTracker.syncMetrics(); StudentTracker.sendToCloud(StudentTracker.getActive(), true); }
       openViewer({
         title: DATA.title + " · Vaka Tamamlandı", icon:"i-case", c:"--t-case", meta:"Simülasyon Sonucu",
@@ -613,6 +614,7 @@ function openQuiz(){
       const pct = Math.round(c / Q.length * 100);
       if(c > (prog.bestQuiz || 0)){ prog.bestQuiz = c; store.set("prog", prog); }
       markDone("quiz");
+      logActivity("SINAV_TAMAMLA", MODULE_META.title, c + "/" + Q.length + " (%" + pct + ")");
       if(typeof StudentTracker !== "undefined"){ StudentTracker.syncMetrics(); StudentTracker.sendToCloud(StudentTracker.getActive(), true); }
       openViewer({
         title: DATA.weekNum + ". Hafta Sınav Sonucu", icon:"i-quiz", c:"--t-quiz", meta: `${c} / ${Q.length} Doğru (%${pct})`,
@@ -1210,8 +1212,61 @@ function openShareModal(){
   `, () => { $("#cpUrlBtn").onclick = () => navigator.clipboard.writeText(url).then(() => toast("Bağlantı kopyalandı!")); });
 }
 
+/* Otomatik Faaliyet Günlüğü & Bulut Telemetri */
+function logActivity(eventType, detail = "", score = ""){
+  try{
+    const a = (typeof StudentTracker !== "undefined") ? StudentTracker.getActive() : gStore.get("active_student", null);
+    if(!a || !a.name) return;
+    const nowStr = new Date().toLocaleDateString("tr-TR") + " " + new Date().toLocaleTimeString("tr-TR",{hour:"2-digit",minute:"2-digit"});
+    const rec = {
+      date: nowStr,
+      course: MODULE_META.course,
+      week: MODULE_META.week,
+      studentNo: a.studentNo || "",
+      name: a.name,
+      eventType,
+      detail: String(detail || MODULE_META.title),
+      score: String(score || "")
+    };
+    const logs = gStore.get("activity_log", []);
+    logs.unshift(rec);
+    if(logs.length > 1000) logs.length = 1000;
+    gStore.set("activity_log", logs);
+
+    const k = String(a.studentNo || a.name || "guest").trim().toLowerCase().replace(/s+/g,"_");
+    const dos = gStore.get("student_dossiers", {});
+    if(dos[k]){
+      dos[k].activities = dos[k].activities || [];
+      dos[k].activities.unshift(rec);
+      if(dos[k].activities.length > 300) dos[k].activities.length = 300;
+      dos[k].lastVisit = nowStr;
+      gStore.set("student_dossiers", dos);
+    }
+    const cloudUrl = gStore.get("cloud_sync_url", "");
+    if(cloudUrl){
+      fetch(cloudUrl, {
+        method: "POST", mode: "no-cors",
+        headers: {"Content-Type":"text/plain;charset=utf-8"},
+        body: JSON.stringify({
+          action: "activity_event",
+          courseCode: MODULE_META.course,
+          week: MODULE_META.week,
+          studentNo: a.studentNo || "",
+          name: a.name,
+          department: a.department || "",
+          email: a.email || "",
+          eventType,
+          detail: rec.detail,
+          score: rec.score
+        })
+      }).catch(()=>{});
+    }
+  }catch(e){}
+}
+
 /* Stüdyo Render & Olaylar */
 const OPEN = {lab:openLab, case:openCase, match:openMatch, quiz:openQuiz, video:openVideo, audio:openAudio, slides:openSlides, cards:openCards, map:openMap, cheatsheet:openCheatSheet, stats:openStatsModal};
+const EVENT_LABELS = {lab:"LAB_UYGULAMA", case:"VAKA_OYUNU", match:"ESLESTIRME", quiz:"SINAV_ACMA", video:"VIDEO_IZLE", audio:"SES_DINLE", slides:"SUNUM_INCELE", cards:"KART_TEKRAR", map:"HARITA_INCELE", cheatsheet:"OZET_INCELE"};
 function renderStudio(){
   $("#tiles").innerHTML = TOOLS.map(t => `<button class="tile ${t.feat?"feat":""}" data-open="${t.k}" style="--c:var(${t.c})">${ic(t.ic)}<span>${esc(t.l)}</span></button>`).join("");
   $("#items").innerHTML = ITEMS.map(i => {
@@ -1222,11 +1277,11 @@ function renderStudio(){
 }
 
 document.addEventListener("click", e => {
-  const op = e.target.closest("[data-open]"); if(op){ OPEN[op.dataset.open] && OPEN[op.dataset.open](); return; }
-  const kb = e.target.closest("[data-kb]"); if(kb){ askQuestion(DATA.kb[+kb.dataset.kb].q); return; }
+  const op = e.target.closest("[data-open]"); if(op){ const k = op.dataset.open; if(EVENT_LABELS[k]) logActivity(EVENT_LABELS[k], MODULE_META.title); OPEN[k] && OPEN[k](); return; }
+  const kb = e.target.closest("[data-kb]"); if(kb){ logActivity("SORU_SOR", DATA.kb[+kb.dataset.kb].q); askQuestion(DATA.kb[+kb.dataset.kb].q); return; }
   const sr = e.target.closest("[data-src]"); if(sr){
     const s = DATA.sources.find(x => x.id == sr.dataset.src);
-    if(s) openViewer({title:s.title, icon:s.kind==="law"?"i-law":"i-doc", c:"--accent", meta:"Kaynak " + s.id, html:`<div style="max-width:740px;margin:0 auto;display:grid;gap:10px">${s.text.map(p=>`<p style="margin:0">${esc(p)}</p>`).join("")}</div>`});
+    if(s){ logActivity("KAYNAK_OKU", s.title); openViewer({title:s.title, icon:s.kind==="law"?"i-law":"i-doc", c:"--accent", meta:"Kaynak " + s.id, html:`<div style="max-width:740px;margin:0 auto;display:grid;gap:10px">${s.text.map(p=>`<p style="margin:0">${esc(p)}</p>`).join("")}</div>`}); }
     return;
   }
   const nt = e.target.closest("[data-note]"); if(nt){
@@ -1253,6 +1308,7 @@ $("#shareBtn").onclick = () => openShareModal();
 
 renderSources(); renderChatIntro(); renderStudio(); renderProgress();
 StudentTracker.init();
+logActivity("MODUL_ZIYARET", MODULE_META.title);
 try {
   const _op = new URLSearchParams(window.location.search).get("open");
   if (_op && OPEN[_op]) setTimeout(() => OPEN[_op](), 150);
